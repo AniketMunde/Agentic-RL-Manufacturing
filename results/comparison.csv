@@ -1,3 +1,0 @@
-agent,success_rate,avg_reward,avg_steps,avg_collisions,task_completion_rate
-ppo,0.0,-20.000000000000014,200.0,0.0,0.0
-baseline,0.95,27.359999999999992,45.9,0.0,0.9666666666666666
