@@ -1,0 +1,37 @@
+env:
+  # Size of the square grid world (N x N)
+  grid_size: 10
+  # Number of static obstacles placed randomly at the start of each episode
+  num_obstacles: 15
+  # Number of pick-and-drop tasks per episode
+  num_tasks: 3
+  # Maximum number of steps per episode before termination
+  max_steps: 200
+  # Probability that a cell becomes temporarily blocked at each step
+  dynamic_block_prob: 0.02
+
+rl:
+  # Choice of RL algorithm; currently supports 'ppo'
+  algorithm: ppo
+  # Total number of timesteps for training the agent
+  total_timesteps: 50000
+  # Learning rate for PPO
+  learning_rate: 0.0003
+  # Number of parallel environments used during training
+  n_envs: 4
+  # Discount factor gamma for future rewards
+  gamma: 0.99
+  # GAE (Generalized Advantage Estimation) lambda parameter
+  gae_lambda: 0.95
+  # Name of the saved RL model (without extension). Used by the API to locate models.
+  model_name: ppo_manufacturing
+
+agent:
+  # Whether to use an LLM for high-level planning (set to false to disable)
+  use_llm: false
+  # Name of the LLM model to use for planning; optional
+  llm_model: null
+  # API key for the LLM provider; leave null to disable
+  llm_api_key: null
+  # Maximum number of replanning attempts when execution fails
+  max_retries: 1
