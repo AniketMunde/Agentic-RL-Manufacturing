@@ -1,8 +1,26 @@
-# Manufacturing research framework - Phase 1
+# Manufacturing research framework
 
 A validated grid-world research foundation with explicit manufacturing missions,
 A* navigation, deterministic scenario replay and shared API/UI/CLI execution.
 This is a simulation prototype, not production robotics or autonomous-driving safety software.
+
+## Phase 2 pilot result
+
+The bounded CPU pilot is **partially accepted: further diagnostics required**.
+Three Stage 1 seeds learned navigation, with selected validation success of 100%,
+100% and 90%. The preregistered 98% threshold required all three seeds to pass,
+so Stage 2 did not run. Actual training: 73,728 collected transitions; no fallback
+or final held-out evaluation. All 131 regression tests pass.
+
+See [acceptance and gates](reports/rehabilitation_phase2/PHASE2_ACCEPTANCE_REPORT.md),
+[frozen protocol](reports/rehabilitation_phase2/PHASE2_PREREGISTERED_PROTOCOL.md),
+[validation results](reports/rehabilitation_phase2/PPO_VALIDATION_RESULTS.md) and
+[failure analysis](reports/rehabilitation_phase2/POLICY_FAILURE_ANALYSIS.md).
+Checkpoints and raw logs live in the unique directory recorded by
+`reports/rehabilitation_phase2/evidence/campaign_location.json`; their hashes are
+indexed in `evidence/artifact_index.json`. They are curriculum-specific navigation
+models and are rejected by the general manufacturing API/dashboard contract.
+The closed pilot does not automatically spend its remaining budget.
 
 ## Supported runtime
 
@@ -68,9 +86,11 @@ a prediction model. Partial mode intentionally masks timers/schedule. See
 
 ## Scope boundaries
 
-PPO training is disabled during Phase 1. The test suite constructs an **untrained**
-MultiInputPolicy only to verify observation/forward compatibility and forbids
-`PPO.learn`. No world model, driving simulator or extra LLM framework was added.
+Default PPO training remains disabled. The authorized Phase 2 entry point requires
+an explicit authorization/configuration and the exact frozen protocol SHA-256;
+it enforces stage progression and collected-transition caps. Unit tests construct
+**untrained** policies and forbid `PPO.learn`; the authorized pilot ran separately.
+No world model, driving simulator or extra LLM framework was added.
 Recovery is bounded deterministic wait/replan/invalidate/fallback/abort within the
 same mission; it is not learned adaptation. The frozen bank has separate development,
 training, validation and final-test roles; actual final-test-bank scenarios were

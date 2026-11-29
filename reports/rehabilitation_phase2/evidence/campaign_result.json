@@ -1,0 +1,1151 @@
+{
+  "protocol_sha256": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+  "runs": [
+    {
+      "stage": 1,
+      "training_seed": 101,
+      "run_id": "eb77eb002c4149d9948b3a70fa48df14",
+      "directory": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14",
+      "actual_collected": 24576,
+      "reserved": 24576,
+      "selected_checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_016384.zip",
+      "selected_sha256": "bf1606ba18575b436721a44b817a26145d1b0f2a867dafd601bd97ae5485c16b",
+      "selected_validation": {
+        "episodes": 100,
+        "successes": 100,
+        "success_rate": 1.0,
+        "success_wilson95_conditional_on_policy": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "completion_rate": 1.0,
+        "mean_reward_v1": 9.722000000000001,
+        "mean_collisions": 0.0,
+        "collision_rate_per_action": 0.0,
+        "mean_steps_all": 2.78,
+        "mean_steps_success_only": 2.78,
+        "timeout_rate": 0.0,
+        "stay_fraction": 0.0,
+        "action_counts": [
+          64,
+          81,
+          65,
+          68,
+          0
+        ],
+        "goal_distance_progress_mean": 2.78,
+        "oscillation_fraction_mean": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 0.0,
+        "mean_inference_ms": 0.3043518499374234,
+        "total_execution_steps": 278,
+        "total_execution_collisions": 0,
+        "total_episode_wall_seconds": 0.1697416003444232,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "selected_at_collected": 16384,
+      "initial_validation": {
+        "episodes": 100,
+        "successes": 4,
+        "success_rate": 0.04,
+        "success_wilson95_conditional_on_policy": [
+          0.015663050551848016,
+          0.09837217232607373
+        ],
+        "completion_rate": 0.04,
+        "mean_reward_v1": -102.61199999999994,
+        "mean_collisions": 20.14,
+        "collision_rate_per_action": 0.8711072664359861,
+        "mean_steps_all": 23.12,
+        "mean_steps_success_only": 2.0,
+        "timeout_rate": 0.96,
+        "stay_fraction": 0.0393598615916955,
+        "action_counts": [
+          0,
+          51,
+          2136,
+          34,
+          91
+        ],
+        "goal_distance_progress_mean": -0.09,
+        "oscillation_fraction_mean": 0.029130434782608697,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 19.33,
+        "mean_inference_ms": 0.2841860003051503,
+        "total_execution_steps": 2312,
+        "total_execution_collisions": 2014,
+        "total_episode_wall_seconds": 1.2474685995839536,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "evaluations": [
+        {
+          "collected": 0,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_000000.zip",
+          "sha256": "029322e73e3cd62e27c3c0fb10b6702445190e15d2ab1aa57f417998a8e1b4a2",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 4,
+            "success_rate": 0.04,
+            "success_wilson95_conditional_on_policy": [
+              0.015663050551848016,
+              0.09837217232607373
+            ],
+            "completion_rate": 0.04,
+            "mean_reward_v1": -102.61199999999994,
+            "mean_collisions": 20.14,
+            "collision_rate_per_action": 0.8711072664359861,
+            "mean_steps_all": 23.12,
+            "mean_steps_success_only": 2.0,
+            "timeout_rate": 0.96,
+            "stay_fraction": 0.0393598615916955,
+            "action_counts": [
+              0,
+              51,
+              2136,
+              34,
+              91
+            ],
+            "goal_distance_progress_mean": -0.09,
+            "oscillation_fraction_mean": 0.029130434782608697,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 19.33,
+            "mean_inference_ms": 0.2841860003051503,
+            "total_execution_steps": 2312,
+            "total_execution_collisions": 2014,
+            "total_episode_wall_seconds": 1.2474685995839536,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 4096,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_004096.zip",
+          "sha256": "8f2ae7df3f539fe861c227cabfad29c0fa897c11624c2be610ba1365434d9c0d",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 57,
+            "success_rate": 0.57,
+            "success_wilson95_conditional_on_policy": [
+              0.4721521169586435,
+              0.6626686099947162
+            ],
+            "completion_rate": 0.57,
+            "mean_reward_v1": -18.086999999999993,
+            "mean_collisions": 4.52,
+            "collision_rate_per_action": 0.38079191238416177,
+            "mean_steps_all": 11.87,
+            "mean_steps_success_only": 2.719298245614035,
+            "timeout_rate": 0.43,
+            "stay_fraction": 0.2864363942712721,
+            "action_counts": [
+              139,
+              109,
+              283,
+              316,
+              340
+            ],
+            "goal_distance_progress_mean": 2.05,
+            "oscillation_fraction_mean": 0.04608695652173913,
+            "path_efficiency_success_only": 0.9795321637426899,
+            "mean_recovery_events": 4.62,
+            "mean_inference_ms": 0.33168643710433526,
+            "total_execution_steps": 1187,
+            "total_execution_collisions": 452,
+            "total_episode_wall_seconds": 0.7058690997655503,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 8192,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_008192.zip",
+          "sha256": "133b1a39ce2dec16d4facbfccc6743fa6dc65f45f307372258d6777a4c602c2f",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 92,
+            "success_rate": 0.92,
+            "success_wilson95_conditional_on_policy": [
+              0.8500173312059693,
+              0.9589070305141891
+            ],
+            "completion_rate": 0.92,
+            "mean_reward_v1": 7.3870000000000005,
+            "mean_collisions": 0.26,
+            "collision_rate_per_action": 0.050682261208576995,
+            "mean_steps_all": 5.13,
+            "mean_steps_success_only": 3.489130434782609,
+            "timeout_rate": 0.08,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              104,
+              116,
+              156,
+              137,
+              0
+            ],
+            "goal_distance_progress_mean": 2.69,
+            "oscillation_fraction_mean": 0.08698798627002288,
+            "path_efficiency_success_only": 0.9414002557544757,
+            "mean_recovery_events": 0.25,
+            "mean_inference_ms": 0.2939068920728887,
+            "total_execution_steps": 513,
+            "total_execution_collisions": 26,
+            "total_episode_wall_seconds": 0.27752040018094704,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 12288,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_012288.zip",
+          "sha256": "bdd83ae3be32cdb823953614745e78865698bf7303930fc79b106f607811cdf8",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 97,
+            "success_rate": 0.97,
+            "success_wilson95_conditional_on_policy": [
+              0.915479219195973,
+              0.9897456617765851
+            ],
+            "completion_rate": 0.97,
+            "mean_reward_v1": 9.324000000000002,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 3.76,
+            "mean_steps_success_only": 3.134020618556701,
+            "timeout_rate": 0.03,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              89,
+              106,
+              88,
+              93,
+              0
+            ],
+            "goal_distance_progress_mean": 2.74,
+            "oscillation_fraction_mean": 0.04298136645962733,
+            "path_efficiency_success_only": 0.962792877225867,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.299797799695763,
+            "total_execution_steps": 376,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.2172065001213923,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 16384,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_016384.zip",
+          "sha256": "bf1606ba18575b436721a44b817a26145d1b0f2a867dafd601bd97ae5485c16b",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 100,
+            "success_rate": 1.0,
+            "success_wilson95_conditional_on_policy": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "completion_rate": 1.0,
+            "mean_reward_v1": 9.722000000000001,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 2.78,
+            "mean_steps_success_only": 2.78,
+            "timeout_rate": 0.0,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              64,
+              81,
+              65,
+              68,
+              0
+            ],
+            "goal_distance_progress_mean": 2.78,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.3043518499374234,
+            "total_execution_steps": 278,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.1697416003444232,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 20480,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_020480.zip",
+          "sha256": "e4a77dccf23c4aeca4258edad4962760ae45bfa609b1dde314e0871ba5bc3ca0",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 99,
+            "success_rate": 0.99,
+            "success_wilson95_conditional_on_policy": [
+              0.9455124752390653,
+              0.9982326134344526
+            ],
+            "completion_rate": 0.99,
+            "mean_reward_v1": 8.552000000000001,
+            "mean_collisions": 0.21,
+            "collision_rate_per_action": 0.07046979865771812,
+            "mean_steps_all": 2.98,
+            "mean_steps_success_only": 2.7676767676767677,
+            "timeout_rate": 0.01,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              64,
+              102,
+              64,
+              68,
+              0
+            ],
+            "goal_distance_progress_mean": 2.77,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 0.2,
+            "mean_inference_ms": 0.30259584991532995,
+            "total_execution_steps": 298,
+            "total_execution_collisions": 21,
+            "total_episode_wall_seconds": 0.17819079954642802,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 24576,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_024576.zip",
+          "sha256": "ef87c395d48f7fff97d4e02e0bf5204d2c6d2264ffa32a697271842db36a1dac",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 100,
+            "success_rate": 1.0,
+            "success_wilson95_conditional_on_policy": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "completion_rate": 1.0,
+            "mean_reward_v1": 9.722000000000001,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 2.78,
+            "mean_steps_success_only": 2.78,
+            "timeout_rate": 0.0,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              64,
+              81,
+              65,
+              68,
+              0
+            ],
+            "goal_distance_progress_mean": 2.78,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.2998784003624072,
+            "total_execution_steps": 278,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.16946720035048202,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        }
+      ],
+      "training_wall_seconds": 14.950694900006056,
+      "training_cpu_seconds": 14.71875,
+      "total_run_wall_seconds": 20.25190490001114,
+      "total_run_cpu_seconds": 19.078125,
+      "peak_process_bytes": 294891520,
+      "stop_reason": "preregistered_timestep_cap",
+      "passed_threshold": true,
+      "episodes_logged": 6007
+    },
+    {
+      "stage": 1,
+      "training_seed": 202,
+      "run_id": "34ff421567c84154b9efa47291dda1f3",
+      "directory": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3",
+      "actual_collected": 24576,
+      "reserved": 24576,
+      "selected_checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_012288.zip",
+      "selected_sha256": "39a057aa0602e36e1caf54f81ad903207649656579d684d090ed15dafdd99d89",
+      "selected_validation": {
+        "episodes": 100,
+        "successes": 100,
+        "success_rate": 1.0,
+        "success_wilson95_conditional_on_policy": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "completion_rate": 1.0,
+        "mean_reward_v1": 9.722000000000001,
+        "mean_collisions": 0.0,
+        "collision_rate_per_action": 0.0,
+        "mean_steps_all": 2.78,
+        "mean_steps_success_only": 2.78,
+        "timeout_rate": 0.0,
+        "stay_fraction": 0.0,
+        "action_counts": [
+          64,
+          81,
+          65,
+          68,
+          0
+        ],
+        "goal_distance_progress_mean": 2.78,
+        "oscillation_fraction_mean": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 0.0,
+        "mean_inference_ms": 0.30215168377617374,
+        "total_execution_steps": 278,
+        "total_execution_collisions": 0,
+        "total_episode_wall_seconds": 0.1683541001402773,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "selected_at_collected": 12288,
+      "initial_validation": {
+        "episodes": 100,
+        "successes": 9,
+        "success_rate": 0.09,
+        "success_wilson95_conditional_on_policy": [
+          0.04807199516388488,
+          0.16226374696643667
+        ],
+        "completion_rate": 0.09,
+        "mean_reward_v1": -98.95399999999994,
+        "mean_collisions": 19.53,
+        "collision_rate_per_action": 0.8861161524500908,
+        "mean_steps_all": 22.04,
+        "mean_steps_success_only": 2.2222222222222223,
+        "timeout_rate": 0.91,
+        "stay_fraction": 0.045372050816696916,
+        "action_counts": [
+          0,
+          1709,
+          367,
+          28,
+          100
+        ],
+        "goal_distance_progress_mean": 0.09,
+        "oscillation_fraction_mean": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 18.74,
+        "mean_inference_ms": 0.2796086378511973,
+        "total_execution_steps": 2204,
+        "total_execution_collisions": 1953,
+        "total_episode_wall_seconds": 1.1602532000979409,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "evaluations": [
+        {
+          "collected": 0,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_000000.zip",
+          "sha256": "9ca95626eee672a0c94870c281171fa9b8edf0182cb93e968f801e6c08afe370",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 9,
+            "success_rate": 0.09,
+            "success_wilson95_conditional_on_policy": [
+              0.04807199516388488,
+              0.16226374696643667
+            ],
+            "completion_rate": 0.09,
+            "mean_reward_v1": -98.95399999999994,
+            "mean_collisions": 19.53,
+            "collision_rate_per_action": 0.8861161524500908,
+            "mean_steps_all": 22.04,
+            "mean_steps_success_only": 2.2222222222222223,
+            "timeout_rate": 0.91,
+            "stay_fraction": 0.045372050816696916,
+            "action_counts": [
+              0,
+              1709,
+              367,
+              28,
+              100
+            ],
+            "goal_distance_progress_mean": 0.09,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 18.74,
+            "mean_inference_ms": 0.2796086378511973,
+            "total_execution_steps": 2204,
+            "total_execution_collisions": 1953,
+            "total_episode_wall_seconds": 1.1602532000979409,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 4096,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_004096.zip",
+          "sha256": "f5f38832b43922986b5ea51c24ec9f74d46b228d3c6579af288982c2a30186b8",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 67,
+            "success_rate": 0.67,
+            "success_wilson95_conditional_on_policy": [
+              0.5730516033971139,
+              0.7543701620610456
+            ],
+            "completion_rate": 0.67,
+            "mean_reward_v1": -22.793999999999993,
+            "mean_collisions": 5.7,
+            "collision_rate_per_action": 0.5734406438631791,
+            "mean_steps_all": 9.94,
+            "mean_steps_success_only": 3.014925373134328,
+            "timeout_rate": 0.33,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              216,
+              382,
+              233,
+              163,
+              0
+            ],
+            "goal_distance_progress_mean": 2.38,
+            "oscillation_fraction_mean": 0.06304347826086958,
+            "path_efficiency_success_only": 0.9593698175787727,
+            "mean_recovery_events": 5.43,
+            "mean_inference_ms": 0.2844970300939167,
+            "total_execution_steps": 994,
+            "total_execution_collisions": 570,
+            "total_episode_wall_seconds": 0.5110866004251875,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 8192,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_008192.zip",
+          "sha256": "8f3204a11a87550ece256611a89688deb46007c79af0ab04740170969a946a1b",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 100,
+            "success_rate": 1.0,
+            "success_wilson95_conditional_on_policy": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "completion_rate": 1.0,
+            "mean_reward_v1": 9.716000000000001,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 2.84,
+            "mean_steps_success_only": 2.84,
+            "timeout_rate": 0.0,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              66,
+              83,
+              66,
+              69,
+              0
+            ],
+            "goal_distance_progress_mean": 2.78,
+            "oscillation_fraction_mean": 0.005,
+            "path_efficiency_success_only": 0.9933333333333333,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.29050926065085353,
+            "total_execution_steps": 284,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.16649820015300065,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 12288,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_012288.zip",
+          "sha256": "39a057aa0602e36e1caf54f81ad903207649656579d684d090ed15dafdd99d89",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 100,
+            "success_rate": 1.0,
+            "success_wilson95_conditional_on_policy": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "completion_rate": 1.0,
+            "mean_reward_v1": 9.722000000000001,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 2.78,
+            "mean_steps_success_only": 2.78,
+            "timeout_rate": 0.0,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              64,
+              81,
+              65,
+              68,
+              0
+            ],
+            "goal_distance_progress_mean": 2.78,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.30215168377617374,
+            "total_execution_steps": 278,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.1683541001402773,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 16384,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_016384.zip",
+          "sha256": "f4f49386c60288f18bfea98de12b71dbdbee734ac17f0c3b8fff2a1b17770d50",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 100,
+            "success_rate": 1.0,
+            "success_wilson95_conditional_on_policy": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "completion_rate": 1.0,
+            "mean_reward_v1": 9.722000000000001,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 2.78,
+            "mean_steps_success_only": 2.78,
+            "timeout_rate": 0.0,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              64,
+              81,
+              65,
+              68,
+              0
+            ],
+            "goal_distance_progress_mean": 2.78,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.2908583984535653,
+            "total_execution_steps": 278,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.16179460054263473,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 20480,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_020480.zip",
+          "sha256": "078d2db56535bed1f5d0a95c7feae3de2cdb6df0ee83eef6e74bb42cb6bc2868",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 100,
+            "success_rate": 1.0,
+            "success_wilson95_conditional_on_policy": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "completion_rate": 1.0,
+            "mean_reward_v1": 9.72,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 2.8,
+            "mean_steps_success_only": 2.8,
+            "timeout_rate": 0.0,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              65,
+              82,
+              65,
+              68,
+              0
+            ],
+            "goal_distance_progress_mean": 2.78,
+            "oscillation_fraction_mean": 0.0025,
+            "path_efficiency_success_only": 0.996,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.2932889340348387,
+            "total_execution_steps": 280,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.1666526998160407,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 24576,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_024576.zip",
+          "sha256": "23ede2b0f5a368fb1b9467a43704bcf81d3d9ca58a6ce92278c368cec8e6bdfb",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 100,
+            "success_rate": 1.0,
+            "success_wilson95_conditional_on_policy": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "completion_rate": 1.0,
+            "mean_reward_v1": 9.722000000000001,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 2.78,
+            "mean_steps_success_only": 2.78,
+            "timeout_rate": 0.0,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              64,
+              81,
+              65,
+              68,
+              0
+            ],
+            "goal_distance_progress_mean": 2.78,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.2979882520351869,
+            "total_execution_steps": 278,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.16788790008286014,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        }
+      ],
+      "training_wall_seconds": 15.270316400041338,
+      "training_cpu_seconds": 15.109375,
+      "total_run_wall_seconds": 18.506552299950272,
+      "total_run_cpu_seconds": 18.046875,
+      "peak_process_bytes": 301146112,
+      "stop_reason": "preregistered_timestep_cap",
+      "passed_threshold": true,
+      "episodes_logged": 6673
+    },
+    {
+      "stage": 1,
+      "training_seed": 303,
+      "run_id": "a72137f1e5824e7aa35ed0f2ac2747cf",
+      "directory": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf",
+      "actual_collected": 24576,
+      "reserved": 24576,
+      "selected_checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_016384.zip",
+      "selected_sha256": "12fd0b6285106298af4dbe20ae875c318992ce8e3c20a961d0559602e50179d6",
+      "selected_validation": {
+        "episodes": 100,
+        "successes": 90,
+        "success_rate": 0.9,
+        "success_wilson95_conditional_on_policy": [
+          0.8256326956323347,
+          0.9447714583868639
+        ],
+        "completion_rate": 0.9,
+        "mean_reward_v1": 8.521,
+        "mean_collisions": 0.0,
+        "collision_rate_per_action": 0.0,
+        "mean_steps_all": 4.79,
+        "mean_steps_success_only": 2.6555555555555554,
+        "timeout_rate": 0.1,
+        "stay_fraction": 0.0,
+        "action_counts": [
+          91,
+          93,
+          151,
+          144,
+          0
+        ],
+        "goal_distance_progress_mean": 2.53,
+        "oscillation_fraction_mean": 0.08826086956521738,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 0.0,
+        "mean_inference_ms": 0.3035575159738073,
+        "total_execution_steps": 479,
+        "total_execution_collisions": 0,
+        "total_episode_wall_seconds": 0.265960700053256,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "selected_at_collected": 16384,
+      "initial_validation": {
+        "episodes": 100,
+        "successes": 13,
+        "success_rate": 0.13,
+        "success_wilson95_conditional_on_policy": [
+          0.07757093858414264,
+          0.20980521894809878
+        ],
+        "completion_rate": 0.13,
+        "mean_reward_v1": -81.27299999999995,
+        "mean_collisions": 16.09,
+        "collision_rate_per_action": 0.7578897786151673,
+        "mean_steps_all": 21.23,
+        "mean_steps_success_only": 2.6923076923076925,
+        "timeout_rate": 0.87,
+        "stay_fraction": 0.18935468676401318,
+        "action_counts": [
+          1590,
+          23,
+          3,
+          105,
+          402
+        ],
+        "goal_distance_progress_mean": 0.24,
+        "oscillation_fraction_mean": 0.0,
+        "path_efficiency_success_only": 0.9282051282051282,
+        "mean_recovery_events": 15.72,
+        "mean_inference_ms": 0.2833642485347809,
+        "total_execution_steps": 2123,
+        "total_execution_collisions": 1609,
+        "total_episode_wall_seconds": 1.085644799983129,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "evaluations": [
+        {
+          "collected": 0,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_000000.zip",
+          "sha256": "e07d8971d104654ceea938b97e8fbb3901859ad36847ab89a003c7a4c173a8b5",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 13,
+            "success_rate": 0.13,
+            "success_wilson95_conditional_on_policy": [
+              0.07757093858414264,
+              0.20980521894809878
+            ],
+            "completion_rate": 0.13,
+            "mean_reward_v1": -81.27299999999995,
+            "mean_collisions": 16.09,
+            "collision_rate_per_action": 0.7578897786151673,
+            "mean_steps_all": 21.23,
+            "mean_steps_success_only": 2.6923076923076925,
+            "timeout_rate": 0.87,
+            "stay_fraction": 0.18935468676401318,
+            "action_counts": [
+              1590,
+              23,
+              3,
+              105,
+              402
+            ],
+            "goal_distance_progress_mean": 0.24,
+            "oscillation_fraction_mean": 0.0,
+            "path_efficiency_success_only": 0.9282051282051282,
+            "mean_recovery_events": 15.72,
+            "mean_inference_ms": 0.2833642485347809,
+            "total_execution_steps": 2123,
+            "total_execution_collisions": 1609,
+            "total_episode_wall_seconds": 1.085644799983129,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 4096,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_004096.zip",
+          "sha256": "c829fa468a21be70426ad1dcd2caf6efc2e03db602632a854075ae56b17a3c56",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 53,
+            "success_rate": 0.53,
+            "success_wilson95_conditional_on_policy": [
+              0.4328868313724773,
+              0.6248934801789626
+            ],
+            "completion_rate": 0.53,
+            "mean_reward_v1": -24.540999999999993,
+            "mean_collisions": 5.71,
+            "collision_rate_per_action": 0.44229279628195195,
+            "mean_steps_all": 12.91,
+            "mean_steps_success_only": 3.0754716981132075,
+            "timeout_rate": 0.47,
+            "stay_fraction": 0.08520526723470179,
+            "action_counts": [
+              282,
+              151,
+              236,
+              512,
+              110
+            ],
+            "goal_distance_progress_mean": 1.94,
+            "oscillation_fraction_mean": 0.13940217391304346,
+            "path_efficiency_success_only": 0.9523809523809523,
+            "mean_recovery_events": 5.53,
+            "mean_inference_ms": 0.27765950349359114,
+            "total_execution_steps": 1291,
+            "total_execution_collisions": 571,
+            "total_episode_wall_seconds": 0.6590666996780783,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 8192,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_008192.zip",
+          "sha256": "5da027f957067946e37ecc2edf784a904a9772181c073d1994ce00f0b9ae2e13",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 82,
+            "success_rate": 0.82,
+            "success_wilson95_conditional_on_policy": [
+              0.7333246397578691,
+              0.8829986834574896
+            ],
+            "completion_rate": 0.82,
+            "mean_reward_v1": 5.550000000000001,
+            "mean_collisions": 0.4,
+            "collision_rate_per_action": 0.06153846153846154,
+            "mean_steps_all": 6.5,
+            "mean_steps_success_only": 2.658536585365854,
+            "timeout_rate": 0.18,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              175,
+              218,
+              130,
+              127,
+              0
+            ],
+            "goal_distance_progress_mean": 2.46,
+            "oscillation_fraction_mean": 0.1356521739130435,
+            "path_efficiency_success_only": 0.9951219512195121,
+            "mean_recovery_events": 0.38,
+            "mean_inference_ms": 0.2881358980957884,
+            "total_execution_steps": 650,
+            "total_execution_collisions": 40,
+            "total_episode_wall_seconds": 0.34425759967416525,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 12288,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_012288.zip",
+          "sha256": "a40dd71630cc132994b2dbea659885515108ef6e9a9c5a9df8c58d8322d7c55b",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 88,
+            "success_rate": 0.88,
+            "success_wilson95_conditional_on_policy": [
+              0.8018773199709163,
+              0.9300066263473222
+            ],
+            "completion_rate": 0.88,
+            "mean_reward_v1": 8.274,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 5.26,
+            "mean_steps_success_only": 2.7045454545454546,
+            "timeout_rate": 0.12,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              89,
+              96,
+              173,
+              168,
+              0
+            ],
+            "goal_distance_progress_mean": 2.56,
+            "oscillation_fraction_mean": 0.10695652173913044,
+            "path_efficiency_success_only": 0.9897727272727272,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.29219719148629036,
+            "total_execution_steps": 526,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.28703559993300587,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 16384,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_016384.zip",
+          "sha256": "12fd0b6285106298af4dbe20ae875c318992ce8e3c20a961d0559602e50179d6",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 90,
+            "success_rate": 0.9,
+            "success_wilson95_conditional_on_policy": [
+              0.8256326956323347,
+              0.9447714583868639
+            ],
+            "completion_rate": 0.9,
+            "mean_reward_v1": 8.521,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 4.79,
+            "mean_steps_success_only": 2.6555555555555554,
+            "timeout_rate": 0.1,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              91,
+              93,
+              151,
+              144,
+              0
+            ],
+            "goal_distance_progress_mean": 2.53,
+            "oscillation_fraction_mean": 0.08826086956521738,
+            "path_efficiency_success_only": 1.0,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.3035575159738073,
+            "total_execution_steps": 479,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.265960700053256,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 20480,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_020480.zip",
+          "sha256": "131bc3862bb835e63d38bb76bf01f21a99a5777e125c520a43a5e26a3d685a13",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 89,
+            "success_rate": 0.89,
+            "success_wilson95_conditional_on_policy": [
+              0.8136853697209698,
+              0.9374586804477487
+            ],
+            "completion_rate": 0.89,
+            "mean_reward_v1": 8.398,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 5.02,
+            "mean_steps_success_only": 2.6741573033707864,
+            "timeout_rate": 0.11,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              98,
+              100,
+              156,
+              148,
+              0
+            ],
+            "goal_distance_progress_mean": 2.5,
+            "oscillation_fraction_mean": 0.08521739130434783,
+            "path_efficiency_success_only": 0.995505617977528,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.2942413502848164,
+            "total_execution_steps": 502,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.27393830014625564,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        },
+        {
+          "collected": 24576,
+          "checkpoint": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_024576.zip",
+          "sha256": "f052a5122c2aae441c2c4a6731daa7eb527a04b5a8eedeae42ee0d8bd0970f3e",
+          "evaluation": {
+            "episodes": 100,
+            "successes": 90,
+            "success_rate": 0.9,
+            "success_wilson95_conditional_on_policy": [
+              0.8256326956323347,
+              0.9447714583868639
+            ],
+            "completion_rate": 0.9,
+            "mean_reward_v1": 8.501,
+            "mean_collisions": 0.0,
+            "collision_rate_per_action": 0.0,
+            "mean_steps_all": 4.99,
+            "mean_steps_success_only": 2.8777777777777778,
+            "timeout_rate": 0.1,
+            "stay_fraction": 0.0,
+            "action_counts": [
+              88,
+              87,
+              164,
+              160,
+              0
+            ],
+            "goal_distance_progress_mean": 2.53,
+            "oscillation_fraction_mean": 0.09702898550724637,
+            "path_efficiency_success_only": 0.9806432748538012,
+            "mean_recovery_events": 0.0,
+            "mean_inference_ms": 0.3030430466815392,
+            "total_execution_steps": 499,
+            "total_execution_collisions": 0,
+            "total_episode_wall_seconds": 0.2746391994296573,
+            "effective_controllers": [
+              "ppo"
+            ],
+            "fallback_count": 0
+          }
+        }
+      ],
+      "training_wall_seconds": 14.864648600050714,
+      "training_cpu_seconds": 14.671875,
+      "total_run_wall_seconds": 18.81894009996904,
+      "total_run_cpu_seconds": 18.390625,
+      "peak_process_bytes": 307412992,
+      "stop_reason": "preregistered_timestep_cap",
+      "passed_threshold": false,
+      "episodes_logged": 5604
+    }
+  ],
+  "actual_collected": 73728,
+  "stage1_passed_all_seeds": false,
+  "stage2_attempted": false,
+  "wall_seconds": 57.72518670000136,
+  "final_test_rollouts": 0,
+  "world_model_implemented": false
+}

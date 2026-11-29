@@ -1,0 +1,34 @@
+{
+  "workflow": "Native Chrome UI via CUA; browser access host unavailable",
+  "url": "http://127.0.0.1:8502",
+  "actual_browser": true,
+  "command": "Move item A from Storage A to Assembly B",
+  "pickup": [
+    1,
+    1
+  ],
+  "dropoff": [
+    8,
+    8
+  ],
+  "steps": 16,
+  "reward": 9.4,
+  "collisions": 0,
+  "deliveries": 1,
+  "requested_controller": "astar",
+  "effective_controller": "astar",
+  "fallback": false,
+  "termination": "success",
+  "visually_observed": [
+    "grid",
+    "mission",
+    "task/action tables",
+    "final metrics"
+  ],
+  "screenshot": "Viewed directly in tool session; no screenshot file claimed",
+  "cleanup": "Created tab closed; temporary server PID26012 stopped",
+  "limits": [
+    "No trained PPO dashboard integration test",
+    "No exhaustive visual layout audit"
+  ]
+}

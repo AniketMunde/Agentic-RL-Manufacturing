@@ -1,0 +1,30 @@
+{
+  "protocol_sha256": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+  "maximum": 200000,
+  "runs": [
+    {
+      "run_id": "eb77eb002c4149d9948b3a70fa48df14",
+      "stage": 1,
+      "seed": 101,
+      "reserved": 24576,
+      "status": "completed",
+      "actual_collected": 24576
+    },
+    {
+      "run_id": "34ff421567c84154b9efa47291dda1f3",
+      "stage": 1,
+      "seed": 202,
+      "reserved": 24576,
+      "status": "completed",
+      "actual_collected": 24576
+    },
+    {
+      "run_id": "a72137f1e5824e7aa35ed0f2ac2747cf",
+      "stage": 1,
+      "seed": 303,
+      "reserved": 24576,
+      "status": "completed",
+      "actual_collected": 24576
+    }
+  ]
+}

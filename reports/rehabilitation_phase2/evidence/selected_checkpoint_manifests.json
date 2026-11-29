@@ -1,0 +1,500 @@
+[
+  {
+    "path": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_016384.zip",
+    "manifest": {
+      "sha256": "bf1606ba18575b436721a44b817a26145d1b0f2a867dafd601bd97ae5485c16b",
+      "model_hash": "bf1606ba18575b436721a44b817a26145d1b0f2a867dafd601bd97ae5485c16b",
+      "git_commit": "e8f4058ea89fa3462a06da72a51901c49de7ffe9",
+      "observation_schema_version": "manufacturing_observation_v2_full",
+      "observation_contract": {
+        "version": "manufacturing_observation_v2_full",
+        "dtype": "float32",
+        "range": [
+          0,
+          1
+        ],
+        "shapes": {
+          "context": [
+            8
+          ],
+          "grid": [
+            4,
+            4,
+            8
+          ],
+          "schedule": [
+            40,
+            4
+          ],
+          "tasks": [
+            1,
+            9
+          ]
+        },
+        "grid_channels": [
+          "static_occupancy",
+          "dynamic_occupancy",
+          "remaining_dynamic_lifetime",
+          "robot",
+          "active_pickup",
+          "active_dropoff",
+          "active_navigation_target",
+          "pending_pickups"
+        ],
+        "task_features": [
+          "pickup_row",
+          "pickup_col",
+          "dropoff_row",
+          "dropoff_col",
+          "priority",
+          "pending",
+          "picked",
+          "completed",
+          "active"
+        ],
+        "context_features": [
+          "carrying",
+          "delivery_fraction",
+          "remaining_budget",
+          "active_priority",
+          "active_index",
+          "elapsed_budget",
+          "full_observation",
+          "tasks_remaining_fraction"
+        ],
+        "schedule_features": [
+          "birth",
+          "row",
+          "col",
+          "lifetime"
+        ],
+        "coordinates_normalization": "row/(rows-1), col/(cols-1)",
+        "time_normalization": "steps/max_steps",
+        "priority_normalization": "priority/3",
+        "event_semantics": "birth before action; blocks action indices step..step+lifetime-1",
+        "information_access": "same observation for all non-oracle controllers"
+      },
+      "environment_version": "manufacturing_v2_curriculum_finite_v1",
+      "curriculum_stage": 1,
+      "reward_variant": "reward_v1",
+      "training_seed": 101,
+      "scenario_generator_version": "phase2_curriculum_v1",
+      "configuration_hash": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+      "protocol_sha256": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+      "dependency_lock_sha256": "66d81e8b17df88d8a32c4ea409b1011e32bd5d788f5e0aa9aaeb72ac79e7d8f1",
+      "actual_training_timesteps": 16384,
+      "parent_checkpoint": null,
+      "parent_training_timesteps": 0,
+      "hardware": {
+        "device": "cpu",
+        "torch_threads": 1,
+        "logical_cpus": 16,
+        "platform": "Windows-10-10.0.26300-SP0",
+        "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+      },
+      "training_duration_seconds": 9.34219860000303,
+      "run_elapsed_seconds": 14.092242599988822,
+      "validation_checkpoint_selection": "Validation lexicographic max success, completion, fewer collisions, fewer all-episode steps, then earliest collected timestep. Zero-step checkpoint ineligible. All checkpoints retained. Repeated selection makes intervals descriptive, not confirmatory.",
+      "validation": {
+        "episodes": 100,
+        "successes": 100,
+        "success_rate": 1.0,
+        "success_wilson95_conditional_on_policy": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "completion_rate": 1.0,
+        "mean_reward_v1": 9.722000000000001,
+        "mean_collisions": 0.0,
+        "collision_rate_per_action": 0.0,
+        "mean_steps_all": 2.78,
+        "mean_steps_success_only": 2.78,
+        "timeout_rate": 0.0,
+        "stay_fraction": 0.0,
+        "action_counts": [
+          64,
+          81,
+          65,
+          68,
+          0
+        ],
+        "goal_distance_progress_mean": 2.78,
+        "oscillation_fraction_mean": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 0.0,
+        "mean_inference_ms": 0.3043518499374234,
+        "total_execution_steps": 278,
+        "total_execution_collisions": 0,
+        "total_episode_wall_seconds": 0.1697416003444232,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "eligible_for_selection": true,
+      "source_hashes": {
+        "experiments/run_training.py": "5411b113b63dc1472c0cde46fc0fa8ed56272f658e572c3c4dc0199f3c1f6ec8",
+        "src/agents/__init__.py": "8087144b7c1d596605fd31528490eee79e5c15e6c96ea4983a4081d13a1d9f34",
+        "src/agents/evaluator_agent.py": "055c98a0098f7290038118e2a3cba92cd04c78861a7374e221da295048695e6d",
+        "src/agents/executor_agent.py": "486285b8f7d89b64128fb9d054d9f2b91eb9d40698db0b8d2797564c6f389aa5",
+        "src/agents/orchestrator.py": "15d9d215c57d0cf4a579c49cbb88ea5120c12138242c8e9f4567d3011fa36bfe",
+        "src/agents/planner_agent.py": "22dc9bad0d11ea29c8560078feb44d8061b08c9c7fd4daa9237596552feb4172",
+        "src/agents/recovery_agent.py": "3dfb81922b9208fd86e01a4b9745a69df99af7bbf0be172fed7c15d4b2d3c58b",
+        "src/api/main.py": "6fbc975116c8c1f66ab8130085f80fb0ba4f48f350614199e8708a55841fa8fe",
+        "src/dashboard/dashboard.py": "386274287bc01d182c21372a7131f83ff4da7533260749cbbe77ac03efcdd07e",
+        "src/domain.py": "e91b408a9f22429bfc934f6fd55241258f88320c108b0795d32a5b62b88f8c6b",
+        "src/env/__init__.py": "b8350e86f2bf8bd91692853797f9ad4a9b8d64e8679ba7a9301e16416e60ed6d",
+        "src/env/manufacturing_env.py": "599dc2abba685ff0e84e243d582c83be94764bd62ed61af11ac0b0793dc49978",
+        "src/execution.py": "6ccbb77fbbc1fffa904af480e0f6580b4543c13b71f85a12f4c9853eb1c29ee4",
+        "src/recovery.py": "81d93586c10cfffc1e33dafec555b310ee2ca4d1f7dab7ffff66bef3ff481931",
+        "src/rl/__init__.py": "4d99346807ef0f5c05bcc3d54c1023f17c003b6f2921de234b2dd8f57503001a",
+        "src/rl/evaluate.py": "205d921a72392a7482718ef2096fe17a286ee1f94c2cb1d92b030f2e503b322d",
+        "src/rl/phase2/__init__.py": "6cc3e5d0482ecd71b50e3d5c5f48bd76fb583e7a786493fe4f5e28dfd97888af",
+        "src/rl/phase2/curriculum.py": "16890c7220f1d2d414ef0d4802879fe914c7554da6a983e5534a23650a61f070",
+        "src/rl/phase2/evaluation.py": "d29aa3c651103c8cb12a1750e791df1f3b3e91604dc9439e90483b60b947dbf0",
+        "src/rl/phase2/pilot.py": "956998e631f58c6789066c468619516dd275321e1f1a0f478b0606e441cd50a4",
+        "src/rl/phase2/protocol.py": "a92222b31a3c6319f657b7044728167076c093fc4cb93c9824e0096c262fe41a",
+        "src/rl/rule_based.py": "47c5905560d787911fe6f6ab2e0290f04dc196317cd9d4ecf89f6bd615829ed5",
+        "src/rl/train.py": "58662cc160463fea8b39837dada6c5ef5c84f7317ecc866c7d8fc8bff54b757a",
+        "src/scenarios.py": "17bf1793293c37941371b3bb257bfa1ed99788778491a52f2494fbd46c9bf266",
+        "src/service.py": "83cd82633281b355d3e41004feb75f44a820974023bd95a500c388fd839a01fd",
+        "src/utils/metrics.py": "b8c211a68d990402478b09a0f662d6f6b063259939fff08763c8013c19808aa7",
+        "src/utils/path_planning.py": "739d4f62f9fcb9bcb6aea6947059fdc2e2c6ae1c250a28a17dd9e7867bb57e2c",
+        "src/utils/visualization.py": "c18a9d9ad02168049c540003940a75bcc49269db2816abbe4fd1f0002caac250"
+      },
+      "fallback_allowed": false
+    }
+  },
+  {
+    "path": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_012288.zip",
+    "manifest": {
+      "sha256": "39a057aa0602e36e1caf54f81ad903207649656579d684d090ed15dafdd99d89",
+      "model_hash": "39a057aa0602e36e1caf54f81ad903207649656579d684d090ed15dafdd99d89",
+      "git_commit": "e8f4058ea89fa3462a06da72a51901c49de7ffe9",
+      "observation_schema_version": "manufacturing_observation_v2_full",
+      "observation_contract": {
+        "version": "manufacturing_observation_v2_full",
+        "dtype": "float32",
+        "range": [
+          0,
+          1
+        ],
+        "shapes": {
+          "context": [
+            8
+          ],
+          "grid": [
+            4,
+            4,
+            8
+          ],
+          "schedule": [
+            40,
+            4
+          ],
+          "tasks": [
+            1,
+            9
+          ]
+        },
+        "grid_channels": [
+          "static_occupancy",
+          "dynamic_occupancy",
+          "remaining_dynamic_lifetime",
+          "robot",
+          "active_pickup",
+          "active_dropoff",
+          "active_navigation_target",
+          "pending_pickups"
+        ],
+        "task_features": [
+          "pickup_row",
+          "pickup_col",
+          "dropoff_row",
+          "dropoff_col",
+          "priority",
+          "pending",
+          "picked",
+          "completed",
+          "active"
+        ],
+        "context_features": [
+          "carrying",
+          "delivery_fraction",
+          "remaining_budget",
+          "active_priority",
+          "active_index",
+          "elapsed_budget",
+          "full_observation",
+          "tasks_remaining_fraction"
+        ],
+        "schedule_features": [
+          "birth",
+          "row",
+          "col",
+          "lifetime"
+        ],
+        "coordinates_normalization": "row/(rows-1), col/(cols-1)",
+        "time_normalization": "steps/max_steps",
+        "priority_normalization": "priority/3",
+        "event_semantics": "birth before action; blocks action indices step..step+lifetime-1",
+        "information_access": "same observation for all non-oracle controllers"
+      },
+      "environment_version": "manufacturing_v2_curriculum_finite_v1",
+      "curriculum_stage": 1,
+      "reward_variant": "reward_v1",
+      "training_seed": 202,
+      "scenario_generator_version": "phase2_curriculum_v1",
+      "configuration_hash": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+      "protocol_sha256": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+      "dependency_lock_sha256": "66d81e8b17df88d8a32c4ea409b1011e32bd5d788f5e0aa9aaeb72ac79e7d8f1",
+      "actual_training_timesteps": 12288,
+      "parent_checkpoint": null,
+      "parent_training_timesteps": 0,
+      "hardware": {
+        "device": "cpu",
+        "torch_threads": 1,
+        "logical_cpus": 16,
+        "platform": "Windows-10-10.0.26300-SP0",
+        "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+      },
+      "training_duration_seconds": 7.390773400024045,
+      "run_elapsed_seconds": 9.84861769998679,
+      "validation_checkpoint_selection": "Validation lexicographic max success, completion, fewer collisions, fewer all-episode steps, then earliest collected timestep. Zero-step checkpoint ineligible. All checkpoints retained. Repeated selection makes intervals descriptive, not confirmatory.",
+      "validation": {
+        "episodes": 100,
+        "successes": 100,
+        "success_rate": 1.0,
+        "success_wilson95_conditional_on_policy": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "completion_rate": 1.0,
+        "mean_reward_v1": 9.722000000000001,
+        "mean_collisions": 0.0,
+        "collision_rate_per_action": 0.0,
+        "mean_steps_all": 2.78,
+        "mean_steps_success_only": 2.78,
+        "timeout_rate": 0.0,
+        "stay_fraction": 0.0,
+        "action_counts": [
+          64,
+          81,
+          65,
+          68,
+          0
+        ],
+        "goal_distance_progress_mean": 2.78,
+        "oscillation_fraction_mean": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 0.0,
+        "mean_inference_ms": 0.30215168377617374,
+        "total_execution_steps": 278,
+        "total_execution_collisions": 0,
+        "total_episode_wall_seconds": 0.1683541001402773,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "eligible_for_selection": true,
+      "source_hashes": {
+        "experiments/run_training.py": "5411b113b63dc1472c0cde46fc0fa8ed56272f658e572c3c4dc0199f3c1f6ec8",
+        "src/agents/__init__.py": "8087144b7c1d596605fd31528490eee79e5c15e6c96ea4983a4081d13a1d9f34",
+        "src/agents/evaluator_agent.py": "055c98a0098f7290038118e2a3cba92cd04c78861a7374e221da295048695e6d",
+        "src/agents/executor_agent.py": "486285b8f7d89b64128fb9d054d9f2b91eb9d40698db0b8d2797564c6f389aa5",
+        "src/agents/orchestrator.py": "15d9d215c57d0cf4a579c49cbb88ea5120c12138242c8e9f4567d3011fa36bfe",
+        "src/agents/planner_agent.py": "22dc9bad0d11ea29c8560078feb44d8061b08c9c7fd4daa9237596552feb4172",
+        "src/agents/recovery_agent.py": "3dfb81922b9208fd86e01a4b9745a69df99af7bbf0be172fed7c15d4b2d3c58b",
+        "src/api/main.py": "6fbc975116c8c1f66ab8130085f80fb0ba4f48f350614199e8708a55841fa8fe",
+        "src/dashboard/dashboard.py": "386274287bc01d182c21372a7131f83ff4da7533260749cbbe77ac03efcdd07e",
+        "src/domain.py": "e91b408a9f22429bfc934f6fd55241258f88320c108b0795d32a5b62b88f8c6b",
+        "src/env/__init__.py": "b8350e86f2bf8bd91692853797f9ad4a9b8d64e8679ba7a9301e16416e60ed6d",
+        "src/env/manufacturing_env.py": "599dc2abba685ff0e84e243d582c83be94764bd62ed61af11ac0b0793dc49978",
+        "src/execution.py": "6ccbb77fbbc1fffa904af480e0f6580b4543c13b71f85a12f4c9853eb1c29ee4",
+        "src/recovery.py": "81d93586c10cfffc1e33dafec555b310ee2ca4d1f7dab7ffff66bef3ff481931",
+        "src/rl/__init__.py": "4d99346807ef0f5c05bcc3d54c1023f17c003b6f2921de234b2dd8f57503001a",
+        "src/rl/evaluate.py": "205d921a72392a7482718ef2096fe17a286ee1f94c2cb1d92b030f2e503b322d",
+        "src/rl/phase2/__init__.py": "6cc3e5d0482ecd71b50e3d5c5f48bd76fb583e7a786493fe4f5e28dfd97888af",
+        "src/rl/phase2/curriculum.py": "16890c7220f1d2d414ef0d4802879fe914c7554da6a983e5534a23650a61f070",
+        "src/rl/phase2/evaluation.py": "d29aa3c651103c8cb12a1750e791df1f3b3e91604dc9439e90483b60b947dbf0",
+        "src/rl/phase2/pilot.py": "956998e631f58c6789066c468619516dd275321e1f1a0f478b0606e441cd50a4",
+        "src/rl/phase2/protocol.py": "a92222b31a3c6319f657b7044728167076c093fc4cb93c9824e0096c262fe41a",
+        "src/rl/rule_based.py": "47c5905560d787911fe6f6ab2e0290f04dc196317cd9d4ecf89f6bd615829ed5",
+        "src/rl/train.py": "58662cc160463fea8b39837dada6c5ef5c84f7317ecc866c7d8fc8bff54b757a",
+        "src/scenarios.py": "17bf1793293c37941371b3bb257bfa1ed99788778491a52f2494fbd46c9bf266",
+        "src/service.py": "83cd82633281b355d3e41004feb75f44a820974023bd95a500c388fd839a01fd",
+        "src/utils/metrics.py": "b8c211a68d990402478b09a0f662d6f6b063259939fff08763c8013c19808aa7",
+        "src/utils/path_planning.py": "739d4f62f9fcb9bcb6aea6947059fdc2e2c6ae1c250a28a17dd9e7867bb57e2c",
+        "src/utils/visualization.py": "c18a9d9ad02168049c540003940a75bcc49269db2816abbe4fd1f0002caac250"
+      },
+      "fallback_allowed": false
+    }
+  },
+  {
+    "path": "runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_016384.zip",
+    "manifest": {
+      "sha256": "12fd0b6285106298af4dbe20ae875c318992ce8e3c20a961d0559602e50179d6",
+      "model_hash": "12fd0b6285106298af4dbe20ae875c318992ce8e3c20a961d0559602e50179d6",
+      "git_commit": "e8f4058ea89fa3462a06da72a51901c49de7ffe9",
+      "observation_schema_version": "manufacturing_observation_v2_full",
+      "observation_contract": {
+        "version": "manufacturing_observation_v2_full",
+        "dtype": "float32",
+        "range": [
+          0,
+          1
+        ],
+        "shapes": {
+          "context": [
+            8
+          ],
+          "grid": [
+            4,
+            4,
+            8
+          ],
+          "schedule": [
+            40,
+            4
+          ],
+          "tasks": [
+            1,
+            9
+          ]
+        },
+        "grid_channels": [
+          "static_occupancy",
+          "dynamic_occupancy",
+          "remaining_dynamic_lifetime",
+          "robot",
+          "active_pickup",
+          "active_dropoff",
+          "active_navigation_target",
+          "pending_pickups"
+        ],
+        "task_features": [
+          "pickup_row",
+          "pickup_col",
+          "dropoff_row",
+          "dropoff_col",
+          "priority",
+          "pending",
+          "picked",
+          "completed",
+          "active"
+        ],
+        "context_features": [
+          "carrying",
+          "delivery_fraction",
+          "remaining_budget",
+          "active_priority",
+          "active_index",
+          "elapsed_budget",
+          "full_observation",
+          "tasks_remaining_fraction"
+        ],
+        "schedule_features": [
+          "birth",
+          "row",
+          "col",
+          "lifetime"
+        ],
+        "coordinates_normalization": "row/(rows-1), col/(cols-1)",
+        "time_normalization": "steps/max_steps",
+        "priority_normalization": "priority/3",
+        "event_semantics": "birth before action; blocks action indices step..step+lifetime-1",
+        "information_access": "same observation for all non-oracle controllers"
+      },
+      "environment_version": "manufacturing_v2_curriculum_finite_v1",
+      "curriculum_stage": 1,
+      "reward_variant": "reward_v1",
+      "training_seed": 303,
+      "scenario_generator_version": "phase2_curriculum_v1",
+      "configuration_hash": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+      "protocol_sha256": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+      "dependency_lock_sha256": "66d81e8b17df88d8a32c4ea409b1011e32bd5d788f5e0aa9aaeb72ac79e7d8f1",
+      "actual_training_timesteps": 16384,
+      "parent_checkpoint": null,
+      "parent_training_timesteps": 0,
+      "hardware": {
+        "device": "cpu",
+        "torch_threads": 1,
+        "logical_cpus": 16,
+        "platform": "Windows-10-10.0.26300-SP0",
+        "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+      },
+      "training_duration_seconds": 9.521276600076817,
+      "run_elapsed_seconds": 12.719873399997596,
+      "validation_checkpoint_selection": "Validation lexicographic max success, completion, fewer collisions, fewer all-episode steps, then earliest collected timestep. Zero-step checkpoint ineligible. All checkpoints retained. Repeated selection makes intervals descriptive, not confirmatory.",
+      "validation": {
+        "episodes": 100,
+        "successes": 90,
+        "success_rate": 0.9,
+        "success_wilson95_conditional_on_policy": [
+          0.8256326956323347,
+          0.9447714583868639
+        ],
+        "completion_rate": 0.9,
+        "mean_reward_v1": 8.521,
+        "mean_collisions": 0.0,
+        "collision_rate_per_action": 0.0,
+        "mean_steps_all": 4.79,
+        "mean_steps_success_only": 2.6555555555555554,
+        "timeout_rate": 0.1,
+        "stay_fraction": 0.0,
+        "action_counts": [
+          91,
+          93,
+          151,
+          144,
+          0
+        ],
+        "goal_distance_progress_mean": 2.53,
+        "oscillation_fraction_mean": 0.08826086956521738,
+        "path_efficiency_success_only": 1.0,
+        "mean_recovery_events": 0.0,
+        "mean_inference_ms": 0.3035575159738073,
+        "total_execution_steps": 479,
+        "total_execution_collisions": 0,
+        "total_episode_wall_seconds": 0.265960700053256,
+        "effective_controllers": [
+          "ppo"
+        ],
+        "fallback_count": 0
+      },
+      "eligible_for_selection": true,
+      "source_hashes": {
+        "experiments/run_training.py": "5411b113b63dc1472c0cde46fc0fa8ed56272f658e572c3c4dc0199f3c1f6ec8",
+        "src/agents/__init__.py": "8087144b7c1d596605fd31528490eee79e5c15e6c96ea4983a4081d13a1d9f34",
+        "src/agents/evaluator_agent.py": "055c98a0098f7290038118e2a3cba92cd04c78861a7374e221da295048695e6d",
+        "src/agents/executor_agent.py": "486285b8f7d89b64128fb9d054d9f2b91eb9d40698db0b8d2797564c6f389aa5",
+        "src/agents/orchestrator.py": "15d9d215c57d0cf4a579c49cbb88ea5120c12138242c8e9f4567d3011fa36bfe",
+        "src/agents/planner_agent.py": "22dc9bad0d11ea29c8560078feb44d8061b08c9c7fd4daa9237596552feb4172",
+        "src/agents/recovery_agent.py": "3dfb81922b9208fd86e01a4b9745a69df99af7bbf0be172fed7c15d4b2d3c58b",
+        "src/api/main.py": "6fbc975116c8c1f66ab8130085f80fb0ba4f48f350614199e8708a55841fa8fe",
+        "src/dashboard/dashboard.py": "386274287bc01d182c21372a7131f83ff4da7533260749cbbe77ac03efcdd07e",
+        "src/domain.py": "e91b408a9f22429bfc934f6fd55241258f88320c108b0795d32a5b62b88f8c6b",
+        "src/env/__init__.py": "b8350e86f2bf8bd91692853797f9ad4a9b8d64e8679ba7a9301e16416e60ed6d",
+        "src/env/manufacturing_env.py": "599dc2abba685ff0e84e243d582c83be94764bd62ed61af11ac0b0793dc49978",
+        "src/execution.py": "6ccbb77fbbc1fffa904af480e0f6580b4543c13b71f85a12f4c9853eb1c29ee4",
+        "src/recovery.py": "81d93586c10cfffc1e33dafec555b310ee2ca4d1f7dab7ffff66bef3ff481931",
+        "src/rl/__init__.py": "4d99346807ef0f5c05bcc3d54c1023f17c003b6f2921de234b2dd8f57503001a",
+        "src/rl/evaluate.py": "205d921a72392a7482718ef2096fe17a286ee1f94c2cb1d92b030f2e503b322d",
+        "src/rl/phase2/__init__.py": "6cc3e5d0482ecd71b50e3d5c5f48bd76fb583e7a786493fe4f5e28dfd97888af",
+        "src/rl/phase2/curriculum.py": "16890c7220f1d2d414ef0d4802879fe914c7554da6a983e5534a23650a61f070",
+        "src/rl/phase2/evaluation.py": "d29aa3c651103c8cb12a1750e791df1f3b3e91604dc9439e90483b60b947dbf0",
+        "src/rl/phase2/pilot.py": "956998e631f58c6789066c468619516dd275321e1f1a0f478b0606e441cd50a4",
+        "src/rl/phase2/protocol.py": "a92222b31a3c6319f657b7044728167076c093fc4cb93c9824e0096c262fe41a",
+        "src/rl/rule_based.py": "47c5905560d787911fe6f6ab2e0290f04dc196317cd9d4ecf89f6bd615829ed5",
+        "src/rl/train.py": "58662cc160463fea8b39837dada6c5ef5c84f7317ecc866c7d8fc8bff54b757a",
+        "src/scenarios.py": "17bf1793293c37941371b3bb257bfa1ed99788778491a52f2494fbd46c9bf266",
+        "src/service.py": "83cd82633281b355d3e41004feb75f44a820974023bd95a500c388fd839a01fd",
+        "src/utils/metrics.py": "b8c211a68d990402478b09a0f662d6f6b063259939fff08763c8013c19808aa7",
+        "src/utils/path_planning.py": "739d4f62f9fcb9bcb6aea6947059fdc2e2c6ae1c250a28a17dd9e7867bb57e2c",
+        "src/utils/visualization.py": "c18a9d9ad02168049c540003940a75bcc49269db2816abbe4fd1f0002caac250"
+      },
+      "fallback_allowed": false
+    }
+  }
+]

@@ -120,3 +120,22 @@ def test_curriculum_validation_rejects_unknown_stage_and_seed_namespace_overflow
     with pytest.raises(ValueError):CurriculumEnv(0)
     with pytest.raises(ValueError):seed_for(1,'training',100000)
     with pytest.raises(ValueError):TrainingAdapter(CurriculumEnv(1),'unknown')
+
+
+def test_protocol_exact_validation_seed_ledger_and_explicit_untrained_stage_exception():
+    root=Path(__file__).resolve().parents[2]
+    protocol=json.loads((root/'reports/rehabilitation_phase2/protocol_v1.json').read_text())
+    bank=json.loads((root/protocol['bank_manifest']).read_text())
+    deviations=json.loads((root/'reports/rehabilitation_phase2/evidence/protocol_deviations.json').read_text())
+    campaign=json.loads((root/'reports/rehabilitation_phase2/evidence/campaign_result.json').read_text())
+    for stage in STAGES:
+        actual=sorted(e['seed'] for e in bank['entries'] if e['stage']==stage and e['role']=='validation')
+        declared=sorted(protocol['validation_seeds'][str(stage)])
+        if stage==2:
+            correction=next(d for d in deviations if d['id']=='D1')
+            assert actual==correction['actual_frozen_bank_validation_seeds']
+            assert declared==correction['original_declared_validation_seeds']
+            assert not correction['training_affected'] and not campaign['stage2_attempted']
+            assert actual!=declared
+        else:
+            assert actual==declared

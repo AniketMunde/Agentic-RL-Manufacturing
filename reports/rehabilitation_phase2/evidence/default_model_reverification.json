@@ -1,0 +1,86 @@
+{
+  "parameters": 218118,
+  "policy": "MultiInputActorCriticPolicy(\n  (features_extractor): CombinedExtractor(\n    (extractors): ModuleDict(\n      (context): Flatten(start_dim=1, end_dim=-1)\n      (grid): Flatten(start_dim=1, end_dim=-1)\n      (schedule): Flatten(start_dim=1, end_dim=-1)\n      (tasks): Flatten(start_dim=1, end_dim=-1)\n    )\n  )\n  (pi_features_extractor): CombinedExtractor(\n    (extractors): ModuleDict(\n      (context): Flatten(start_dim=1, end_dim=-1)\n      (grid): Flatten(start_dim=1, end_dim=-1)\n      (schedule): Flatten(start_dim=1, end_dim=-1)\n      (tasks): Flatten(start_dim=1, end_dim=-1)\n    )\n  )\n  (vf_features_extractor): CombinedExtractor(\n    (extractors): ModuleDict(\n      (context): Flatten(start_dim=1, end_dim=-1)\n      (grid): Flatten(start_dim=1, end_dim=-1)\n      (schedule): Flatten(start_dim=1, end_dim=-1)\n      (tasks): Flatten(start_dim=1, end_dim=-1)\n    )\n  )\n  (mlp_extractor): MlpExtractor(\n    (policy_net): Sequential(\n      (0): Linear(in_features=1635, out_features=64, bias=True)\n      (1): Tanh()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): Tanh()\n    )\n    (value_net): Sequential(\n      (0): Linear(in_features=1635, out_features=64, bias=True)\n      (1): Tanh()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): Tanh()\n    )\n  )\n  (action_net): Linear(in_features=64, out_features=5, bias=True)\n  (value_net): Linear(in_features=64, out_features=1, bias=True)\n)",
+  "feature_dimensions": 1635,
+  "feature_batch_shape": [
+    4,
+    1635
+  ],
+  "preprocessed_shapes": {
+    "context": [
+      4,
+      8
+    ],
+    "grid": [
+      4,
+      10,
+      10,
+      8
+    ],
+    "schedule": [
+      4,
+      200,
+      4
+    ],
+    "tasks": [
+      4,
+      3,
+      9
+    ]
+  },
+  "extractors": {
+    "context": "Flatten",
+    "grid": "Flatten",
+    "schedule": "Flatten",
+    "tasks": "Flatten"
+  },
+  "initial_action_probabilities": [
+    [
+      0.1997690200805664,
+      0.2002696692943573,
+      0.20068776607513428,
+      0.19967758655548096,
+      0.19959598779678345
+    ],
+    [
+      0.19911028444766998,
+      0.20070341229438782,
+      0.19991621375083923,
+      0.20037922263145447,
+      0.1998908519744873
+    ],
+    [
+      0.1997583508491516,
+      0.2003219723701477,
+      0.19951984286308289,
+      0.19936539232730865,
+      0.20103445649147034
+    ],
+    [
+      0.1994824856519699,
+      0.1999921351671219,
+      0.19965262711048126,
+      0.20016320049762726,
+      0.2007095366716385
+    ]
+  ],
+  "gradient_norms_backward_only_no_optimizer_step": {
+    "mlp_extractor.policy_net.0.weight": 0.035518914461135864,
+    "mlp_extractor.policy_net.0.bias": 0.005297534167766571,
+    "mlp_extractor.policy_net.2.weight": 0.006798821501433849,
+    "mlp_extractor.policy_net.2.bias": 0.00389570533297956,
+    "mlp_extractor.value_net.0.weight": 0.9004608392715454,
+    "mlp_extractor.value_net.0.bias": 0.15729710459709167,
+    "mlp_extractor.value_net.2.weight": 0.19919826090335846,
+    "mlp_extractor.value_net.2.bias": 0.11795539408922195,
+    "action_net.weight": 0.9615607261657715,
+    "action_net.bias": 0.4180411100387573,
+    "value_net.weight": 0.2865976095199585,
+    "value_net.bias": 0.12862513959407806
+  },
+  "finite_values": true,
+  "initialization": "SB3 orthogonal default, Adam eps=1e-5",
+  "num_timesteps_before_training": 0,
+  "terminal_handling": "Observed finite budget is absorbing in TrainingAdapter; no time-limit bootstrap",
+  "scope": "Fresh default-config construction/backward inspection only; no learn, optimizer step or checkpoint save"
+}
