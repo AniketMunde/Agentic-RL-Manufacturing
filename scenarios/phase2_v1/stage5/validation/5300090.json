@@ -1,0 +1,175 @@
+{
+  "scenario_id": "phase2-s5-validation-5300090",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    1,
+    0
+  ],
+  "static_obstacles": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      2
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        4,
+        3
+      ],
+      "dropoff": [
+        5,
+        5
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        4,
+        5
+      ],
+      "dropoff": [
+        2,
+        4
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        2,
+        4
+      ],
+      "dropoff": [
+        0,
+        3
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 120,
+  "seed": 5300090,
+  "dynamic_events": [
+    {
+      "step": 7,
+      "cell": [
+        4,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 11,
+      "cell": [
+        4,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 12,
+      "cell": [
+        5,
+        3
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 15,
+      "cell": [
+        4,
+        1
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 19,
+      "cell": [
+        0,
+        5
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 48,
+      "cell": [
+        5,
+        3
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 77,
+      "cell": [
+        2,
+        5
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 79,
+      "cell": [
+        4,
+        5
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 93,
+      "cell": [
+        1,
+        3
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 95,
+      "cell": [
+        4,
+        3
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 116,
+      "cell": [
+        0,
+        4
+      ],
+      "lifetime": 4
+    }
+  ],
+  "observation_mode": "full",
+  "role": "validation",
+  "mission_id": "phase2-s5-validation-5300090",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

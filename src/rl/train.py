@@ -76,8 +76,11 @@ def build_training_model(config):
                seed=settings.get('seed',42), device='cpu', verbose=0)
 
 
-def main(config_path='config.yaml'):
-    raise RuntimeError('PPO training is disabled in Phase 1. Review PHASE2_PPO_EXPERIMENT_PROPOSAL.md and authorize Phase 2 first.')
+def main(config_path='config.yaml', *, phase2_authorization=None, protocol_sha256=None):
+    if phase2_authorization is None or protocol_sha256 is None:
+        raise RuntimeError('PPO training is disabled without explicit Phase 2 authorization and a frozen protocol SHA-256.')
+    from .phase2.pilot import launch
+    return launch(config_path, protocol_sha256, phase2_authorization)
 
 
 if __name__ == '__main__':

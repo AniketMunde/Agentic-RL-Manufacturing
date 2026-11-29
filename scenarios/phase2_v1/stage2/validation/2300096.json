@@ -1,0 +1,37 @@
+{
+  "scenario_id": "phase2-s2-validation-2300096",
+  "grid_shape": [
+    4,
+    4
+  ],
+  "initial_robot": [
+    0,
+    2
+  ],
+  "static_obstacles": [],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        0,
+        3
+      ],
+      "dropoff": [
+        1,
+        0
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 40,
+  "seed": 2300096,
+  "dynamic_events": [],
+  "observation_mode": "full",
+  "role": "validation",
+  "mission_id": "phase2-s2-validation-2300096",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

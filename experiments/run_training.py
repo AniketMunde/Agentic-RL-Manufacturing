@@ -8,6 +8,9 @@ if ROOT not in sys.path:
 from src.rl.train import main
 
 if __name__ == '__main__':
-    parser=argparse.ArgumentParser(description='PPO training is disabled in Phase 1')
+    parser=argparse.ArgumentParser(description='Training requires a hash-bound Phase 2 protocol and explicit authorization')
     parser.add_argument('--config',default='config.yaml')
-    main(parser.parse_args().config)
+    parser.add_argument('--phase2-authorization')
+    parser.add_argument('--protocol-sha256')
+    args=parser.parse_args()
+    main(args.config,phase2_authorization=args.phase2_authorization,protocol_sha256=args.protocol_sha256)

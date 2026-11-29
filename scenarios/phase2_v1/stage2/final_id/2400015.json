@@ -1,0 +1,37 @@
+{
+  "scenario_id": "phase2-s2-final_id-2400015",
+  "grid_shape": [
+    4,
+    4
+  ],
+  "initial_robot": [
+    0,
+    3
+  ],
+  "static_obstacles": [],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        0,
+        2
+      ],
+      "dropoff": [
+        0,
+        1
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 40,
+  "seed": 2400015,
+  "dynamic_events": [],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "phase2-s2-final_id-2400015",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

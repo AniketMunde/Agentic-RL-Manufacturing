@@ -54,6 +54,8 @@ def select_controller(env, requested='astar', *, model_path=None, allow_fallback
         if not manifest_path.is_file():
             raise IncompatibleCheckpointError('Checkpoint has no v2 contract manifest; historical v1 PPO is unsupported')
         manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+        if 'curriculum_stage' in manifest and manifest['curriculum_stage'] != getattr(env, 'stage', None):
+            raise IncompatibleCheckpointError('Checkpoint requires its declared curriculum initialization and finite-budget semantics')
         if manifest.get('sha256') != identity or manifest.get('observation_contract') != json.loads(json.dumps(env.observation_contract())):
             raise IncompatibleCheckpointError('Checkpoint hash/observation contract does not match this scenario')
         from stable_baselines3 import PPO

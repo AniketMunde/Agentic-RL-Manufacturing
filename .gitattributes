@@ -1,6 +1,7 @@
 # Preserve scientific evidence byte-for-byte across Windows checkouts.
 reports/** -text
 scenarios/v2/** -text
+scenarios/phase2_v1/** -text
 artifacts/historical_v1/** -text
 *.pdf binary
 *.png binary
