@@ -1,100 +1,256 @@
-# Manufacturing research framework
+# Agentic RL Manufacturing
 
-A validated grid-world research foundation with explicit manufacturing missions,
-A* navigation, deterministic scenario replay and shared API/UI/CLI execution.
-This is a simulation prototype, not production robotics or autonomous-driving safety software.
+A research framework for grounded manufacturing missions, classical path planning,
+and reproducible reinforcement learning. The project investigates whether user
+instructions can determine an executable robot mission and whether learned
+navigation can be evaluated fairly against interpretable classical controllers.
 
-## Phase 2 pilot result
+## Current scientific status
 
-The bounded CPU pilot is **partially accepted: further diagnostics required**.
-Three Stage 1 seeds learned navigation, with selected validation success of 100%,
-100% and 90%. The preregistered 98% threshold required all three seeds to pass,
-so Stage 2 did not run. Actual training: 73,728 collected transitions; no fallback
-or final held-out evaluation. All 131 regression tests pass.
+**PHASE 2 PILOT PARTIALLY ACCEPTED — FURTHER DIAGNOSTICS REQUIRED.**
 
-See [acceptance and gates](reports/rehabilitation_phase2/PHASE2_ACCEPTANCE_REPORT.md),
-[frozen protocol](reports/rehabilitation_phase2/PHASE2_PREREGISTERED_PROTOCOL.md),
-[validation results](reports/rehabilitation_phase2/PPO_VALIDATION_RESULTS.md) and
-[failure analysis](reports/rehabilitation_phase2/POLICY_FAILURE_ANALYSIS.md).
-Checkpoints and raw logs live in the unique directory recorded by
-`reports/rehabilitation_phase2/evidence/campaign_location.json`; their hashes are
-indexed in `evidence/artifact_index.json`. They are curriculum-specific navigation
-models and are rejected by the general manufacturing API/dashboard contract.
-The closed pilot does not automatically spend its remaining budget.
+The completed CPU pilot studied **simplified Stage 1 single-goal navigation on an
+empty 4×4 grid**. The item is already carried at initialization. Pickup discovery,
+obstacles, temporary blockages and multiple tasks are absent from this trained task.
 
-## Supported runtime
+| Training seed | Selected validation success | Selected checkpoint step |
+| --- | ---: | ---: |
+| 101 | 100% | 16,384 |
+| 202 | 100% | 12,288 |
+| 303 | 90% | 16,384 |
+| Mean across three seeds | **96.7%** | — |
 
-Use Windows x64 CPython **3.10.11**. Core NumPy/Gymnasium/SB3/Torch versions remain
-the original declared versions. `requirements.txt` lists direct dependencies;
-`requirements.lock.txt` pins the verified Windows/Python 3.10 dependency closure.
-No installation or upgrade was performed during rehabilitation.
+Each policy used the same 100 validation missions. This does not constitute 300
+independent scenarios. The preregistered acceptance criterion required **every
+seed to reach at least 98% success**. Seed 303 missed that threshold, so Stage 2
+training did not start. Its ten failures were collision-free oscillatory timeouts.
 
-```powershell
-py -3.10 -m venv .venv-phase1
-.\.venv-phase1\Scripts\python.exe -m pip install -r requirements.lock.txt
-.\.venv-phase1\Scripts\python.exe -B -m pytest
-```
+| Stage 1 baseline | Validation success |
+| --- | ---: |
+| Random actions | 46% |
+| Always stay | 0% |
+| Greedy goal-directed heuristic | 100% |
+| A* | 100% |
 
-The original `.venv` is empty of application dependencies. Rehabilitation was
-tested using the existing base Python 3.10.11 installation. Creating/installing a
-fresh environment is a setup instruction, not an installation claimed as completed.
+Actual training collected **73,728 environment transitions**, or 24,576 per seed.
+PPO did not outperform A*, the full manufacturing curriculum has not been trained,
+and no learned world model has been implemented. The complete preserved research
+workspace currently passes **131 regression tests**, with 19 warnings.
 
-## Grounded missions
+![Stage 1 learning curves](reports/rehabilitation_phase2/plots/success.png)
 
-Locations live in `config.yaml`. Example:
+See the [acceptance report](reports/rehabilitation_phase2/PHASE2_ACCEPTANCE_REPORT.md),
+[validation results](reports/rehabilitation_phase2/PPO_VALIDATION_RESULTS.md),
+[failure analysis](reports/rehabilitation_phase2/POLICY_FAILURE_ANALYSIS.md), and
+[protocol deviation](reports/rehabilitation_phase2/PROTOCOL_DEVIATIONS.md). The latter
+documents a redundant Stage 2 seed-list annotation error; Stage 1's list matches
+exactly, and Stage 2 PPO was never run.
+
+## Environment, observations and actions
+
+The general manufacturing configuration is a 10×10 grid with 15 static obstacles,
+three ordered pickup/delivery tasks and a 200-step budget. These defaults differ
+from the trained 4×4 pilot. Tasks specify identity, item, endpoints, priority and
+status. Pickup/delivery occur on arrival: this is navigation and task progression,
+not physical manipulation. Static layouts must connect all required endpoints.
+
+Observation v2 is a Gymnasium Dict of float32 tensors bounded by [0, 1]. For grid
+dimensions R×C, N tasks and nominal horizon H:
+
+| Key | Shape | Information |
+| --- | --- | --- |
+| `grid` | `(R, C, 8)` | Static/dynamic occupancy, lifetime, robot, pickup, drop-off, active target and pending pickups |
+| `tasks` | `(N, 9)` | Normalized endpoints, priority, status and active flag |
+| `context` | `(8,)` | Carrying, progress, remaining budget, priority, elapsed time and observation mode |
+| `schedule` | `(H, 4)` | Future obstacle birth, position and lifetime in full mode |
+
+Actions are `0=up`, `1=down`, `2=left`, `3=right`, `4=stay`. Reward v1 logs time
+−0.1/action, collision −5/event, pickup +1 and delivery +10 separately.
+
+Temporary obstacles use exogenous schedules generated before execution, independent
+of the policy. Full mode gives all comparable controllers the same public future
+schedule: it is a **known-schedule benchmark**, not learned prediction. Partial
+mode hides timers/schedules and intentionally introduces partial observability.
+The pilot uses full mode without dynamic events. See the
+[observation contract](reports/rehabilitation_phase1/DOMAIN_AND_OBSERVATION_CONTRACTS.md).
+
+## Canonical execution and controllers
 
 ```text
-Move item A from Storage A to Assembly B
-Move item B from Warehouse D to Inspection C with priority 3
+instruction -> PlannerAgent -> validated TaskPlan -> explicit Scenario
+CLI / FastAPI / Streamlit -> ExecutionService -> RolloutRunner
+RolloutRunner -> controller -> environment -> StepRecord -> EpisodeResult
 ```
 
-Separate multiple instructions with semicolons or newlines. Unknown names,
-malformed commands, invalid coordinates and unreachable static scenarios raise
-explicit errors. A command's resolved pickup/dropoff is the mission actually run.
-Benchmark random tasks are a separately labeled scenario operating mode.
+`RolloutRunner` defines common initialization, action selection, task progression,
+costs, recovery, boundaries and trajectory semantics. Planner, Executor, Evaluator,
+Recovery and Orchestrator are software components, not independently learned agents.
 
-## Execution and validation
+The planner resolves named locations from `config.yaml` into actual task coordinates.
+Unknown locations, malformed commands and unreachable static missions raise explicit
+errors. Recovery preserves the original mission, robot state, progress and all costs;
+it can wait, invalidate/replan, explicitly switch controllers, or abort. It does not
+count a fresh random scene as repair and is not learned adaptation.
+
+A* uses cardinal unit-cost moves and a Manhattan heuristic. It replans from the
+actual observation and distinguishes reached goal, route, temporary blockage,
+unreachable route and invalid scenario. BFS diagnostics validate shortest paths
+on 150 seeded rectangular maps.
+
+PPO uses Stable-Baselines3 `MultiInputPolicy`, flattened Dict features, and separate
+two-layer 64-unit tanh actor/critic branches. The pilot has 305 features and 47,878
+parameters; the larger default manufacturing input has 218,118 parameters. Pilot
+settings include four CPU vector environments, 128 rollout steps per slot, batch64,
+ten epochs, LR0.0003, gamma0.99, GAE0.95, clip0.2, entropy coefficient0 and targetKL0.03.
+The [frozen protocol](reports/rehabilitation_phase2/protocol_v1.json) defines all
+conditions, including the absorbing finite-budget training adapter.
+
+Requested/effective controllers, checkpoint hashes and fallback reasons are explicit.
+Pure PPO results prohibit A* fallback. Curriculum checkpoints are rejected by the
+general manufacturing API/dashboard because their initialization/contracts differ.
+
+## Installation and execution
+
+Verified runtime: **Windows x64, CPython 3.10.11, CPU**. Direct dependencies are in
+`requirements.txt`; `requirements.lock.txt` records the verified dependency closure.
+Fresh-machine installation and other operating systems have not been validated.
 
 ```powershell
-py -3.10 -m uvicorn src.api.main:app
-py -3.10 -m streamlit run src/dashboard/dashboard.py
-py -3.10 experiments/run_evaluation.py --scenario scenarios/v2/development/development-v2-100.json --controllers astar
-py -3.10 -B -m pytest
+git clone https://github.com/AniketMunde/Agentic-RL-Manufacturing.git
+cd Agentic-RL-Manufacturing
+git switch rehabilitation/phase2
+py -3.10 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.lock.txt
 ```
 
-The API exposes `/health`, `/plan`, `/run_episode` and `/evaluate`. The dashboard,
-API and evaluator all delegate to `ExecutionService` / `RolloutRunner`. Run outputs
-use unique directories under `runs/phase1/`; original `results/` and `models/` are
-never overwritten. Requesting PPO requires a compatible checkpoint manifest.
-An unavailable/incompatible checkpoint is an explicit error unless the caller
-sets `allow_fallback=true`; requested/effective controllers and the reason are logged.
+The branch is available remotely only after publication has been verified. Use the
+virtual environment's Python for the following commands. No cloud GPU or LLM service
+is required.
 
-## Historical baseline and observation break
+```powershell
+# FastAPI: interactive documentation at http://127.0.0.1:8000/docs
+.\.venv\Scripts\python.exe -B -m uvicorn src.api.main:app --host 127.0.0.1 --port 8000
 
-The original PPO is a **historical unsuccessful controller**, not an accepted
-navigation model. It used a four-channel observation and a separate Python 3.13
-training stack; it cannot be loaded into observation v2. Original artifacts and
-the audit remain in place and are also hash-preserved in
-`artifacts/historical_v1/snapshot.zip` (excluded from Git to avoid a 29 MB duplicate).
-The small baseline manifest lists every archive member and SHA-256.
+# Streamlit: run in another terminal
+.\.venv\Scripts\python.exe -B -m streamlit run src/dashboard/dashboard.py
+```
 
-Full observation v2 provides active goals, task order/status/priority, remaining
-budget, separate occupancies/timers and the fixed future birth schedule to all
-controllers equally. This is a **schedule-aware deterministic benchmark**, not
-a prediction model. Partial mode intentionally masks timers/schedule. See
-`reports/rehabilitation_phase1/DOMAIN_AND_OBSERVATION_CONTRACTS.md`.
+Endpoints are `/health`, `/plan`, `/run_episode` and `/evaluate`. Example body for
+`POST /run_episode`:
 
-## Scope boundaries
+```json
+{
+  "command": "Move item A from Storage A to Assembly B",
+  "controller": "astar",
+  "seed": 0,
+  "max_steps": 200,
+  "allow_fallback": false
+}
+```
 
-Default PPO training remains disabled. The authorized Phase 2 entry point requires
-an explicit authorization/configuration and the exact frozen protocol SHA-256;
-it enforces stage progression and collected-transition caps. Unit tests construct
-**untrained** policies and forbid `PPO.learn`; the authorized pilot ran separately.
-No world model, driving simulator or extra LLM framework was added.
-Recovery is bounded deterministic wait/replan/invalidate/fallback/abort within the
-same mission; it is not learned adaptation. The frozen bank has separate development,
-training, validation and final-test roles; actual final-test-bank scenarios were
-not executed during Phase 1.
+Other grounded missions include `Move item B from Warehouse D to Inspection C with
+priority 3`. Separate multiple instructions with semicolons or newlines. Random
+benchmark tasks are a separate operating mode. Streamlit displays the actual mission,
+grid, actions, task progression, recovery, collisions, effective controller and result.
+Headless AppTest and an actual Chrome A* mission run were validated; this was not a
+trained PPO dashboard demonstration.
 
-See `reports/rehabilitation_phase1/PHASE1_ACCEPTANCE_REPORT.md` for measured gates,
-tests and limitations, and the Phase 2 proposal for work requiring further authorization.
+## Reproducible scenarios, evaluation and tests
+
+`scenarios/v2/` preserves the original 64-scene bank. `scenarios/phase2_v1/` contains
+820 separately versioned definitions across five stages: 80 debugging, 500 validation,
+120 final-ID and 120 distribution-shift scenarios. Final banks have been defined
+and hash-checked, **not executed**. Stage 1 splits ordered start–goal pairs; Stage 2
+hash-partitions mission triples; later stages separate wall-layout families. Different
+seeds alone are not treated as proof of independence.
+
+```powershell
+# Evaluate an existing development scenario through the canonical runner
+.\.venv\Scripts\python.exe -B experiments/run_evaluation.py --scenario scenarios/v2/development/development-v2-100.json --controllers astar
+
+# Generate a fresh bank without replacing frozen evidence
+.\.venv\Scripts\python.exe -B experiments/create_scenario_bank.py --output runs/reproduced_scenarios_v2
+
+# Full suite in the complete preserved research workspace
+.\.venv\Scripts\python.exe -B -m pytest src/tests -q
+```
+
+Latest verification: **131 passed, zero failures/errors/skips, 19 warnings**. Tests
+cover transitions/rewards, task grounding, observations, replay, A*/BFS correctness,
+same-mission recovery/costs, HTTP isolation, dashboard consistency, provenance,
+curriculum separation, shaping arithmetic, budgets and authorization guards. Unit
+tests forbid `PPO.learn`.
+
+Historical-preservation and legacy-checkpoint integration checks require local
+historical inputs. Archives and raw models are intentionally excluded from publication;
+a clean clone without those inputs cannot reproduce every artifact-dependent check.
+Reproducing software behavior and possessing the original private evidence are
+distinct requirements.
+
+Controllers use paired scenarios, equivalent information/budgets and common external
+success, completion, collision, timeout and step metrics. Action distributions,
+oscillation and latency accompany reward curves. Checkpoints are selected only on
+validation; repeated selection and three seeds limit statistical claims. New results
+use exclusive run directories and never overwrite historical CSV/NPY/checkpoints.
+
+| Material | Directory |
+| --- | --- |
+| Environment, controllers, agents, API and dashboard | `src/` |
+| Evaluation/training entry points and generation | `experiments/` |
+| Typed serialized scenario banks | `scenarios/` |
+| Phase 1 acceptance and contracts | `reports/rehabilitation_phase1/` |
+| Phase 2 protocol, results and limitations | `reports/rehabilitation_phase2/` |
+| Compact metrics and checkpoint provenance | `reports/rehabilitation_phase2/evidence/` |
+| Learning, collision, completion, reward and optimizer plots | `reports/rehabilitation_phase2/plots/` |
+
+## Checkpoints and training reproduction
+
+All 21 pilot checkpoints remain local. Three selected files are approximately624kB
+each. Their compact manifests and SHA-256 hashes are in
+[`selected_checkpoint_manifests.json`](reports/rehabilitation_phase2/evidence/selected_checkpoint_manifests.json).
+A redistribution license has not been confirmed, so weight publication is not enabled
+by this preparation. The historical PPO v1 policy was unsuccessful and is incompatible
+with observation v2; it is not a current accepted model.
+
+The exact recipe is `reports/rehabilitation_phase2/protocol_v1.json`, SHA-256
+`0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91`.
+It specifies seeds101/202/303, 24,576 actual transitions per seed and validation every
+4,096 transitions. Locked dependencies, generator definitions, source hashes and
+manifests record the remaining reproduction inputs.
+
+The guarded entry point is `experiments/run_training.py`, requiring `--config`,
+`--phase2-authorization` and `--protocol-sha256`. Its default invocation refuses to
+train. The original pilot is closed; additional learning requires a separately
+authorized protocol/budget. Existing campaign directories cannot be reused to
+silently overwrite outputs. No training is part of repository publication.
+
+## Limitations and future research
+
+- Only simplified Stage 1 PPO navigation was trained. The all-seed98% criterion
+  failed; pickup/delivery, obstacles, dynamics and multiple tasks remain untrained.
+- Seed303 can oscillate without staying or colliding. Zero collisions alone is
+  not successful navigation.
+- Full mode reveals future blockage schedules; no unknown-event prediction claim
+  follows from that setting.
+- Larger-grid shift definitions change the fixed flattened input shape. No shift
+  performance has been established.
+- Empty layouts share topology, validation is reused for selection, and only three
+  training seeds were studied. Historical failure causes remain unisolated.
+
+The next proposed study changes one factor, such as potential-based reward shaping
+or entropy regularization, under a matched-seed protocol. Successful pickup/delivery,
+static-layout, dynamic-blockage and multi-task studies would precede a confirmatory
+benchmark. Action-conditioned world models and autonomous driving are **future
+research directions only**. No robot hardware, production-readiness or automotive
+safety claim is made.
+
+## Publication and licensing boundaries
+
+Virtual environments, caches, IDE files, raw run logs, preservation archives,
+review-render images and model weights remain local. Historical evidence retains
+its original hashes. Machine-specific evidence requires privacy review of both the
+current tree and its Git history before publication.
+
+No project-wide redistribution license is currently declared. Third-party packages
+retain their own licenses. The audited Stable-Baselines3 excerpt's MIT license and
+upstream notice are reproduced in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
