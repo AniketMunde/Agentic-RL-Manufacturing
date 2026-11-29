@@ -1,0 +1,24 @@
+{
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch_runtime": "2.3.1+cpu",
+  "cuda_available": false,
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4",
+    "gymnasium": "0.29.1",
+    "stable-baselines3": "2.3.2",
+    "torch": "2.3.1",
+    "fastapi": "0.111.0",
+    "starlette": "0.37.2",
+    "uvicorn": "0.30.1",
+    "streamlit": "1.36.0",
+    "pytest": "8.2.2",
+    "httpx": "0.28.1",
+    "pydantic": "2.8.2",
+    "PyYAML": "6.0.1",
+    "pillow": "10.4.0"
+  }
+}

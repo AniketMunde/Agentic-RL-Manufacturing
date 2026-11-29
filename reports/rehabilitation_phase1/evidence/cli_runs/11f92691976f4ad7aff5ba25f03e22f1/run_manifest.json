@@ -1,0 +1,200 @@
+{
+  "version": "phase1_run_v1",
+  "scenario_sha256": "12aee816b79bb26e9bee5f222c56bb26df6af0973e240af301249eda3fd9191b",
+  "observation_contract": {
+    "version": "manufacturing_observation_v2_full",
+    "dtype": "float32",
+    "range": [
+      0,
+      1
+    ],
+    "shapes": {
+      "context": [
+        8
+      ],
+      "grid": [
+        10,
+        10,
+        8
+      ],
+      "schedule": [
+        200,
+        4
+      ],
+      "tasks": [
+        3,
+        9
+      ]
+    },
+    "grid_channels": [
+      "static_occupancy",
+      "dynamic_occupancy",
+      "remaining_dynamic_lifetime",
+      "robot",
+      "active_pickup",
+      "active_dropoff",
+      "active_navigation_target",
+      "pending_pickups"
+    ],
+    "task_features": [
+      "pickup_row",
+      "pickup_col",
+      "dropoff_row",
+      "dropoff_col",
+      "priority",
+      "pending",
+      "picked",
+      "completed",
+      "active"
+    ],
+    "context_features": [
+      "carrying",
+      "delivery_fraction",
+      "remaining_budget",
+      "active_priority",
+      "active_index",
+      "elapsed_budget",
+      "full_observation",
+      "tasks_remaining_fraction"
+    ],
+    "schedule_features": [
+      "birth",
+      "row",
+      "col",
+      "lifetime"
+    ],
+    "coordinates_normalization": "row/(rows-1), col/(cols-1)",
+    "time_normalization": "steps/max_steps",
+    "priority_normalization": "priority/3",
+    "event_semantics": "birth before action; blocks action indices step..step+lifetime-1",
+    "information_access": "same observation for all non-oracle controllers"
+  },
+  "reward_version": "reward_v1",
+  "controller": {
+    "requested_controller": "astar",
+    "effective_controller": "astar",
+    "observation_schema": "manufacturing_observation_v2_full",
+    "configuration": {
+      "replan_each_action": true
+    },
+    "checkpoint_identity": null,
+    "fallback_occurred": false,
+    "fallback_reason": null,
+    "oracle": false
+  },
+  "phase2_training_performed": false,
+  "configuration": {
+    "env": {
+      "observation_mode": "full",
+      "initial_robot": [
+        0,
+        0
+      ],
+      "grid_size": 10,
+      "num_obstacles": 15,
+      "num_tasks": 3,
+      "max_steps": 200,
+      "dynamic_block_prob": 0.02
+    },
+    "rl": {
+      "total_timesteps": 50000,
+      "learning_rate": 0.0003,
+      "n_envs": 4,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "model_path": "models/ppo_manufacturing.zip",
+      "seed": 42
+    },
+    "agent": {
+      "max_retries": 10
+    },
+    "locations": {
+      "Storage A": [
+        1,
+        1
+      ],
+      "Assembly B": [
+        8,
+        8
+      ],
+      "Inspection C": [
+        1,
+        8
+      ],
+      "Warehouse D": [
+        8,
+        1
+      ],
+      "storage": [
+        1,
+        1
+      ],
+      "assembly": [
+        8,
+        8
+      ],
+      "assembly station": [
+        8,
+        8
+      ],
+      "warehouse": [
+        8,
+        1
+      ],
+      "inspection": [
+        1,
+        8
+      ],
+      "delivery": [
+        1,
+        8
+      ]
+    }
+  },
+  "operating_mode": "benchmark",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "gymnasium": "0.29.1",
+    "stable-baselines3": "2.3.2",
+    "torch": "2.3.1",
+    "fastapi": "0.111.0",
+    "streamlit": "1.36.0"
+  },
+  "base_commit": "ab62bdaacfe5fe227d92769b406758b987884f82",
+  "source_sha256": {
+    "src/agents/__init__.py": "8087144b7c1d596605fd31528490eee79e5c15e6c96ea4983a4081d13a1d9f34",
+    "src/agents/evaluator_agent.py": "055c98a0098f7290038118e2a3cba92cd04c78861a7374e221da295048695e6d",
+    "src/agents/executor_agent.py": "bf57464a91f37bff504861554c6fe1a184698b2b2a31f5bd29c67893610e6491",
+    "src/agents/orchestrator.py": "ec228e3decf06dca87611e4f93cb9c7e9b2dba5992a150dc619209a2cae217c6",
+    "src/agents/planner_agent.py": "0362dd4d346b11954c565c5f17af6aea2141e37fe84fa444e86987fad7aabacb",
+    "src/agents/recovery_agent.py": "89b6aa05f86b88cd2d251d2ecf16f4a811bc5377e415e4ae93168c9b2016cb85",
+    "src/api/main.py": "af887c96b118ba828724db5c92131d09c5b2668e0e2b06cbe078fa5c98da25ec",
+    "src/dashboard/dashboard.py": "af5e0ebc2840551652802babca1003e3f6f2853951a8e437617a95ad541f70a5",
+    "src/domain.py": "e91b408a9f22429bfc934f6fd55241258f88320c108b0795d32a5b62b88f8c6b",
+    "src/env/__init__.py": "b8350e86f2bf8bd91692853797f9ad4a9b8d64e8679ba7a9301e16416e60ed6d",
+    "src/env/manufacturing_env.py": "ee591ba87b072cc878828ab3f3084b271123d0eab633d57ea86e260a20a3f733",
+    "src/execution.py": "7c9e03bd8714c3d38f2ddbbecd6c46b06dcb676ced82ba9550a751e56403c315",
+    "src/recovery.py": "81d93586c10cfffc1e33dafec555b310ee2ca4d1f7dab7ffff66bef3ff481931",
+    "src/rl/__init__.py": "792314a7f551e0a5f3da89bd0684b99a9078ef6963e48a979c655ffd74d67efc",
+    "src/rl/evaluate.py": "b8f5ba58c1f60172fe61da3b9458e1b4b7b51b9525f0839659d27e0745c674d8",
+    "src/rl/rule_based.py": "5c156ac4f6a16abd89e560bf64cd6f6f0a25bb7426aef49210258619f4d7fff3",
+    "src/rl/train.py": "d341e97db44200f6d989619ad41bd684d23599324340ec0e68caada03f65b4bd",
+    "src/scenarios.py": "17bf1793293c37941371b3bb257bfa1ed99788778491a52f2494fbd46c9bf266",
+    "src/service.py": "452bf2c688966a7745a28626ec092fccefc4a50ebacb420580d1605867477f7e",
+    "src/tests/conftest.py": "7e544ed9b6fbc4b33bf30fcafd4c562c328d58cd4c1b80d0e88aa104f2ff29d0",
+    "src/tests/test_agents.py": "ec8f43c64b4dde763a600a5abd55ddaef8fc64122e750af238d3ff2cbac94b12",
+    "src/tests/test_contracts.py": "3f4bca2bba4627f875e3b641518518af8c91a4722fd1d156ba7f9e379ddb48eb",
+    "src/tests/test_control_and_execution.py": "0182b08d14d87a5ec038ebe81ad2b4130fde570cdc128cfa1a3b96316d9b6fee",
+    "src/tests/test_dashboard_and_preservation.py": "78fca3618669c1337845990adc94f9322f8443a6515ec58051abb13f8d8da821",
+    "src/tests/test_env.py": "7c1fe5a1e339119babe7ec21a92683ec1405df3e7e6696ff7fc03796f4bf1500",
+    "src/tests/test_environment_v2.py": "7ab295d5795389c9167d7f2e2786c1ced845d7f7eac5c96815f940421cc86b68",
+    "src/tests/test_rl.py": "94096e395f4651156bf5135044edf4dc0dfc7751398daeefcbe81731b990fa66",
+    "src/tests/test_scenario_bank.py": "6f4b45ce73961af8448bae0f5efb195820b3f06a339eb61d1443d3cbac23bcaa",
+    "src/tests/test_service_and_http.py": "9a9caa318648625e6437b8184e82bfc4f1a34740592bd6a214c34c22554c9853",
+    "src/tests/test_training_contract.py": "09a6b05d4e7a35ab94a304a4e30331c2284905bfd764a573495d28bc793642d5",
+    "src/utils/metrics.py": "bc33ac585c3c706f84595c185d710a0652ec607c27919eb79330496ba9a74b6a",
+    "src/utils/path_planning.py": "739d4f62f9fcb9bcb6aea6947059fdc2e2c6ae1c250a28a17dd9e7867bb57e2c",
+    "src/utils/visualization.py": "c18a9d9ad02168049c540003940a75bcc49269db2816abbe4fd1f0002caac250"
+  }
+}

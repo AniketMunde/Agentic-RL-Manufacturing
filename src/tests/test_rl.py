@@ -14,8 +14,8 @@ from src.env.manufacturing_env import ManufacturingEnv
 from src.rl.rule_based import RuleBasedAgent
 
 
-def test_rule_based_agent_runs_episode() -> None:
-    env = ManufacturingEnv(grid_size=4, num_obstacles=1, num_tasks=1, max_steps=50, dynamic_block_prob=0.0)
+def test_rule_based_agent_runs_episode(scenario) -> None:
+    env = ManufacturingEnv(scenario=scenario)
     agent = RuleBasedAgent(env)
     result = agent.run_episode(render=False)
     # Ensure required keys are present
@@ -30,3 +30,5 @@ def test_rule_based_agent_runs_episode() -> None:
     assert isinstance(result["collisions"], int)
     assert isinstance(result["tasks_completed"], int)
     assert isinstance(result["success"], bool)
+    assert result['success'] and result['steps'] == 2 and result['tasks_completed'] == 1
+    assert result['final_state']['tasks'][0]['task_id'] == 't1'

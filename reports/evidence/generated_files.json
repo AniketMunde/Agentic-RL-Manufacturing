@@ -1,0 +1,786 @@
+[
+  {
+    "path": "reports/00_EXECUTIVE_SUMMARY.md",
+    "bytes": 5827
+  },
+  {
+    "path": "reports/01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "bytes": 21039
+  },
+  {
+    "path": "reports/02_SYSTEM_ARCHITECTURE_AND_EXECUTION_FLOW.md",
+    "bytes": 11011
+  },
+  {
+    "path": "reports/03_RL_AND_PPO_TECHNICAL_DEEP_DIVE.md",
+    "bytes": 21673
+  },
+  {
+    "path": "reports/04_TESTING_AND_EXPERIMENTAL_VALIDATION.md",
+    "bytes": 14210
+  },
+  {
+    "path": "reports/05_AUTONOMOUS_DRIVING_ALIGNMENT.md",
+    "bytes": 17162
+  },
+  {
+    "path": "reports/06_WORLD_MODELS_AND_WORLD_ACTION_MODELS.md",
+    "bytes": 17716
+  },
+  {
+    "path": "reports/07_PROPOSED_WORLD_MODEL_ARCHITECTURE.md",
+    "bytes": 13359
+  },
+  {
+    "path": "reports/08_RESEARCH_EXPERIMENTAL_PROTOCOL.md",
+    "bytes": 13517
+  },
+  {
+    "path": "reports/09_BMW_PHD_INTERVIEW_PREPARATION.md",
+    "bytes": 11911
+  },
+  {
+    "path": "reports/10_TECHNICAL_INTERVIEW_QUESTIONS_AND_ANSWERS.md",
+    "bytes": 45590
+  },
+  {
+    "path": "reports/11_RESEARCH_AND_DEVELOPMENT_ROADMAP.md",
+    "bytes": 8410
+  },
+  {
+    "path": "reports/12_LIMITATIONS_AND_RECOMMENDATIONS.md",
+    "bytes": 8876
+  },
+  {
+    "path": "reports/13_EVIDENCE_AND_VALIDATION_LOG.md",
+    "bytes": 12963
+  },
+  {
+    "path": "reports/additional_stderr.txt",
+    "bytes": 0
+  },
+  {
+    "path": "reports/additional_stdout.txt",
+    "bytes": 8292
+  },
+  {
+    "path": "reports/assets/08aa5620028af3c0.png",
+    "bytes": 10569
+  },
+  {
+    "path": "reports/assets/2fc1a2f8af8801bb.png",
+    "bytes": 17874
+  },
+  {
+    "path": "reports/assets/52264e0663b4beda.png",
+    "bytes": 9697
+  },
+  {
+    "path": "reports/assets/5c99215fbaaba5d8.png",
+    "bytes": 18491
+  },
+  {
+    "path": "reports/assets/77fede825df238ba.png",
+    "bytes": 21904
+  },
+  {
+    "path": "reports/assets/a9c45af2da783aae.png",
+    "bytes": 6666
+  },
+  {
+    "path": "reports/assets/ac4239579eb7e20c.png",
+    "bytes": 8871
+  },
+  {
+    "path": "reports/assets/d56068455210f573.png",
+    "bytes": 24388
+  },
+  {
+    "path": "reports/assets/e58a612a226ce4a4.png",
+    "bytes": 7026
+  },
+  {
+    "path": "reports/assets/e6dfbc5fecab0534.png",
+    "bytes": 13557
+  },
+  {
+    "path": "reports/assets/ebe1db9656de9b21.png",
+    "bytes": 9537
+  },
+  {
+    "path": "reports/assets/math_errors.json",
+    "bytes": 2
+  },
+  {
+    "path": "reports/assets/math_manifest.json",
+    "bytes": 1880
+  },
+  {
+    "path": "reports/BMW_INTERVIEW_STUDY_GUIDE.pdf",
+    "bytes": 468849
+  },
+  {
+    "path": "reports/COMPLETE_TECHNICAL_REPORT.md",
+    "bytes": 226924
+  },
+  {
+    "path": "reports/COMPLETE_TECHNICAL_REPORT.pdf",
+    "bytes": 645926
+  },
+  {
+    "path": "reports/diagnostic_native_stderr.txt",
+    "bytes": 2896
+  },
+  {
+    "path": "reports/diagnostic_native_stdout.txt",
+    "bytes": 14014
+  },
+  {
+    "path": "reports/diagnostic_stderr.txt",
+    "bytes": 5706
+  },
+  {
+    "path": "reports/diagnostic_stdout.txt",
+    "bytes": 9030
+  },
+  {
+    "path": "reports/diagnostics/additional_checks.py",
+    "bytes": 4039
+  },
+  {
+    "path": "reports/diagnostics/audit_repository.py",
+    "bytes": 15291
+  },
+  {
+    "path": "reports/diagnostics/build_reports.py",
+    "bytes": 30790
+  },
+  {
+    "path": "reports/diagnostics/finalize_evidence.py",
+    "bytes": 1616
+  },
+  {
+    "path": "reports/diagnostics/quality_control.py",
+    "bytes": 6975
+  },
+  {
+    "path": "reports/diagnostics/render_math_assets.py",
+    "bytes": 1330
+  },
+  {
+    "path": "reports/evidence/additional_checks.json",
+    "bytes": 4143
+  },
+  {
+    "path": "reports/evidence/checkpoint_archive.json",
+    "bytes": 1238
+  },
+  {
+    "path": "reports/evidence/checkpoint_loaded.json",
+    "bytes": 2400
+  },
+  {
+    "path": "reports/evidence/commands.json",
+    "bytes": 856
+  },
+  {
+    "path": "reports/evidence/diagnostic_checks.json",
+    "bytes": 9813
+  },
+  {
+    "path": "reports/evidence/existing_results_analysis.json",
+    "bytes": 9610
+  },
+  {
+    "path": "reports/evidence/final_git_status.txt",
+    "bytes": 7244
+  },
+  {
+    "path": "reports/evidence/final_preservation_and_deliverables.json",
+    "bytes": 2960
+  },
+  {
+    "path": "reports/evidence/full_pdf_text.txt",
+    "bytes": 245493
+  },
+  {
+    "path": "reports/evidence/generated_files.json",
+    "bytes": 15628
+  },
+  {
+    "path": "reports/evidence/git_history.txt",
+    "bytes": 13646
+  },
+  {
+    "path": "reports/evidence/ignored_artifacts.txt",
+    "bytes": 65
+  },
+  {
+    "path": "reports/evidence/initial_git_status.txt",
+    "bytes": 24
+  },
+  {
+    "path": "reports/evidence/preservation_after.json",
+    "bytes": 10446
+  },
+  {
+    "path": "reports/evidence/preservation_before.json",
+    "bytes": 10446
+  },
+  {
+    "path": "reports/evidence/preservation_check.json",
+    "bytes": 67
+  },
+  {
+    "path": "reports/evidence/pytest.txt",
+    "bytes": 2951
+  },
+  {
+    "path": "reports/evidence/pytest.xml",
+    "bytes": 791
+  },
+  {
+    "path": "reports/evidence/quality_control.json",
+    "bytes": 2891
+  },
+  {
+    "path": "reports/evidence/repository_inventory.json",
+    "bytes": 20726
+  },
+  {
+    "path": "reports/evidence/REPOSITORY_INVENTORY.md",
+    "bytes": 13957
+  },
+  {
+    "path": "reports/evidence/runtime_versions.json",
+    "bytes": 756
+  },
+  {
+    "path": "reports/evidence/runtime_versions_native.json",
+    "bytes": 736
+  },
+  {
+    "path": "reports/evidence/sb3_inspection_stderr.txt",
+    "bytes": 0
+  },
+  {
+    "path": "reports/evidence/sb3_rollout_source.txt",
+    "bytes": 13228
+  },
+  {
+    "path": "reports/evidence/seeded_checkpoint_diagnostic.json",
+    "bytes": 47330
+  },
+  {
+    "path": "reports/evidence/source_citation_validation.json",
+    "bytes": 7536
+  },
+  {
+    "path": "reports/evidence/study_pdf_text.txt",
+    "bytes": 181158
+  },
+  {
+    "path": "reports/evidence/tracked_inventory.txt",
+    "bytes": 2440
+  },
+  {
+    "path": "reports/evidence/visual_review.json",
+    "bytes": 1311
+  },
+  {
+    "path": "reports/pdf_qa/full_001.png",
+    "bytes": 72731
+  },
+  {
+    "path": "reports/pdf_qa/full_002.png",
+    "bytes": 134293
+  },
+  {
+    "path": "reports/pdf_qa/full_003.png",
+    "bytes": 141633
+  },
+  {
+    "path": "reports/pdf_qa/full_004.png",
+    "bytes": 118640
+  },
+  {
+    "path": "reports/pdf_qa/full_005.png",
+    "bytes": 202914
+  },
+  {
+    "path": "reports/pdf_qa/full_006.png",
+    "bytes": 165127
+  },
+  {
+    "path": "reports/pdf_qa/full_007.png",
+    "bytes": 256174
+  },
+  {
+    "path": "reports/pdf_qa/full_008.png",
+    "bytes": 338019
+  },
+  {
+    "path": "reports/pdf_qa/full_009.png",
+    "bytes": 324104
+  },
+  {
+    "path": "reports/pdf_qa/full_010.png",
+    "bytes": 310174
+  },
+  {
+    "path": "reports/pdf_qa/full_011.png",
+    "bytes": 196248
+  },
+  {
+    "path": "reports/pdf_qa/full_012.png",
+    "bytes": 56203
+  },
+  {
+    "path": "reports/pdf_qa/full_013.png",
+    "bytes": 96843
+  },
+  {
+    "path": "reports/pdf_qa/full_014.png",
+    "bytes": 147348
+  },
+  {
+    "path": "reports/pdf_qa/full_015.png",
+    "bytes": 180344
+  },
+  {
+    "path": "reports/pdf_qa/full_016.png",
+    "bytes": 219375
+  },
+  {
+    "path": "reports/pdf_qa/full_017.png",
+    "bytes": 285704
+  },
+  {
+    "path": "reports/pdf_qa/full_018.png",
+    "bytes": 186572
+  },
+  {
+    "path": "reports/pdf_qa/full_019.png",
+    "bytes": 167738
+  },
+  {
+    "path": "reports/pdf_qa/full_020.png",
+    "bytes": 267969
+  },
+  {
+    "path": "reports/pdf_qa/full_021.png",
+    "bytes": 211882
+  },
+  {
+    "path": "reports/pdf_qa/full_022.png",
+    "bytes": 119997
+  },
+  {
+    "path": "reports/pdf_qa/full_023.png",
+    "bytes": 145874
+  },
+  {
+    "path": "reports/pdf_qa/full_024.png",
+    "bytes": 237877
+  },
+  {
+    "path": "reports/pdf_qa/full_025.png",
+    "bytes": 142221
+  },
+  {
+    "path": "reports/pdf_qa/full_026.png",
+    "bytes": 172178
+  },
+  {
+    "path": "reports/pdf_qa/full_027.png",
+    "bytes": 157132
+  },
+  {
+    "path": "reports/pdf_qa/full_028.png",
+    "bytes": 256758
+  },
+  {
+    "path": "reports/pdf_qa/full_029.png",
+    "bytes": 210481
+  },
+  {
+    "path": "reports/pdf_qa/full_030.png",
+    "bytes": 300575
+  },
+  {
+    "path": "reports/pdf_qa/full_031.png",
+    "bytes": 179781
+  },
+  {
+    "path": "reports/pdf_qa/full_032.png",
+    "bytes": 280109
+  },
+  {
+    "path": "reports/pdf_qa/full_033.png",
+    "bytes": 237953
+  },
+  {
+    "path": "reports/pdf_qa/full_034.png",
+    "bytes": 277941
+  },
+  {
+    "path": "reports/pdf_qa/full_035.png",
+    "bytes": 293860
+  },
+  {
+    "path": "reports/pdf_qa/full_036.png",
+    "bytes": 252132
+  },
+  {
+    "path": "reports/pdf_qa/full_037.png",
+    "bytes": 165201
+  },
+  {
+    "path": "reports/pdf_qa/full_038.png",
+    "bytes": 219846
+  },
+  {
+    "path": "reports/pdf_qa/full_039.png",
+    "bytes": 161348
+  },
+  {
+    "path": "reports/pdf_qa/full_040.png",
+    "bytes": 220843
+  },
+  {
+    "path": "reports/pdf_qa/full_041.png",
+    "bytes": 202200
+  },
+  {
+    "path": "reports/pdf_qa/full_042.png",
+    "bytes": 269562
+  },
+  {
+    "path": "reports/pdf_qa/full_043.png",
+    "bytes": 283937
+  },
+  {
+    "path": "reports/pdf_qa/full_044.png",
+    "bytes": 304624
+  },
+  {
+    "path": "reports/pdf_qa/full_045.png",
+    "bytes": 194797
+  },
+  {
+    "path": "reports/pdf_qa/full_046.png",
+    "bytes": 278385
+  },
+  {
+    "path": "reports/pdf_qa/full_047.png",
+    "bytes": 286617
+  },
+  {
+    "path": "reports/pdf_qa/full_048.png",
+    "bytes": 276369
+  },
+  {
+    "path": "reports/pdf_qa/full_049.png",
+    "bytes": 274330
+  },
+  {
+    "path": "reports/pdf_qa/full_050.png",
+    "bytes": 281700
+  },
+  {
+    "path": "reports/pdf_qa/full_051.png",
+    "bytes": 278676
+  },
+  {
+    "path": "reports/pdf_qa/full_052.png",
+    "bytes": 280191
+  },
+  {
+    "path": "reports/pdf_qa/full_053.png",
+    "bytes": 285905
+  },
+  {
+    "path": "reports/pdf_qa/full_054.png",
+    "bytes": 295642
+  },
+  {
+    "path": "reports/pdf_qa/full_055.png",
+    "bytes": 293018
+  },
+  {
+    "path": "reports/pdf_qa/full_056.png",
+    "bytes": 286616
+  },
+  {
+    "path": "reports/pdf_qa/full_057.png",
+    "bytes": 209940
+  },
+  {
+    "path": "reports/pdf_qa/full_058.png",
+    "bytes": 195585
+  },
+  {
+    "path": "reports/pdf_qa/full_059.png",
+    "bytes": 199588
+  },
+  {
+    "path": "reports/pdf_qa/full_060.png",
+    "bytes": 198402
+  },
+  {
+    "path": "reports/pdf_qa/full_061.png",
+    "bytes": 179383
+  },
+  {
+    "path": "reports/pdf_qa/full_062.png",
+    "bytes": 222399
+  },
+  {
+    "path": "reports/pdf_qa/full_063.png",
+    "bytes": 183745
+  },
+  {
+    "path": "reports/pdf_qa/full_064.png",
+    "bytes": 94998
+  },
+  {
+    "path": "reports/pdf_qa/full_065.png",
+    "bytes": 232309
+  },
+  {
+    "path": "reports/pdf_qa/full_066.png",
+    "bytes": 59751
+  },
+  {
+    "path": "reports/pdf_qa/full_contact_01.jpg",
+    "bytes": 390607
+  },
+  {
+    "path": "reports/pdf_qa/full_contact_02.jpg",
+    "bytes": 422385
+  },
+  {
+    "path": "reports/pdf_qa/full_contact_03.jpg",
+    "bytes": 465097
+  },
+  {
+    "path": "reports/pdf_qa/full_contact_04.jpg",
+    "bytes": 483498
+  },
+  {
+    "path": "reports/pdf_qa/full_contact_05.jpg",
+    "bytes": 500486
+  },
+  {
+    "path": "reports/pdf_qa/full_contact_06.jpg",
+    "bytes": 185641
+  },
+  {
+    "path": "reports/pdf_qa/study_001.png",
+    "bytes": 70542
+  },
+  {
+    "path": "reports/pdf_qa/study_002.png",
+    "bytes": 137984
+  },
+  {
+    "path": "reports/pdf_qa/study_003.png",
+    "bytes": 128791
+  },
+  {
+    "path": "reports/pdf_qa/study_004.png",
+    "bytes": 34108
+  },
+  {
+    "path": "reports/pdf_qa/study_005.png",
+    "bytes": 202817
+  },
+  {
+    "path": "reports/pdf_qa/study_006.png",
+    "bytes": 165034
+  },
+  {
+    "path": "reports/pdf_qa/study_007.png",
+    "bytes": 219325
+  },
+  {
+    "path": "reports/pdf_qa/study_008.png",
+    "bytes": 285575
+  },
+  {
+    "path": "reports/pdf_qa/study_009.png",
+    "bytes": 186425
+  },
+  {
+    "path": "reports/pdf_qa/study_010.png",
+    "bytes": 167570
+  },
+  {
+    "path": "reports/pdf_qa/study_011.png",
+    "bytes": 267816
+  },
+  {
+    "path": "reports/pdf_qa/study_012.png",
+    "bytes": 211788
+  },
+  {
+    "path": "reports/pdf_qa/study_013.png",
+    "bytes": 256596
+  },
+  {
+    "path": "reports/pdf_qa/study_014.png",
+    "bytes": 210352
+  },
+  {
+    "path": "reports/pdf_qa/study_015.png",
+    "bytes": 300548
+  },
+  {
+    "path": "reports/pdf_qa/study_016.png",
+    "bytes": 179616
+  },
+  {
+    "path": "reports/pdf_qa/study_017.png",
+    "bytes": 280026
+  },
+  {
+    "path": "reports/pdf_qa/study_018.png",
+    "bytes": 237875
+  },
+  {
+    "path": "reports/pdf_qa/study_019.png",
+    "bytes": 277818
+  },
+  {
+    "path": "reports/pdf_qa/study_020.png",
+    "bytes": 293566
+  },
+  {
+    "path": "reports/pdf_qa/study_021.png",
+    "bytes": 251965
+  },
+  {
+    "path": "reports/pdf_qa/study_022.png",
+    "bytes": 164987
+  },
+  {
+    "path": "reports/pdf_qa/study_023.png",
+    "bytes": 219740
+  },
+  {
+    "path": "reports/pdf_qa/study_024.png",
+    "bytes": 161152
+  },
+  {
+    "path": "reports/pdf_qa/study_025.png",
+    "bytes": 220846
+  },
+  {
+    "path": "reports/pdf_qa/study_026.png",
+    "bytes": 202022
+  },
+  {
+    "path": "reports/pdf_qa/study_027.png",
+    "bytes": 269518
+  },
+  {
+    "path": "reports/pdf_qa/study_028.png",
+    "bytes": 283868
+  },
+  {
+    "path": "reports/pdf_qa/study_029.png",
+    "bytes": 304579
+  },
+  {
+    "path": "reports/pdf_qa/study_030.png",
+    "bytes": 194604
+  },
+  {
+    "path": "reports/pdf_qa/study_031.png",
+    "bytes": 278334
+  },
+  {
+    "path": "reports/pdf_qa/study_032.png",
+    "bytes": 286471
+  },
+  {
+    "path": "reports/pdf_qa/study_033.png",
+    "bytes": 276210
+  },
+  {
+    "path": "reports/pdf_qa/study_034.png",
+    "bytes": 274236
+  },
+  {
+    "path": "reports/pdf_qa/study_035.png",
+    "bytes": 281691
+  },
+  {
+    "path": "reports/pdf_qa/study_036.png",
+    "bytes": 278512
+  },
+  {
+    "path": "reports/pdf_qa/study_037.png",
+    "bytes": 280122
+  },
+  {
+    "path": "reports/pdf_qa/study_038.png",
+    "bytes": 285760
+  },
+  {
+    "path": "reports/pdf_qa/study_039.png",
+    "bytes": 295524
+  },
+  {
+    "path": "reports/pdf_qa/study_040.png",
+    "bytes": 292793
+  },
+  {
+    "path": "reports/pdf_qa/study_041.png",
+    "bytes": 286398
+  },
+  {
+    "path": "reports/pdf_qa/study_042.png",
+    "bytes": 209741
+  },
+  {
+    "path": "reports/pdf_qa/study_043.png",
+    "bytes": 195428
+  },
+  {
+    "path": "reports/pdf_qa/study_044.png",
+    "bytes": 199318
+  },
+  {
+    "path": "reports/pdf_qa/study_045.png",
+    "bytes": 198477
+  },
+  {
+    "path": "reports/pdf_qa/study_046.png",
+    "bytes": 179333
+  },
+  {
+    "path": "reports/pdf_qa/study_contact_01.jpg",
+    "bytes": 376969
+  },
+  {
+    "path": "reports/pdf_qa/study_contact_02.jpg",
+    "bytes": 476369
+  },
+  {
+    "path": "reports/pdf_qa/study_contact_03.jpg",
+    "bytes": 510309
+  },
+  {
+    "path": "reports/pdf_qa/study_contact_04.jpg",
+    "bytes": 411250
+  },
+  {
+    "path": "reports/quality_control_stderr.txt",
+    "bytes": 0
+  },
+  {
+    "path": "reports/quality_control_stdout.txt",
+    "bytes": 2090
+  }
+]

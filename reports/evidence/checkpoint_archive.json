@@ -1,0 +1,43 @@
+{
+  "members": [
+    "data",
+    "pytorch_variables.pth",
+    "policy.pth",
+    "policy.optimizer.pth",
+    "_stable_baselines3_version",
+    "system_info.txt"
+  ],
+  "metadata": {
+    "verbose": 1,
+    "policy_kwargs": {},
+    "num_timesteps": 57344,
+    "_total_timesteps": 50000,
+    "_num_timesteps_at_start": 0,
+    "seed": null,
+    "action_noise": null,
+    "start_time": 1778954152548570500,
+    "learning_rate": 0.0003,
+    "tensorboard_log": null,
+    "_last_original_obs": null,
+    "_episode_num": 0,
+    "use_sde": false,
+    "sde_sample_freq": -1,
+    "_current_progress_remaining": -0.1468799999999999,
+    "_stats_window_size": 100,
+    "_n_updates": 70,
+    "n_envs": 4,
+    "n_steps": 2048,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "rollout_buffer_kwargs": {},
+    "batch_size": 64,
+    "n_epochs": 10,
+    "clip_range_vf": null,
+    "normalize_advantage": true,
+    "target_kl": null
+  },
+  "system_info": "- OS: Windows-11-10.0.26200-SP0 10.0.26200\n- Python: 3.13.13\n- Stable-Baselines3: 2.8.0\n- PyTorch: 2.12.0+cpu\n- GPU Enabled: False\n- Numpy: 2.4.4\n- Cloudpickle: 3.1.2\n- Gymnasium: 1.2.3\n"
+}

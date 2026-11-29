@@ -1,0 +1,16 @@
+{
+  "review_date": "2026-11-29",
+  "method": "PDFium rendered every current PDF page. All final contact sheets were visually reviewed, with representative full-resolution pages for diagrams, equations, tables and interview answers.",
+  "full_report_pages": 66,
+  "study_guide_pages": 46,
+  "contact_sheets_reviewed": [
+    "full_contact_01.jpg", "full_contact_02.jpg", "full_contact_03.jpg",
+    "full_contact_04.jpg", "full_contact_05.jpg", "full_contact_06.jpg",
+    "study_contact_01.jpg", "study_contact_02.jpg", "study_contact_03.jpg", "study_contact_04.jpg"
+  ],
+  "representative_final_full_pages_reviewed": ["full_014.png", "full_020.png", "full_031.png"],
+  "additional_prior_build_full_pages_reviewed": ["full_021.png", "full_039.png", "full_049.png"],
+  "observed_layout": "Readable tables, vector diagram labels, mathematical glyphs and question/answer text; no observed clipping, overlapping elements or missing glyph boxes. Chapter boundaries may share pages to reduce sparse intermediate pages.",
+  "limits": "Contact sheets establish overall page layout; representative full-page review supplements automated boundary/text checks. This is not a guarantee of every scientific claim.",
+  "original_result_images": "Both original PNG artifacts were also visually inspected without modification."
+}

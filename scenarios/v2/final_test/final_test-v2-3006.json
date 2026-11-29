@@ -1,0 +1,159 @@
+{
+  "scenario_id": "final_test-v2-3006",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    1,
+    4
+  ],
+  "static_obstacles": [
+    [
+      6,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      8,
+      5
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        0,
+        0
+      ],
+      "dropoff": [
+        8,
+        0
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        4,
+        8
+      ],
+      "dropoff": [
+        9,
+        9
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        6,
+        7
+      ],
+      "dropoff": [
+        3,
+        3
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 3006,
+  "dynamic_events": [
+    {
+      "step": 94,
+      "cell": [
+        4,
+        5
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 130,
+      "cell": [
+        0,
+        3
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 153,
+      "cell": [
+        2,
+        4
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 172,
+      "cell": [
+        9,
+        7
+      ],
+      "lifetime": 6
+    }
+  ],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "final_test-3006",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

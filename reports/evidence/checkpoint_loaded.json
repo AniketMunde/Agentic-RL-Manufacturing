@@ -1,0 +1,66 @@
+{
+  "policy": "ActorCriticPolicy(\n  (features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (pi_features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (vf_features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (mlp_extractor): MlpExtractor(\n    (policy_net): Sequential(\n      (0): Linear(in_features=400, out_features=64, bias=True)\n      (1): Tanh()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): Tanh()\n    )\n    (value_net): Sequential(\n      (0): Linear(in_features=400, out_features=64, bias=True)\n      (1): Tanh()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): Tanh()\n    )\n  )\n  (action_net): Linear(in_features=64, out_features=5, bias=True)\n  (value_net): Linear(in_features=64, out_features=1, bias=True)\n)",
+  "parameters": 60038,
+  "tensor_shapes": {
+    "mlp_extractor.policy_net.0.weight": [
+      64,
+      400
+    ],
+    "mlp_extractor.policy_net.0.bias": [
+      64
+    ],
+    "mlp_extractor.policy_net.2.weight": [
+      64,
+      64
+    ],
+    "mlp_extractor.policy_net.2.bias": [
+      64
+    ],
+    "mlp_extractor.value_net.0.weight": [
+      64,
+      400
+    ],
+    "mlp_extractor.value_net.0.bias": [
+      64
+    ],
+    "mlp_extractor.value_net.2.weight": [
+      64,
+      64
+    ],
+    "mlp_extractor.value_net.2.bias": [
+      64
+    ],
+    "action_net.weight": [
+      5,
+      64
+    ],
+    "action_net.bias": [
+      5
+    ],
+    "value_net.weight": [
+      1,
+      64
+    ],
+    "value_net.bias": [
+      1
+    ]
+  },
+  "num_timesteps": 57344,
+  "n_envs": 4,
+  "n_steps": 2048,
+  "batch_size": 64,
+  "n_epochs": 10,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "ent_coef": 0.0,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "clip_range": 0.2,
+  "clip_range_vf": null,
+  "target_kl": null,
+  "seed": null,
+  "learning_rate": 0.0003,
+  "optimizer": "Adam (\nParameter Group 0\n    amsgrad: False\n    betas: (0.9, 0.999)\n    capturable: False\n    decoupled_weight_decay: False\n    differentiable: False\n    eps: 1e-05\n    foreach: None\n    fused: None\n    lr: 0.0003\n    maximize: False\n    weight_decay: 0\n)",
+  "observation_space": "Box(0.0, 1.0, (10, 10, 4), float32)",
+  "action_space": "Discrete(5)"
+}

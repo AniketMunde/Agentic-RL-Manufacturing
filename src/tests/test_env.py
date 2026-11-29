@@ -23,14 +23,16 @@ def test_environment_reset_and_step() -> None:
 
     obs, info = env.reset()
 
-    assert obs.shape == (5, 5, 4), "Observation shape mismatch"
+    assert obs['grid'].shape == (5, 5, 8), "Observation v2 shape mismatch"
+    assert env.observation_space.contains(obs)
     assert isinstance(info, dict)
 
     action = 4  # stay
 
     next_obs, reward, terminated, truncated, info = env.step(action)
 
-    assert next_obs.shape == obs.shape
+    assert next_obs['grid'].shape == obs['grid'].shape
+    assert reward == -0.1
     assert isinstance(reward, float)
     assert isinstance(terminated, bool)
     assert isinstance(truncated, bool)

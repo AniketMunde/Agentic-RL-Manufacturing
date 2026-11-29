@@ -1,0 +1,165 @@
+{
+  "api_actual_direct": {
+    "health": {
+      "status": "ok"
+    },
+    "plan": {
+      "plan": [
+        {
+          "item": "A",
+          "source": "storage",
+          "destination": "assembly",
+          "priority": 1
+        }
+      ]
+    },
+    "model_loaded": true,
+    "run": {
+      "plan": [
+        {
+          "item": "A",
+          "source": "storage",
+          "destination": "assembly",
+          "priority": 1
+        }
+      ],
+      "episode_result": {
+        "reward": -0.2,
+        "steps": 2,
+        "success": false,
+        "collisions": 0,
+        "tasks_completed": 0,
+        "total_tasks": 3
+      },
+      "metrics": {
+        "success_rate": 0.0,
+        "avg_reward": -0.2,
+        "avg_steps": 2.0,
+        "avg_collisions": 0.0,
+        "task_completion_rate": 0.0
+      },
+      "recovery": {
+        "reward": -0.2,
+        "steps": 2,
+        "success": false,
+        "collisions": 0,
+        "tasks_completed": 0,
+        "total_tasks": 3,
+        "recovered": false,
+        "attempts": 1
+      }
+    }
+  },
+  "api_evaluate_agent_label": {
+    "actual_controller_flags": [
+      false
+    ],
+    "response": {
+      "episodes": 1,
+      "agent_type": "rl",
+      "metrics": {
+        "success_rate": 0.0,
+        "avg_reward": 0.0,
+        "avg_steps": 1.0,
+        "avg_collisions": 0.0,
+        "task_completion_rate": 0.0
+      },
+      "results": [
+        {
+          "reward": 0.0,
+          "steps": 1,
+          "collisions": 0,
+          "tasks_completed": 0,
+          "total_tasks": 3,
+          "success": false
+        }
+      ]
+    }
+  },
+  "api_nonpositive_episodes": {
+    "episodes": 0,
+    "agent_type": "rl",
+    "metrics": {
+      "success_rate": 0.0,
+      "avg_reward": 0.0,
+      "avg_steps": 1.0,
+      "avg_collisions": 0.0,
+      "task_completion_rate": 0.0
+    },
+    "results": [
+      {
+        "reward": 0.0,
+        "steps": 1,
+        "collisions": 0,
+        "tasks_completed": 0,
+        "total_tasks": 3,
+        "success": false
+      }
+    ]
+  },
+  "timer_alias": {
+    "equal_observations": true,
+    "lifetime_0": {
+      "reward": -0.1,
+      "collision": false,
+      "position": [
+        0,
+        1
+      ]
+    },
+    "lifetime_2": {
+      "reward": -5.1,
+      "collision": true,
+      "position": [
+        0,
+        0
+      ]
+    }
+  },
+  "astar_bfs_reference": {
+    "cases": 100,
+    "seed": 429,
+    "mismatches": []
+  },
+  "historical_artifacts": {
+    "models/ppo_manufacturing.zip": {
+      "same_as_b6f9fd4": true,
+      "same_normalized_newlines": true,
+      "historical_sha256": "5c2569d78c405e1a8123d7d96ea797c2733372b6591fa1476edab27a98b0698b"
+    },
+    "results/comparison.csv": {
+      "same_as_b6f9fd4": false,
+      "same_normalized_newlines": true,
+      "historical_sha256": "53aa9ff224174959b6d175dd1bcddd0f02e2bd9b3e2a62e3657d308166ac1017"
+    },
+    "results/metrics_rl.csv": {
+      "same_as_b6f9fd4": false,
+      "same_normalized_newlines": true,
+      "historical_sha256": "4d951814cdccabbd1ee63a2cf25a632b666fe6fa4708819c839c077f388a827e"
+    },
+    "results/metrics_baseline.csv": {
+      "same_as_b6f9fd4": false,
+      "same_normalized_newlines": true,
+      "historical_sha256": "37b38f048a2f6abdc6d897f50561bde704907429caba98bd6bcc39a279d9d813"
+    },
+    "results/training_rewards.npy": {
+      "same_as_b6f9fd4": true,
+      "same_normalized_newlines": true,
+      "historical_sha256": "2fad03695efb14a7c5e2d806ae1808fa2d7d0cf38f2ddaa4c384258378e81832"
+    },
+    "results/agent_comparison.png": {
+      "same_as_b6f9fd4": true,
+      "same_normalized_newlines": true,
+      "historical_sha256": "fe392dc1ffa2154bf93eea05e5a4e19fb1eb07140bfe07337ae2bbcca32ea233"
+    },
+    "results/training_reward_curve.png": {
+      "same_as_b6f9fd4": true,
+      "same_normalized_newlines": true,
+      "historical_sha256": "9ac4b431f42b7df043b2024739d2e30e5c3d2216b1e3f55f754831474e6172fd"
+    }
+  },
+  "preservation": {
+    "checked": 68,
+    "changed": []
+  }
+}

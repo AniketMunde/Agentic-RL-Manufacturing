@@ -1,0 +1,175 @@
+{
+  "scenario_id": "final_test-v2-3012",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    6,
+    1
+  ],
+  "static_obstacles": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        2,
+        1
+      ],
+      "dropoff": [
+        4,
+        7
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        4,
+        6
+      ],
+      "dropoff": [
+        8,
+        6
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        7,
+        8
+      ],
+      "dropoff": [
+        8,
+        8
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 3012,
+  "dynamic_events": [
+    {
+      "step": 3,
+      "cell": [
+        0,
+        9
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 68,
+      "cell": [
+        8,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 87,
+      "cell": [
+        6,
+        1
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 168,
+      "cell": [
+        7,
+        5
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 171,
+      "cell": [
+        9,
+        0
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 175,
+      "cell": [
+        0,
+        9
+      ],
+      "lifetime": 3
+    }
+  ],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "final_test-3012",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

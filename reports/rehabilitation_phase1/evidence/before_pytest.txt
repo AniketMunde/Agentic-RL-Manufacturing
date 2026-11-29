@@ -1,0 +1,36 @@
+......                                                                   [100%]
+============================== warnings summary ===============================
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain\chat_models\__init__.py:33
+  C:\Users\admin\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain\chat_models\__init__.py:33: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+  
+  `from langchain_community.chat_models import ChatOpenAI`.
+  
+  To install langchain-community run `pip install -U langchain-community`.
+    warnings.warn(
+
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:88
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:88
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:88
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:88
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:88
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:88
+  C:\Users\admin\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:88: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:92
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:92
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:92
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:92
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:92
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:92
+  C:\Users\admin\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_fontconfig_pattern.py:92: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+..\..\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_mathtext.py:45
+  C:\Users\admin\AppData\Local\Programs\Python\Python310\lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\Users\admin\Desktop\agentic-rl-manufacturing\reports\rehabilitation_phase1\evidence\before_pytest.xml -
+6 passed, 14 warnings in 3.32s
+

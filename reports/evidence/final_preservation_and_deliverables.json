@@ -1,0 +1,78 @@
+{
+  "protected_original_files": 68,
+  "changed_original_files": [],
+  "tracked_diff_exit": 0,
+  "nonreport_changes": [],
+  "markdown_chapters": 14,
+  "generated_files": 196,
+  "primary_deliverables": {
+    "00_EXECUTIVE_SUMMARY.md": {
+      "bytes": 5827,
+      "sha256": "d6202dce1877dfbd45f5155fee821834615fdd9da725212eddd1a023d51017c5"
+    },
+    "01_REPOSITORY_TECHNICAL_AUDIT.md": {
+      "bytes": 21039,
+      "sha256": "4787af7897c793193821e004466a85d43361bbd3fd7fd91534ebea0c99af42bd"
+    },
+    "02_SYSTEM_ARCHITECTURE_AND_EXECUTION_FLOW.md": {
+      "bytes": 11011,
+      "sha256": "16f091900f2c799f20f2a9b9dec37e4a68b3ff825092a947e08c243be426fcf7"
+    },
+    "03_RL_AND_PPO_TECHNICAL_DEEP_DIVE.md": {
+      "bytes": 21673,
+      "sha256": "da97d281853785ffaebfaed1ce697d11bddab7654ddc2a4d6dc0c040bb38b531"
+    },
+    "04_TESTING_AND_EXPERIMENTAL_VALIDATION.md": {
+      "bytes": 14210,
+      "sha256": "2a96ab1927e102559ffea27a7ef27b422c39012d0d6fdbf2e353a97abeafdb3a"
+    },
+    "05_AUTONOMOUS_DRIVING_ALIGNMENT.md": {
+      "bytes": 17162,
+      "sha256": "140dafc8cd1b079830aa520c0b4fc299d3cdc0d0a6353e83e75f71c79949d2ed"
+    },
+    "06_WORLD_MODELS_AND_WORLD_ACTION_MODELS.md": {
+      "bytes": 17716,
+      "sha256": "d6fd1a6902a67738c53aa82fc4996aae88647c3a3aa5dfca413619d3aaff4d65"
+    },
+    "07_PROPOSED_WORLD_MODEL_ARCHITECTURE.md": {
+      "bytes": 13359,
+      "sha256": "82802b2e780c5a2e53acc4d9f69c0def1b8deca7b5a9c159e91a27e858d11af5"
+    },
+    "08_RESEARCH_EXPERIMENTAL_PROTOCOL.md": {
+      "bytes": 13517,
+      "sha256": "3944857e19fc2bbc8f36699a209bc1f61c54cb7afa9510e8bf82ebf75c9859fd"
+    },
+    "09_BMW_PHD_INTERVIEW_PREPARATION.md": {
+      "bytes": 11911,
+      "sha256": "1c3053f266932996546ebccd542592de634792fda4984f60fae1dd0fac0f4d35"
+    },
+    "10_TECHNICAL_INTERVIEW_QUESTIONS_AND_ANSWERS.md": {
+      "bytes": 45590,
+      "sha256": "e95c49f7dfc0d9251943907e1a8e27d62a652687e1e2559018d8c8c98c3cd54b"
+    },
+    "11_RESEARCH_AND_DEVELOPMENT_ROADMAP.md": {
+      "bytes": 8410,
+      "sha256": "d279b7f20270a850196e2598b150ff6b698ed32e5374b536757922d47c402e5c"
+    },
+    "12_LIMITATIONS_AND_RECOMMENDATIONS.md": {
+      "bytes": 8876,
+      "sha256": "25918450c73e6c68281abb82783bfd0a54bc81750c8f97d8850e4ab83f29c825"
+    },
+    "13_EVIDENCE_AND_VALIDATION_LOG.md": {
+      "bytes": 12963,
+      "sha256": "9909d02078cdd15f62a02f7ab6c3d2bf6f896e15fd6befe31bed342469f55fd7"
+    },
+    "BMW_INTERVIEW_STUDY_GUIDE.pdf": {
+      "bytes": 468849,
+      "sha256": "b3dd8ccf96ecf5941a9f080df56a756bfe0b5ef5323e57d23c1da42df540ea0e"
+    },
+    "COMPLETE_TECHNICAL_REPORT.md": {
+      "bytes": 226924,
+      "sha256": "e9dd7140fd789b7181241865e0fe30b81cd7686493897d64f950633d4ed7c84c"
+    },
+    "COMPLETE_TECHNICAL_REPORT.pdf": {
+      "bytes": 645926,
+      "sha256": "cc2a22ddcd993dd9bc82b29549e54b7355dc26a956cdb0c689ce5299b3ca3dcc"
+    }
+  }
+}

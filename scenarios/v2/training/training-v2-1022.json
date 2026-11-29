@@ -1,0 +1,167 @@
+{
+  "scenario_id": "training-v2-1022",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    8,
+    7
+  ],
+  "static_obstacles": [
+    [
+      5,
+      2
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      5,
+      8
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        6,
+        9
+      ],
+      "dropoff": [
+        0,
+        2
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        1,
+        4
+      ],
+      "dropoff": [
+        0,
+        6
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        9,
+        3
+      ],
+      "dropoff": [
+        7,
+        5
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 1022,
+  "dynamic_events": [
+    {
+      "step": 59,
+      "cell": [
+        6,
+        3
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 90,
+      "cell": [
+        2,
+        6
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 117,
+      "cell": [
+        8,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 152,
+      "cell": [
+        9,
+        5
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 171,
+      "cell": [
+        0,
+        6
+      ],
+      "lifetime": 3
+    }
+  ],
+  "observation_mode": "full",
+  "role": "training",
+  "mission_id": "training-1022",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

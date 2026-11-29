@@ -1,0 +1,545 @@
+{
+  "version": "scenario_bank_v2",
+  "generator": "bounded_connected_grid_v2",
+  "seeds": {
+    "development": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "training": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031
+    ],
+    "validation": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007
+    ],
+    "final_test": [
+      3000,
+      3001,
+      3002,
+      3003,
+      3004,
+      3005,
+      3006,
+      3007,
+      3008,
+      3009,
+      3010,
+      3011,
+      3012,
+      3013,
+      3014,
+      3015
+    ]
+  },
+  "event_semantics": "exogenous_schedule_v1",
+  "files": [
+    {
+      "path": "development/development-v2-100.json",
+      "scenario_id": "development-v2-100",
+      "role": "development",
+      "seed": 100,
+      "sha256": "12aee816b79bb26e9bee5f222c56bb26df6af0973e240af301249eda3fd9191b"
+    },
+    {
+      "path": "development/development-v2-101.json",
+      "scenario_id": "development-v2-101",
+      "role": "development",
+      "seed": 101,
+      "sha256": "6e84d082b53715657432635317466234cb51e229d26d52703daf2e822b3303db"
+    },
+    {
+      "path": "development/development-v2-102.json",
+      "scenario_id": "development-v2-102",
+      "role": "development",
+      "seed": 102,
+      "sha256": "d861dedeffe2795596a922584d55c97b50948caef24c48451a6ddd9377706d03"
+    },
+    {
+      "path": "development/development-v2-103.json",
+      "scenario_id": "development-v2-103",
+      "role": "development",
+      "seed": 103,
+      "sha256": "b3b1a4c9221d41e609847ffad13b871c06d46c58b5f7c93d8a004c486a4bec9d"
+    },
+    {
+      "path": "development/development-v2-104.json",
+      "scenario_id": "development-v2-104",
+      "role": "development",
+      "seed": 104,
+      "sha256": "571740921bafafbda6062f23fae64933cad19209edc6bd7de2cb5e813dec7e5b"
+    },
+    {
+      "path": "development/development-v2-105.json",
+      "scenario_id": "development-v2-105",
+      "role": "development",
+      "seed": 105,
+      "sha256": "df450f44b159a52c799e592eade95ec884365ab7ab16dbe6d862b22ec26710f7"
+    },
+    {
+      "path": "development/development-v2-106.json",
+      "scenario_id": "development-v2-106",
+      "role": "development",
+      "seed": 106,
+      "sha256": "ba7a2619364380d5993cb140b723c0411ba12fe51bf26ea170142de98d6c80ce"
+    },
+    {
+      "path": "development/development-v2-107.json",
+      "scenario_id": "development-v2-107",
+      "role": "development",
+      "seed": 107,
+      "sha256": "e8d5665ceef62b64e131ba6ebfd44078e475d5a376b79b94577175a317d8ba1a"
+    },
+    {
+      "path": "training/training-v2-1000.json",
+      "scenario_id": "training-v2-1000",
+      "role": "training",
+      "seed": 1000,
+      "sha256": "5855ab7013b5728df2a5358ddbee0a7dc4dc30c5ecbbf5f9d3676f79aaa90738"
+    },
+    {
+      "path": "training/training-v2-1001.json",
+      "scenario_id": "training-v2-1001",
+      "role": "training",
+      "seed": 1001,
+      "sha256": "9f5924d5a7719e4e0003d1489c17c0f4cff50d72cc01e6178c14edf225bdcc86"
+    },
+    {
+      "path": "training/training-v2-1002.json",
+      "scenario_id": "training-v2-1002",
+      "role": "training",
+      "seed": 1002,
+      "sha256": "28a908231c614c301a58d3aa72417b6a0f5c9ee6b948b7a9c0a55c4e5c2b0622"
+    },
+    {
+      "path": "training/training-v2-1003.json",
+      "scenario_id": "training-v2-1003",
+      "role": "training",
+      "seed": 1003,
+      "sha256": "5cd05958206cb6151251e5d478c9e0b8bd71276ac7e86fee3dd6e5291dccd3ec"
+    },
+    {
+      "path": "training/training-v2-1004.json",
+      "scenario_id": "training-v2-1004",
+      "role": "training",
+      "seed": 1004,
+      "sha256": "4c987af360257866ef9cff89c806a8e61f4b6cdba684484279398b6744fe7d5c"
+    },
+    {
+      "path": "training/training-v2-1005.json",
+      "scenario_id": "training-v2-1005",
+      "role": "training",
+      "seed": 1005,
+      "sha256": "b4227a4b6fd5460b5bfeff68b9a30c5fc2f86355e8916b95f2b7d0028393f355"
+    },
+    {
+      "path": "training/training-v2-1006.json",
+      "scenario_id": "training-v2-1006",
+      "role": "training",
+      "seed": 1006,
+      "sha256": "2c1389b74b042aff98e3797aea07b7863a12ce5cf28cfd022b65267d22ab0d44"
+    },
+    {
+      "path": "training/training-v2-1007.json",
+      "scenario_id": "training-v2-1007",
+      "role": "training",
+      "seed": 1007,
+      "sha256": "b0b8e645ab017d137899adef316b986eace596c017e685fea1250d37d1c1f5b9"
+    },
+    {
+      "path": "training/training-v2-1008.json",
+      "scenario_id": "training-v2-1008",
+      "role": "training",
+      "seed": 1008,
+      "sha256": "ff7f6e2dd2cdd0e6def054aa1ef30641cf3dcc35100fbed24adf0f92645369ae"
+    },
+    {
+      "path": "training/training-v2-1009.json",
+      "scenario_id": "training-v2-1009",
+      "role": "training",
+      "seed": 1009,
+      "sha256": "0fbde481985167750c0a0dfe3807e9bb679013cd002b72a6822d4fac62f3609d"
+    },
+    {
+      "path": "training/training-v2-1010.json",
+      "scenario_id": "training-v2-1010",
+      "role": "training",
+      "seed": 1010,
+      "sha256": "3ffe161d338c3ed464eb1dffd5093eefd14a2f4e45688dfb95dc0176eff0c6fa"
+    },
+    {
+      "path": "training/training-v2-1011.json",
+      "scenario_id": "training-v2-1011",
+      "role": "training",
+      "seed": 1011,
+      "sha256": "1c0ef4b9ea76526b501eaff6bfcdab3e3240111db6a1f3d93a97467247edd381"
+    },
+    {
+      "path": "training/training-v2-1012.json",
+      "scenario_id": "training-v2-1012",
+      "role": "training",
+      "seed": 1012,
+      "sha256": "146b39b69a0a67ecf987728804a56d55dcd2b31aa94511dc3c2d1ac95740edd5"
+    },
+    {
+      "path": "training/training-v2-1013.json",
+      "scenario_id": "training-v2-1013",
+      "role": "training",
+      "seed": 1013,
+      "sha256": "a16915fb908c8e2301c6dc761ab0f2de64401900d21c5b397aa8804034f5aaef"
+    },
+    {
+      "path": "training/training-v2-1014.json",
+      "scenario_id": "training-v2-1014",
+      "role": "training",
+      "seed": 1014,
+      "sha256": "1125089638594f407be5073d7227861555e97451f1d4431515235835dc411f5d"
+    },
+    {
+      "path": "training/training-v2-1015.json",
+      "scenario_id": "training-v2-1015",
+      "role": "training",
+      "seed": 1015,
+      "sha256": "2d44ccfebcf9d66ff3209829f4fe56598135d04b950b5d02b7a454c25c385cfc"
+    },
+    {
+      "path": "training/training-v2-1016.json",
+      "scenario_id": "training-v2-1016",
+      "role": "training",
+      "seed": 1016,
+      "sha256": "14c1cee2a4542d15f0bbeacf993da12b384923519f66c8e0d6f853031be36238"
+    },
+    {
+      "path": "training/training-v2-1017.json",
+      "scenario_id": "training-v2-1017",
+      "role": "training",
+      "seed": 1017,
+      "sha256": "dd0c6fd5330e74f71af5804be906ac74db68ad8c4efbab2d4f59d3b0e0e9a538"
+    },
+    {
+      "path": "training/training-v2-1018.json",
+      "scenario_id": "training-v2-1018",
+      "role": "training",
+      "seed": 1018,
+      "sha256": "e4430090946f999fc11359c43c40ba614ccb13d0502c895a0ac049106eac9083"
+    },
+    {
+      "path": "training/training-v2-1019.json",
+      "scenario_id": "training-v2-1019",
+      "role": "training",
+      "seed": 1019,
+      "sha256": "8dd684234d3ff198842025d74c3e81f80e64b390446023e403fb63328565ca62"
+    },
+    {
+      "path": "training/training-v2-1020.json",
+      "scenario_id": "training-v2-1020",
+      "role": "training",
+      "seed": 1020,
+      "sha256": "c8e5b662a54fd870bd9ed1572ec1383981812c08530455190653acf1d4c3762f"
+    },
+    {
+      "path": "training/training-v2-1021.json",
+      "scenario_id": "training-v2-1021",
+      "role": "training",
+      "seed": 1021,
+      "sha256": "ea93e85cfcdb807e3f253d99b54c9ee86ec9f78795f9164f12ed82bf59ab7222"
+    },
+    {
+      "path": "training/training-v2-1022.json",
+      "scenario_id": "training-v2-1022",
+      "role": "training",
+      "seed": 1022,
+      "sha256": "c6ebd8da96948633aa050a8633718b2fda2c306541c83dcb2cf577169911349d"
+    },
+    {
+      "path": "training/training-v2-1023.json",
+      "scenario_id": "training-v2-1023",
+      "role": "training",
+      "seed": 1023,
+      "sha256": "d1cee312323dbd382062477a248dd6bc68162eff50b65e3ce636883c3479b1f0"
+    },
+    {
+      "path": "training/training-v2-1024.json",
+      "scenario_id": "training-v2-1024",
+      "role": "training",
+      "seed": 1024,
+      "sha256": "067f8356f2b9271ddb81a0a5b3b39b68634467bfd7965b756f96867a6f1b71de"
+    },
+    {
+      "path": "training/training-v2-1025.json",
+      "scenario_id": "training-v2-1025",
+      "role": "training",
+      "seed": 1025,
+      "sha256": "9934ebf0c25054f569dd29f400763a0ea5bddc5c6e1a74a4d9ce57575ce17b57"
+    },
+    {
+      "path": "training/training-v2-1026.json",
+      "scenario_id": "training-v2-1026",
+      "role": "training",
+      "seed": 1026,
+      "sha256": "b65daad00f08b04962c8acc84f103156056f6486f2f2d5d2906bfa34689fa89e"
+    },
+    {
+      "path": "training/training-v2-1027.json",
+      "scenario_id": "training-v2-1027",
+      "role": "training",
+      "seed": 1027,
+      "sha256": "d1479de215553a9422c8d9b4afd3f06cbd6959a831653579aee20f58fc1fe6e9"
+    },
+    {
+      "path": "training/training-v2-1028.json",
+      "scenario_id": "training-v2-1028",
+      "role": "training",
+      "seed": 1028,
+      "sha256": "c2635d2ee5910eaf18b33abee396021dfbe35e5c2b2663e7ca1acb2e2517f464"
+    },
+    {
+      "path": "training/training-v2-1029.json",
+      "scenario_id": "training-v2-1029",
+      "role": "training",
+      "seed": 1029,
+      "sha256": "7329a4e7d4ec758d976990bfde734b45c593b83b74c9af89d4a41238c9af6a48"
+    },
+    {
+      "path": "training/training-v2-1030.json",
+      "scenario_id": "training-v2-1030",
+      "role": "training",
+      "seed": 1030,
+      "sha256": "35ec18253e6159fcfe78c86a9ee82a362ecf939a13a2a7166d244945f6012e2b"
+    },
+    {
+      "path": "training/training-v2-1031.json",
+      "scenario_id": "training-v2-1031",
+      "role": "training",
+      "seed": 1031,
+      "sha256": "e25d9a8c4f05f660f647850fe82b7e200394273559b1da9335492a3bca050b33"
+    },
+    {
+      "path": "validation/validation-v2-2000.json",
+      "scenario_id": "validation-v2-2000",
+      "role": "validation",
+      "seed": 2000,
+      "sha256": "60ce329dd1285b3f678587ffcdbab53de5f82da00e35f19334389270cae9d832"
+    },
+    {
+      "path": "validation/validation-v2-2001.json",
+      "scenario_id": "validation-v2-2001",
+      "role": "validation",
+      "seed": 2001,
+      "sha256": "9bbe3883b3e8d1e776b42eda45933327bc4ed5849d91f5a8f007cc13eb027beb"
+    },
+    {
+      "path": "validation/validation-v2-2002.json",
+      "scenario_id": "validation-v2-2002",
+      "role": "validation",
+      "seed": 2002,
+      "sha256": "4d90699f3a6d1279f62e53cbef42b788e1d3eb5af71eb1cc57d3e49b7cb5ff49"
+    },
+    {
+      "path": "validation/validation-v2-2003.json",
+      "scenario_id": "validation-v2-2003",
+      "role": "validation",
+      "seed": 2003,
+      "sha256": "6534824a348261392e59eb14ddd5de8232c8906d809cdef18b0224d968105bbb"
+    },
+    {
+      "path": "validation/validation-v2-2004.json",
+      "scenario_id": "validation-v2-2004",
+      "role": "validation",
+      "seed": 2004,
+      "sha256": "7104f5af467667f965b1bcfd63c7c960f5c9735d0d9b60174f52adab15bfa6f0"
+    },
+    {
+      "path": "validation/validation-v2-2005.json",
+      "scenario_id": "validation-v2-2005",
+      "role": "validation",
+      "seed": 2005,
+      "sha256": "819a80e7d86a4de6f9d9fd6bdec64e53321ee1f8cc9f095f484b8ee28b98a431"
+    },
+    {
+      "path": "validation/validation-v2-2006.json",
+      "scenario_id": "validation-v2-2006",
+      "role": "validation",
+      "seed": 2006,
+      "sha256": "f65d4340a34adfd268b0eceae12524ccaf960c53cb318bc00dc1773812bc202b"
+    },
+    {
+      "path": "validation/validation-v2-2007.json",
+      "scenario_id": "validation-v2-2007",
+      "role": "validation",
+      "seed": 2007,
+      "sha256": "0e89b079241ceee48cd36ea2907c6ac691041deb9cba9f45fcc5497227f19f7d"
+    },
+    {
+      "path": "final_test/final_test-v2-3000.json",
+      "scenario_id": "final_test-v2-3000",
+      "role": "final_test",
+      "seed": 3000,
+      "sha256": "d5ea47d835b528bb674bc00160f5ad5223872579b39c72263ff7ebe4274afedf"
+    },
+    {
+      "path": "final_test/final_test-v2-3001.json",
+      "scenario_id": "final_test-v2-3001",
+      "role": "final_test",
+      "seed": 3001,
+      "sha256": "8a411aeb9e1feb44994857e890a299b965789fb30cd094bedf55a86de4ac85ac"
+    },
+    {
+      "path": "final_test/final_test-v2-3002.json",
+      "scenario_id": "final_test-v2-3002",
+      "role": "final_test",
+      "seed": 3002,
+      "sha256": "ce56437dbd06037bbd57bb4da470571ec8fbff073e2a3ee4972ef07625ac4c1f"
+    },
+    {
+      "path": "final_test/final_test-v2-3003.json",
+      "scenario_id": "final_test-v2-3003",
+      "role": "final_test",
+      "seed": 3003,
+      "sha256": "8bddef699855cd256e90ff2be5e8ff4c00999b9b85af02512c85c2d035a3a48c"
+    },
+    {
+      "path": "final_test/final_test-v2-3004.json",
+      "scenario_id": "final_test-v2-3004",
+      "role": "final_test",
+      "seed": 3004,
+      "sha256": "4fc32f895db004980c78f19a2952a04c980c0c0e82a5b4c51fd7b90583174c93"
+    },
+    {
+      "path": "final_test/final_test-v2-3005.json",
+      "scenario_id": "final_test-v2-3005",
+      "role": "final_test",
+      "seed": 3005,
+      "sha256": "7fc5cfb53650e893864052b167ef508f951f2e5117462e68b6c288de69b67856"
+    },
+    {
+      "path": "final_test/final_test-v2-3006.json",
+      "scenario_id": "final_test-v2-3006",
+      "role": "final_test",
+      "seed": 3006,
+      "sha256": "23b585a26a9e26f3ab3b7dfbcfb33cf30d5e1feaaeb4dbfd1574bd4cd88713fe"
+    },
+    {
+      "path": "final_test/final_test-v2-3007.json",
+      "scenario_id": "final_test-v2-3007",
+      "role": "final_test",
+      "seed": 3007,
+      "sha256": "ba0ea0d8e3891f819f8f4c3645268e928c5df20048abc19708211adfe52a957d"
+    },
+    {
+      "path": "final_test/final_test-v2-3008.json",
+      "scenario_id": "final_test-v2-3008",
+      "role": "final_test",
+      "seed": 3008,
+      "sha256": "3e243bb74653d5132568a66b05806cdcf316137f4f33338c6c2f13aabd3f90e7"
+    },
+    {
+      "path": "final_test/final_test-v2-3009.json",
+      "scenario_id": "final_test-v2-3009",
+      "role": "final_test",
+      "seed": 3009,
+      "sha256": "c9ebe4903996effbf77ac75dcf722231b9b639230da29d494a8ed545d85958e3"
+    },
+    {
+      "path": "final_test/final_test-v2-3010.json",
+      "scenario_id": "final_test-v2-3010",
+      "role": "final_test",
+      "seed": 3010,
+      "sha256": "779c70d90470959188d91b69112567103712bf7c0aa551753da84786a4763626"
+    },
+    {
+      "path": "final_test/final_test-v2-3011.json",
+      "scenario_id": "final_test-v2-3011",
+      "role": "final_test",
+      "seed": 3011,
+      "sha256": "2942547f945f599951d8dcae907a853e1b0e9df772af5cf56b926eaec9cd3a96"
+    },
+    {
+      "path": "final_test/final_test-v2-3012.json",
+      "scenario_id": "final_test-v2-3012",
+      "role": "final_test",
+      "seed": 3012,
+      "sha256": "665a167f9915260fe95ebab6590dd442d97794927c1aaf36042d04050e9feda1"
+    },
+    {
+      "path": "final_test/final_test-v2-3013.json",
+      "scenario_id": "final_test-v2-3013",
+      "role": "final_test",
+      "seed": 3013,
+      "sha256": "869a9b20db85656104e2e3c65fae5f6ef260bec4eb2a156183e6987a3b66265d"
+    },
+    {
+      "path": "final_test/final_test-v2-3014.json",
+      "scenario_id": "final_test-v2-3014",
+      "role": "final_test",
+      "seed": 3014,
+      "sha256": "ce4c29440386951445494451cb4458d22ee9cebd89c025209d3109984a468b1f"
+    },
+    {
+      "path": "final_test/final_test-v2-3015.json",
+      "scenario_id": "final_test-v2-3015",
+      "role": "final_test",
+      "seed": 3015,
+      "sha256": "5c8d021cf880aab0eec7543d7d57d7c70312905b7cb005cdac6c9dba277a08cf"
+    }
+  ],
+  "final_test_policy": "Frozen; no tuning or Phase 1 rollout execution on final-test bank.",
+  "configuration": {
+    "observation_mode": "full",
+    "initial_robot": [
+      0,
+      0
+    ],
+    "grid_size": 10,
+    "num_obstacles": 15,
+    "num_tasks": 3,
+    "max_steps": 200,
+    "dynamic_block_prob": 0.02
+  },
+  "frozen": true,
+  "freeze_date": "2026-11-29",
+  "schema_note": "Metadata finalized before rollout use; starts, tasks, geometry, budgets, seeds and schedules unchanged."
+}

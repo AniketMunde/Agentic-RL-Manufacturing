@@ -1,0 +1,6 @@
+INFO:     127.0.0.1:61022 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61023 - "POST /plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61024 - "POST /run_episode HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61025 - "POST /evaluate HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:61026 - "POST /run_episode HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61027 - "POST /run_episode HTTP/1.1" 200 OK

@@ -1,128 +1,87 @@
-"""Script to train a PPO agent on the manufacturing environment.
+"""Phase-1 compatible model construction and all-vector-slot monitoring.
 
-This script reads hyperparameters from ``config.yaml``, constructs
-vectorized environments, trains a Proximal Policy Optimization (PPO)
-agent using stable-baselines3, and saves the trained model and
-training rewards. Optionally, a reward curve plot is generated.
-
-Usage
------
-Run this script from the project root:
-
-```
-python -m src.rl.train --config config.yaml
-```
-
-The model will be saved to ``models/ppo_manufacturing`` and the
-training rewards to ``results/training_rewards.npy``.
+No training entry point is enabled during Phase 1. build_training_model constructs
+an untrained policy for contract validation; it never calls learn or saves weights.
 """
-
 from __future__ import annotations
-
-import argparse
-import os
-import yaml
-from typing import Any, Dict, List
-
 import numpy as np
 from stable_baselines3 import PPO
 from stable_baselines3.common.vec_env import DummyVecEnv
 from stable_baselines3.common.callbacks import BaseCallback
-
+from stable_baselines3.common.monitor import Monitor
+from ..domain import integer
 from ..env import ManufacturingEnv
-from ..utils.visualization import plot_training_curve
 
 
 class RewardTrackerCallback(BaseCallback):
-    """Custom callback to record episode rewards during training."""
-
-    def __init__(self) -> None:
+    def __init__(self):
         super().__init__()
-        self.episode_rewards: List[float] = []
-        self.current_reward: float = 0.0
+        self.episode_rewards = []
+        self.episode_statistics = []
+        self._returns = self._lengths = self._collisions = None
 
-    def _on_step(self) -> bool:
-        rewards = self.locals.get("rewards")
-        dones = self.locals.get("dones")
-
-        if rewards is not None:
-            self.current_reward += float(rewards[0])
-
-        if dones is not None and bool(dones[0]):
-            self.episode_rewards.append(self.current_reward)
-            self.current_reward = 0.0
-
+    def _on_step(self):
+        rewards, dones = self.locals.get('rewards'), self.locals.get('dones')
+        if rewards is None or dones is None:
+            raise ValueError('Callback requires rewards and dones arrays')
+        rewards = np.asarray(rewards, dtype=float).reshape(-1)
+        dones = np.asarray(dones, dtype=bool).reshape(-1)
+        if rewards.shape != dones.shape or not len(rewards):
+            raise ValueError('Vector rewards/dones shapes disagree')
+        if self._returns is None:
+            self._returns = np.zeros(len(rewards))
+            self._lengths = np.zeros(len(rewards), dtype=int)
+            self._collisions = np.zeros(len(rewards), dtype=int)
+        if len(self._returns) != len(rewards):
+            raise ValueError('Vector environment count changed mid-rollout')
+        infos = self.locals.get('infos', [{} for _ in rewards])
+        if len(infos) != len(rewards):
+            raise ValueError('Vector info count mismatch')
+        self._returns += rewards
+        self._lengths += 1
+        for i, info in enumerate(infos):
+            self._collisions[i] += int(info.get('collision', False))
+            if dones[i]:
+                episode = info.get('episode', {})
+                row = {'environment_index':i, 'global_timestep':int(self.num_timesteps),
+                       'episode_return':float(episode.get('r', self._returns[i])),
+                       'episode_length':int(episode.get('l', self._lengths[i])),
+                       'tasks_completed':int(info.get('tasks_completed', 0)),
+                       'success':bool(info.get('success', False)), 'collisions':int(self._collisions[i]),
+                       'termination_reason':info.get('termination_reason', 'unspecified')}
+                self.episode_statistics.append(row)
+                self.episode_rewards.append(row['episode_return'])
+                self._returns[i] = self._lengths[i] = self._collisions[i] = 0
         return True
 
 
-def build_envs(config: Dict[str, Any]) -> DummyVecEnv:
-    """Create vectorized environments using the configuration."""
-    env_kwargs = {
-        "grid_size": config["env"]["grid_size"],
-        "num_obstacles": config["env"]["num_obstacles"],
-        "num_tasks": config["env"]["num_tasks"],
-        "max_steps": config["env"]["max_steps"],
-        "dynamic_block_prob": config["env"]["dynamic_block_prob"],
-    }
-    n_envs = config["rl"].get("n_envs", 1)
-
-    def make_env() -> ManufacturingEnv:
-        return ManufacturingEnv(**env_kwargs)
-
-    return DummyVecEnv([make_env for _ in range(n_envs)])
+def build_envs(config):
+    n_envs = integer(config['rl'].get('n_envs',1), 'n_envs',1)
+    base_seed = integer(config['rl'].get('seed',42), 'seed')
+    env_config = dict(config['env'])
+    env_config.pop('initial_robot',None)
+    def factory(rank):
+        return lambda: Monitor(ManufacturingEnv(**env_config,seed=base_seed+rank),
+                               info_keywords=('tasks_completed','success','termination_reason'))
+    vector = DummyVecEnv([factory(i) for i in range(n_envs)])
+    vector.seed(base_seed)
+    return vector
 
 
-def main(config_path: str) -> None:
-    # Load configuration
-    with open(config_path, "r", encoding="utf-8") as f:
-        config = yaml.safe_load(f)
-
-    # Build environments
-    vec_env = build_envs(config)
-
-    # Initialize PPO agent
-    rl_config = config["rl"]
-    model = PPO(
-        policy="MlpPolicy",
-        env=vec_env,
-        learning_rate=rl_config.get("learning_rate", 3e-4),
-        gamma=rl_config.get("gamma", 0.99),
-        gae_lambda=rl_config.get("gae_lambda", 0.95),
-        verbose=1,
-    )
-
-    # Reward tracker callback
-    reward_callback = RewardTrackerCallback()
-
-    # Train the agent
-    total_timesteps = rl_config.get("total_timesteps", 10000)
-    model.learn(total_timesteps=total_timesteps, callback=reward_callback)
-
-    # Save the trained model
-    os.makedirs("models", exist_ok=True)
-    model_path = os.path.join("models", "ppo_manufacturing")
-    model.save(model_path)
-
-    # Save episode rewards
-    rewards = np.array(reward_callback.episode_rewards, dtype=float)
-    os.makedirs("results", exist_ok=True)
-    reward_file = os.path.join("results", "training_rewards.npy")
-    np.save(reward_file, rewards)
-
-    # Plot reward curve
-    plot_path = os.path.join("results", "training_reward_curve.png")
-    if len(rewards) > 0:
-        plot_training_curve(rewards.tolist(), plot_path)
-        print(f"Saved training reward curve to {plot_path}")
-    else:
-        print("No episode rewards recorded during training.")
-    print(f"Training complete. Model saved to {model_path}")
+def build_training_model(config):
+    vector = build_envs(config)
+    settings = config['rl']
+    return PPO('MultiInputPolicy', vector, learning_rate=settings.get('learning_rate',3e-4),
+               gamma=settings.get('gamma',.99), gae_lambda=settings.get('gae_lambda',.95),
+               seed=settings.get('seed',42), device='cpu', verbose=0)
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Train PPO agent on manufacturing environment")
-    parser.add_argument(
-        "--config", default="config.yaml", help="Path to configuration YAML file"
-    )
-    args = parser.parse_args()
-    main(args.config)
+def main(config_path='config.yaml'):
+    raise RuntimeError('PPO training is disabled in Phase 1. Review PHASE2_PPO_EXPERIMENT_PROPOSAL.md and authorize Phase 2 first.')
+
+
+if __name__ == '__main__':
+    import argparse
+    parser = argparse.ArgumentParser(description='Training disabled during Phase 1')
+    parser.add_argument('--config',default='config.yaml')
+    main(parser.parse_args().config)

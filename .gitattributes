@@ -1,0 +1,11 @@
+# Preserve scientific evidence byte-for-byte across Windows checkouts.
+reports/** -text
+scenarios/v2/** -text
+artifacts/historical_v1/** -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.npy binary
+*.pyc binary

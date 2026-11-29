@@ -1,0 +1,304 @@
+[
+  {
+    "name": "gymnasium_sb3_api",
+    "completed": true,
+    "result": "SB3 check_env completed; warnings in diagnostic stderr"
+  },
+  {
+    "name": "compute_action_already_at_target",
+    "completed": false,
+    "exception": "IndexError",
+    "message": "pop from empty list",
+    "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\reports\\diagnostics\\audit_repository.py\", line 93, in check\n    try: result=fn(); row=dict(name=name, completed=True, result=result)\n                ~~^^\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\reports\\diagnostics\\audit_repository.py\", line 106, in empty_path\n    return dict(astar=astar_path(4,(1,1),(1,1),set(),{}), action=RuleBasedAgent(env).compute_action())\n                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\src\\rl\\rule_based.py\", line 79, in compute_action\n    next_pos = self.current_path.pop(0)\nIndexError: pop from empty list\n"
+  },
+  {
+    "name": "astar_unreachable",
+    "completed": true,
+    "result": null
+  },
+  {
+    "name": "callback_four_env_accounting",
+    "completed": true,
+    "result": {
+      "after_other_envs_finish": {
+        "rewards": [],
+        "current": 1.0
+      },
+      "recorded": [
+        3.0
+      ]
+    }
+  },
+  {
+    "name": "executor_incremental_path_after_collision",
+    "completed": true,
+    "result": {
+      "first": 3,
+      "collision": true,
+      "position": [
+        1,
+        0
+      ],
+      "remaining_path": [
+        [
+          1,
+          3
+        ]
+      ],
+      "second": 3
+    }
+  },
+  {
+    "name": "hidden_active_task_counterexample",
+    "completed": true,
+    "result": {
+      "equal_observations": true,
+      "same_action": 3,
+      "reward_a": 0.9,
+      "reward_b": -0.1
+    }
+  },
+  {
+    "name": "exact_reward_events",
+    "completed": true,
+    "result": [
+      {
+        "action": 0,
+        "reward": -5.1,
+        "terminated": false,
+        "truncated": false,
+        "info": {
+          "step_count": 1,
+          "collision": true,
+          "tasks_remaining": 1
+        }
+      },
+      {
+        "action": 3,
+        "reward": 0.9,
+        "terminated": false,
+        "truncated": false,
+        "info": {
+          "step_count": 2,
+          "collision": false,
+          "tasks_remaining": 1
+        }
+      },
+      {
+        "action": 3,
+        "reward": 9.9,
+        "terminated": true,
+        "truncated": false,
+        "info": {
+          "step_count": 3,
+          "collision": false,
+          "tasks_remaining": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "instruction_does_not_control_environment",
+    "completed": true,
+    "result": {
+      "outcomes": [
+        {
+          "plan": [
+            {
+              "item": "A",
+              "source": "storage",
+              "destination": "assembly",
+              "priority": 1
+            }
+          ],
+          "tasks": [
+            {
+              "pickup": [
+                1,
+                2
+              ],
+              "dropoff": [
+                0,
+                1
+              ],
+              "priority": 3,
+              "status": "completed"
+            }
+          ],
+          "result": {
+            "reward": 10.5,
+            "steps": 5,
+            "success": true,
+            "collisions": 0,
+            "tasks_completed": 1,
+            "total_tasks": 1
+          }
+        },
+        {
+          "plan": [
+            {
+              "item": "B",
+              "source": "warehouse",
+              "destination": "delivery",
+              "priority": 1
+            }
+          ],
+          "tasks": [
+            {
+              "pickup": [
+                1,
+                2
+              ],
+              "dropoff": [
+                0,
+                1
+              ],
+              "priority": 3,
+              "status": "completed"
+            }
+          ],
+          "result": {
+            "reward": 10.5,
+            "steps": 5,
+            "success": true,
+            "collisions": 0,
+            "tasks_completed": 1,
+            "total_tasks": 1
+          }
+        }
+      ],
+      "identical_tasks": true,
+      "identical_results": true
+    }
+  },
+  {
+    "name": "recovery_zero_retries",
+    "completed": false,
+    "exception": "UnboundLocalError",
+    "message": "cannot access local variable 'result' where it is not associated with a value",
+    "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\reports\\diagnostics\\audit_repository.py\", line 93, in check\n    try: result=fn(); row=dict(name=name, completed=True, result=result)\n                ~~^^\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\reports\\diagnostics\\audit_repository.py\", line 158, in zero_retry\n    return RecoveryAgent(e,PlannerAgent(),ExecutorAgent(e),EvaluatorAgent(),max_retries=0).recover('Move item A from x to y')\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\src\\agents\\recovery_agent.py\", line 69, in recover\n    return {**result, \"recovered\": False, \"attempts\": self.max_retries}\n              ^^^^^^\nUnboundLocalError: cannot access local variable 'result' where it is not associated with a value\n"
+  },
+  {
+    "name": "vectorized_environment_shapes",
+    "completed": true,
+    "result": {
+      "reset_shape": [
+        4,
+        10,
+        10,
+        4
+      ],
+      "step_shape": [
+        4,
+        10,
+        10,
+        4
+      ],
+      "reward_shape": [
+        4
+      ],
+      "done_shape": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "api_inprocess",
+    "completed": false,
+    "exception": "RuntimeError",
+    "message": "The starlette.testclient module requires the httpx package to be installed.\nYou can install this with:\n    $ pip install httpx\n",
+    "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\starlette\\testclient.py\", line 38, in <module>\n    import httpx\nModuleNotFoundError: No module named 'httpx'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\reports\\diagnostics\\audit_repository.py\", line 93, in check\n    try: result=fn(); row=dict(name=name, completed=True, result=result)\n                ~~^^\n  File \"C:\\Users\\admin\\Desktop\\agentic-rl-manufacturing\\reports\\diagnostics\\audit_repository.py\", line 231, in api_checks\n    from fastapi.testclient import TestClient\n  File \"C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\fastapi\\testclient.py\", line 1, in <module>\n    from starlette.testclient import TestClient as TestClient  # noqa\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\starlette\\testclient.py\", line 40, in <module>\n    raise RuntimeError(\n    ...<3 lines>...\n    )\nRuntimeError: The starlette.testclient module requires the httpx package to be installed.\nYou can install this with:\n    $ pip install httpx\n\n"
+  },
+  {
+    "name": "dashboard_loop_headless_instrumentation",
+    "completed": true,
+    "result": {
+      "real_checkpoint_result": {
+        "reward": -0.30000000000000004,
+        "steps": 3,
+        "collisions": 0,
+        "tasks_completed": 0,
+        "total_tasks": 3,
+        "success": false
+      },
+      "real_checkpoint_actions": [
+        {
+          "Step": 1,
+          "Controller": "PPO RL Agent",
+          "Action": "STAY",
+          "Robot Position": [
+            0,
+            8
+          ],
+          "Reward": -0.1,
+          "Collision": false
+        },
+        {
+          "Step": 2,
+          "Controller": "PPO RL Agent",
+          "Action": "STAY",
+          "Robot Position": [
+            0,
+            8
+          ],
+          "Reward": -0.1,
+          "Collision": false
+        },
+        {
+          "Step": 3,
+          "Controller": "PPO RL Agent",
+          "Action": "STAY",
+          "Robot Position": [
+            0,
+            8
+          ],
+          "Reward": -0.1,
+          "Collision": false
+        }
+      ],
+      "missing_model_result": {
+        "reward": -0.30000000000000004,
+        "steps": 3,
+        "collisions": 0,
+        "tasks_completed": 0,
+        "total_tasks": 3,
+        "success": false
+      },
+      "missing_model_actions": [
+        {
+          "Step": 1,
+          "Controller": "Rule-Based Baseline",
+          "Action": "LEFT",
+          "Robot Position": [
+            3,
+            6
+          ],
+          "Reward": -0.1,
+          "Collision": false
+        },
+        {
+          "Step": 2,
+          "Controller": "Rule-Based Baseline",
+          "Action": "LEFT",
+          "Robot Position": [
+            3,
+            5
+          ],
+          "Reward": -0.1,
+          "Collision": false
+        },
+        {
+          "Step": 3,
+          "Controller": "Rule-Based Baseline",
+          "Action": "LEFT",
+          "Robot Position": [
+            3,
+            4
+          ],
+          "Reward": -0.1,
+          "Collision": false
+        }
+      ]
+    }
+  }
+]

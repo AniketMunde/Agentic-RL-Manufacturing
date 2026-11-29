@@ -1,0 +1,7207 @@
+{
+  "transport": "actual loopback TCP / uvicorn / urllib",
+  "health_status": 200,
+  "requests": [
+    {
+      "path": "/plan",
+      "request": {
+        "command": "Move item A from Storage A to Assembly B"
+      },
+      "status": 200,
+      "response": {
+        "plan": {
+          "plan_id": "mission-8e300c0b5dcd138d",
+          "command": "Move item A from Storage A to Assembly B",
+          "tasks": [
+            {
+              "task_id": "task-1",
+              "item": "A",
+              "pickup": [
+                1,
+                1
+              ],
+              "dropoff": [
+                8,
+                8
+              ],
+              "priority": 1,
+              "status": "pending"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "/run_episode",
+      "request": {
+        "command": "Move item A from Storage A to Assembly B",
+        "seed": 0,
+        "max_steps": 200
+      },
+      "status": 200,
+      "response": {
+        "plan": {
+          "plan_id": "mission-8e300c0b5dcd138d",
+          "command": "Move item A from Storage A to Assembly B",
+          "tasks": [
+            {
+              "task_id": "task-1",
+              "item": "A",
+              "pickup": [
+                1,
+                1
+              ],
+              "dropoff": [
+                8,
+                8
+              ],
+              "priority": 1,
+              "status": "pending"
+            }
+          ]
+        },
+        "episode_result": {
+          "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+          "mission_id": "mission-8e300c0b5dcd138d",
+          "role": "development",
+          "seed": 0,
+          "reward": 9.4,
+          "steps": 16,
+          "collisions": 0,
+          "pickups": 1,
+          "tasks_completed": 1,
+          "total_tasks": 1,
+          "success": true,
+          "terminated": true,
+          "truncated": false,
+          "termination_reason": "success",
+          "controller": {
+            "requested_controller": "astar",
+            "effective_controller": "astar",
+            "observation_schema": "manufacturing_observation_v2_full",
+            "configuration": {
+              "replan_each_action": true
+            },
+            "checkpoint_identity": null,
+            "fallback_occurred": false,
+            "fallback_reason": null,
+            "oracle": false
+          },
+          "controller_changes": [],
+          "reward_components": {
+            "time": -1.6000000000000003,
+            "collision": 0.0,
+            "pickup": 1.0,
+            "delivery": 10.0
+          },
+          "recovery_decisions": [],
+          "trajectory": [
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 1,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  0,
+                  0
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "pending"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 0,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  0,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "pending"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 1,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.1,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 2,
+              "action": 1,
+              "controller": "astar",
+              "reward": 0.9,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 1.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  0,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "pending"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 1,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 2,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.8,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 3,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 2,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  2
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 3,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.7000000000000001,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 4,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  2
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 3,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  3
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 4,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.6000000000000001,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 5,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  3
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 4,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  4
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 5,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.5000000000000001,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 6,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  4
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 5,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  5
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 6,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.40000000000000013,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 7,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  5
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 6,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 7,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.30000000000000016,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 8,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 7,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 8,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.20000000000000015,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 9,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 8,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 9,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.10000000000000014,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 10,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 9,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 10,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 1.3877787807814457e-16,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 11,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 10,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 11,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.09999999999999987,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 12,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 11,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  4,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 12,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.19999999999999987,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 13,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  4,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 12,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  5,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 13,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.2999999999999999,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 14,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  5,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 13,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  6,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 14,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.3999999999999999,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 15,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  6,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 14,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  7,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 15,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.4999999999999999,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 16,
+              "action": 1,
+              "controller": "astar",
+              "reward": 9.9,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 10.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  7,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 15,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  8,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "completed"
+                  }
+                ],
+                "current_task_index": 1,
+                "step_count": 16,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 9.4,
+              "cumulative_collisions": 0,
+              "terminated": true,
+              "truncated": false,
+              "recovery": null
+            }
+          ],
+          "final_state": {
+            "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+            "mission_id": "mission-8e300c0b5dcd138d",
+            "grid_shape": [
+              10,
+              10
+            ],
+            "robot_pos": [
+              8,
+              8
+            ],
+            "static_obstacles": [
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                6,
+                2
+              ]
+            ],
+            "dynamic_blocks": [],
+            "tasks": [
+              {
+                "task_id": "task-1",
+                "item": "A",
+                "pickup": [
+                  1,
+                  1
+                ],
+                "dropoff": [
+                  8,
+                  8
+                ],
+                "priority": 1,
+                "status": "completed"
+              }
+            ],
+            "current_task_index": 1,
+            "step_count": 16,
+            "max_steps": 200,
+            "execution_budget": 200,
+            "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+          },
+          "reward_version": "reward_v1",
+          "action_version": "grid_actions_v1",
+          "event_semantics": "exogenous_schedule_v1"
+        },
+        "metrics": {
+          "success_rate": 1.0,
+          "avg_reward": 9.4,
+          "avg_steps": 16.0,
+          "avg_collisions": 0.0,
+          "task_completion_rate": 1.0
+        }
+      }
+    },
+    {
+      "path": "/evaluate",
+      "request": {
+        "episodes": 0
+      },
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "greater_than_equal",
+            "loc": [
+              "body",
+              "episodes"
+            ],
+            "msg": "Input should be greater than or equal to 1",
+            "input": 0,
+            "ctx": {
+              "ge": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/run_episode",
+      "request": {
+        "command": "Move item A from Storage A to Assembly B",
+        "controller": "ppo"
+      },
+      "status": 409,
+      "response": {
+        "detail": "Checkpoint has no v2 contract manifest; historical v1 PPO is unsupported",
+        "fallback_occurred": false
+      }
+    },
+    {
+      "path": "/run_episode",
+      "request": {
+        "command": "Move item A from Storage A to Assembly B",
+        "controller": "ppo",
+        "allow_fallback": true
+      },
+      "status": 200,
+      "response": {
+        "plan": {
+          "plan_id": "mission-8e300c0b5dcd138d",
+          "command": "Move item A from Storage A to Assembly B",
+          "tasks": [
+            {
+              "task_id": "task-1",
+              "item": "A",
+              "pickup": [
+                1,
+                1
+              ],
+              "dropoff": [
+                8,
+                8
+              ],
+              "priority": 1,
+              "status": "pending"
+            }
+          ]
+        },
+        "episode_result": {
+          "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+          "mission_id": "mission-8e300c0b5dcd138d",
+          "role": "development",
+          "seed": 0,
+          "reward": 9.4,
+          "steps": 16,
+          "collisions": 0,
+          "pickups": 1,
+          "tasks_completed": 1,
+          "total_tasks": 1,
+          "success": true,
+          "terminated": true,
+          "truncated": false,
+          "termination_reason": "success",
+          "controller": {
+            "requested_controller": "ppo",
+            "effective_controller": "astar",
+            "observation_schema": "manufacturing_observation_v2_full",
+            "configuration": {
+              "deterministic": true,
+              "effective_configuration": {
+                "replan_each_action": true
+              }
+            },
+            "checkpoint_identity": "5c2569d78c405e1a8123d7d96ea797c2733372b6591fa1476edab27a98b0698b",
+            "fallback_occurred": true,
+            "fallback_reason": "Checkpoint has no v2 contract manifest; historical v1 PPO is unsupported",
+            "oracle": false
+          },
+          "controller_changes": [],
+          "reward_components": {
+            "time": -1.6000000000000003,
+            "collision": 0.0,
+            "pickup": 1.0,
+            "delivery": 10.0
+          },
+          "recovery_decisions": [],
+          "trajectory": [
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 1,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  0,
+                  0
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "pending"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 0,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  0,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "pending"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 1,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.1,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 2,
+              "action": 1,
+              "controller": "astar",
+              "reward": 0.9,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 1.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  0,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "pending"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 1,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 2,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.8,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 3,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  1
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 2,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  2
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 3,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.7000000000000001,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 4,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  2
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 3,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  3
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 4,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.6000000000000001,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 5,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  3
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 4,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  4
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 5,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.5000000000000001,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 6,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  4
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 5,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  5
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 6,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.40000000000000013,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 7,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  5
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 6,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 7,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.30000000000000016,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 8,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  1,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 7,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 8,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.20000000000000015,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 9,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  6
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 8,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 9,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 0.10000000000000014,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 10,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  2,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 9,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 10,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 1.3877787807814457e-16,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 11,
+              "action": 3,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  7
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 10,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 11,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.09999999999999987,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 12,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  3,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 11,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  4,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 12,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.19999999999999987,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 13,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  4,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 12,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  5,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 13,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.2999999999999999,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 14,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  5,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 13,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  6,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 14,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.3999999999999999,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 15,
+              "action": 1,
+              "controller": "astar",
+              "reward": -0.1,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 0.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  6,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 14,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  7,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 15,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": -0.4999999999999999,
+              "cumulative_collisions": 0,
+              "terminated": false,
+              "truncated": false,
+              "recovery": null
+            },
+            {
+              "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+              "mission_id": "mission-8e300c0b5dcd138d",
+              "step": 16,
+              "action": 1,
+              "controller": "astar",
+              "reward": 9.9,
+              "reward_components": {
+                "time": -0.1,
+                "collision": 0.0,
+                "pickup": 0.0,
+                "delivery": 10.0
+              },
+              "collision": false,
+              "state_before": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  7,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "picked"
+                  }
+                ],
+                "current_task_index": 0,
+                "step_count": 15,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "state_after": {
+                "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+                "mission_id": "mission-8e300c0b5dcd138d",
+                "grid_shape": [
+                  10,
+                  10
+                ],
+                "robot_pos": [
+                  8,
+                  8
+                ],
+                "static_obstacles": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    7,
+                    6
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    9,
+                    7
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "dynamic_blocks": [],
+                "tasks": [
+                  {
+                    "task_id": "task-1",
+                    "item": "A",
+                    "pickup": [
+                      1,
+                      1
+                    ],
+                    "dropoff": [
+                      8,
+                      8
+                    ],
+                    "priority": 1,
+                    "status": "completed"
+                  }
+                ],
+                "current_task_index": 1,
+                "step_count": 16,
+                "max_steps": 200,
+                "execution_budget": 200,
+                "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+              },
+              "cumulative_reward": 9.4,
+              "cumulative_collisions": 0,
+              "terminated": true,
+              "truncated": false,
+              "recovery": null
+            }
+          ],
+          "final_state": {
+            "scenario_id": "mission-8e300c0b5dcd138d-seed-0",
+            "mission_id": "mission-8e300c0b5dcd138d",
+            "grid_shape": [
+              10,
+              10
+            ],
+            "robot_pos": [
+              8,
+              8
+            ],
+            "static_obstacles": [
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                6,
+                2
+              ]
+            ],
+            "dynamic_blocks": [],
+            "tasks": [
+              {
+                "task_id": "task-1",
+                "item": "A",
+                "pickup": [
+                  1,
+                  1
+                ],
+                "dropoff": [
+                  8,
+                  8
+                ],
+                "priority": 1,
+                "status": "completed"
+              }
+            ],
+            "current_task_index": 1,
+            "step_count": 16,
+            "max_steps": 200,
+            "execution_budget": 200,
+            "scenario_sha256": "1bc524694a2a5891a69539fe48e55f79245ca190ccd51bab4a78c2479c5de0b2"
+          },
+          "reward_version": "reward_v1",
+          "action_version": "grid_actions_v1",
+          "event_semantics": "exogenous_schedule_v1"
+        },
+        "metrics": {
+          "success_rate": 1.0,
+          "avg_reward": 9.4,
+          "avg_steps": 16.0,
+          "avg_collisions": 0.0,
+          "task_completion_rate": 1.0
+        }
+      }
+    }
+  ]
+}

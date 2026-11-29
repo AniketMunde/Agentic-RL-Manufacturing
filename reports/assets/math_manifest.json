@@ -1,0 +1,13 @@
+{
+  "\n\\mathcal{M}=(S,A,P,R,\\gamma),\\qquad s_0\\sim\\rho_0.\n": "ac4239579eb7e20c.png",
+  "\nr_t=-0.1-5\\mathbf1\\{C_t\\}+1\\mathbf1\\{P_t\\}+10\\mathbf1\\{D_t\\}.\n": "e58a612a226ce4a4.png",
+  "\n\\nabla_\\theta J\\approx\\mathbb{E}[\\nabla_\\theta\\log\\pi_\\theta(a_t|o_t)\\widehat A_t].\n": "ebe1db9656de9b21.png",
+  "\nr_t(\\theta)=\\frac{\\pi_\\theta(a_t|o_t)}{\\pi_{\\theta_{old}}(a_t|o_t)},\n\\quad\nL^{CLIP}=\\mathbb{E}_t\\left[\\min\\{r_t\\widehat A_t,\n\\operatorname{clip}(r_t,1-\\epsilon,1+\\epsilon)\\widehat A_t\\}\\right].\n": "2fc1a2f8af8801bb.png",
+  "\n\\delta_t=r_t+\\gamma(1-d_t)V(o_{t+1})-V(o_t),\\qquad\n\\widehat A_t=\\sum_{l=0}^{T-t-1}(\\gamma\\lambda)^l\\delta_{t+l}.\n": "e6dfbc5fecab0534.png",
+  "\n\\dot x=v\\cos\\psi,\\quad \\dot y=v\\sin\\psi,\\quad\n\\dot\\psi=\\frac{v}{L}\\tan\\delta,\\quad \\dot v=a.\n": "52264e0663b4beda.png",
+  "\nz_t=E_\\phi(o_t),\\qquad \\widehat z_{t+1}=F_\\theta(z_t,a_t).\n": "a9c45af2da783aae.png",
+  "\np_\\theta(z_{t+1}\\mid z_t,a_t),\\qquad\np_\\theta(z_{t+1:t+H}\\mid z_t,a_{t:t+H-1})\n=\\prod_{k=0}^{H-1}p_\\theta(z_{t+k+1}\\mid z_{t+k},a_{t+k}).\n": "08aa5620028af3c0.png",
+  "\na_{t:t+H-1}^*=\\arg\\max_{a_{t:t+H-1}}\n\\mathbb{E}_{p_\\theta}\\left[\\sum_{k=0}^{H-1}\\gamma^k\\widehat r_{t+k}\n+\\gamma^H V_f(z_{t+H})\\right]\n-\\beta\\,\\mathrm{Risk}(a_{t:t+H-1}).\n": "77fede825df238ba.png",
+  "\n\\mathcal{L}=\\lambda_x CE(\\widehat x_{t+1},x_{t+1})\n+\\lambda_o BCE(\\widehat O_{t+1},O_{t+1})\n+\\lambda_c BCE(\\widehat c_t,c_t)\n+\\lambda_q CE(\\widehat q_{t+1},q_{t+1})\n+\\lambda_r(\\widehat r_t-r_t)^2\n+\\lambda_d BCE(\\widehat d_t,d_t).\n": "5c99215fbaaba5d8.png",
+  "\nJ(A)=\\frac{1}{K}\\sum_{j=1}^{K}\\sum_{k=0}^{H-1}\\gamma^k\\widehat r^{(j)}_{t+k}\n-\\beta\\sum_k\\widehat p(C_{t+k}|A)\n-\\eta\\,\\mathrm{Disagreement}(A)+\\gamma^H V_f(\\widehat z_{t+H}).\n": "d56068455210f573.png"
+}

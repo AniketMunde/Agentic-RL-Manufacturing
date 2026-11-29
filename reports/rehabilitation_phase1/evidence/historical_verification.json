@@ -1,0 +1,10 @@
+{
+  "original_live_protected_files": 203,
+  "original_audit_files": 196,
+  "original_model_result_files": 7,
+  "changed_original_artifacts_or_audit": [],
+  "snapshot_members_checked": 264,
+  "snapshot_member_failures": [],
+  "snapshot_sha256": "ea3341da0787129a509684c16e90673f4606b7ee73a1927b731f2260948d3585",
+  "snapshot_archive_hash_matches": true
+}

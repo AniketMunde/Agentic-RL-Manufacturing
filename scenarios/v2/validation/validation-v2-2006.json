@@ -1,0 +1,175 @@
+{
+  "scenario_id": "validation-v2-2006",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    1,
+    5
+  ],
+  "static_obstacles": [
+    [
+      5,
+      5
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      9,
+      2
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        6,
+        6
+      ],
+      "dropoff": [
+        0,
+        1
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        1,
+        6
+      ],
+      "dropoff": [
+        8,
+        7
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        6,
+        2
+      ],
+      "dropoff": [
+        4,
+        4
+      ],
+      "priority": 2,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 2006,
+  "dynamic_events": [
+    {
+      "step": 42,
+      "cell": [
+        1,
+        2
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 63,
+      "cell": [
+        4,
+        0
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 105,
+      "cell": [
+        7,
+        7
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 164,
+      "cell": [
+        7,
+        9
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 179,
+      "cell": [
+        1,
+        5
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 186,
+      "cell": [
+        9,
+        3
+      ],
+      "lifetime": 6
+    }
+  ],
+  "observation_mode": "full",
+  "role": "validation",
+  "mission_id": "validation-2006",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

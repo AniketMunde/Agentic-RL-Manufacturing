@@ -1,0 +1,195 @@
+ab62bdaacfe5fe227d92769b406758b987884f82 2026-06-15T19:15:40+05:30 Clean repository and add production gitignore
+
+ .gitignore                                     |  25 +++++++++++++++++++++++++
+ .idea/.gitignore                               |   5 -----
+ .idea/agentic-rl-manufacturing.iml             |  17 -----------------
+ .idea/inspectionProfiles/profiles_settings.xml |   6 ------
+ .idea/misc.xml                                 |  10 ----------
+ .idea/modules.xml                              |   8 --------
+ models/ppo_manufacturing.zip                   | Bin 770839 -> 0 bytes
+ results/agent_comparison.png                   | Bin 25114 -> 0 bytes
+ results/comparison.csv                         |   3 ---
+ results/metrics_baseline.csv                   |  21 ---------------------
+ results/metrics_rl.csv                         |  21 ---------------------
+ results/training_reward_curve.png              | Bin 50114 -> 0 bytes
+ results/training_rewards.npy                   | Bin 696 -> 0 bytes
+ src/dashboard/dashboard.py                     |   3 ++-
+ 14 files changed, 27 insertions(+), 92 deletions(-)
+b6f9fd4904fa0457dc4862f1d8a847fc59a0fe95 2026-06-15T19:12:41+05:30 first commit
+
+ .gitignore                                         |  58 ---------------------
+ .idea/.gitignore                                   |   5 ++
+ .idea/agentic-rl-manufacturing.iml                 |  17 ++++++
+ .idea/inspectionProfiles/profiles_settings.xml     |   6 +++
+ .idea/misc.xml                                     |  10 ++++
+ .idea/modules.xml                                  |   8 +++
+ models/ppo_manufacturing.zip                       | Bin 0 -> 770839 bytes
+ results/agent_comparison.png                       | Bin 0 -> 25114 bytes
+ results/comparison.csv                             |   3 ++
+ results/metrics_baseline.csv                       |  21 ++++++++
+ results/metrics_rl.csv                             |  21 ++++++++
+ results/training_reward_curve.png                  | Bin 0 -> 50114 bytes
+ results/training_rewards.npy                       | Bin 0 -> 696 bytes
+ src/agents/__pycache__/__init__.cpython-310.pyc    | Bin 0 -> 757 bytes
+ src/agents/__pycache__/__init__.cpython-313.pyc    | Bin 0 -> 778 bytes
+ .../__pycache__/evaluator_agent.cpython-310.pyc    | Bin 0 -> 2013 bytes
+ .../__pycache__/evaluator_agent.cpython-313.pyc    | Bin 0 -> 2029 bytes
+ .../__pycache__/executor_agent.cpython-310.pyc     | Bin 0 -> 5706 bytes
+ .../__pycache__/executor_agent.cpython-313.pyc     | Bin 0 -> 6815 bytes
+ .../__pycache__/orchestrator.cpython-310.pyc       | Bin 0 -> 2887 bytes
+ .../__pycache__/orchestrator.cpython-313.pyc       | Bin 0 -> 3350 bytes
+ .../__pycache__/planner_agent.cpython-310.pyc      | Bin 0 -> 3265 bytes
+ .../__pycache__/planner_agent.cpython-313.pyc      | Bin 0 -> 4339 bytes
+ .../__pycache__/recovery_agent.cpython-310.pyc     | Bin 0 -> 2778 bytes
+ .../__pycache__/recovery_agent.cpython-313.pyc     | Bin 0 -> 3124 bytes
+ src/api/__pycache__/main.cpython-313.pyc           | Bin 0 -> 9592 bytes
+ src/env/__pycache__/__init__.cpython-310.pyc       | Bin 0 -> 508 bytes
+ src/env/__pycache__/__init__.cpython-313.pyc       | Bin 0 -> 528 bytes
+ .../__pycache__/manufacturing_env.cpython-310.pyc  | Bin 0 -> 11953 bytes
+ .../__pycache__/manufacturing_env.cpython-313.pyc  | Bin 0 -> 18059 bytes
+ src/rl/__pycache__/__init__.cpython-310.pyc        | Bin 0 -> 539 bytes
+ src/rl/__pycache__/__init__.cpython-313.pyc        | Bin 0 -> 556 bytes
+ src/rl/__pycache__/evaluate.cpython-310.pyc        | Bin 0 -> 4722 bytes
+ src/rl/__pycache__/evaluate.cpython-313.pyc        | Bin 0 -> 6917 bytes
+ src/rl/__pycache__/rule_based.cpython-310.pyc      | Bin 0 -> 4341 bytes
+ src/rl/__pycache__/rule_based.cpython-313.pyc      | Bin 0 -> 6226 bytes
+ src/rl/__pycache__/train.cpython-310.pyc           | Bin 0 -> 4236 bytes
+ src/rl/__pycache__/train.cpython-313.pyc           | Bin 0 -> 5999 bytes
+ .../test_agents.cpython-310-pytest-8.2.2.pyc       | Bin 0 -> 5658 bytes
+ .../test_env.cpython-310-pytest-8.2.2.pyc          | Bin 0 -> 2827 bytes
+ .../test_rl.cpython-310-pytest-8.2.2.pyc           | Bin 0 -> 2889 bytes
+ src/utils/__pycache__/metrics.cpython-310.pyc      | Bin 0 -> 2387 bytes
+ src/utils/__pycache__/metrics.cpython-313.pyc      | Bin 0 -> 2956 bytes
+ .../__pycache__/path_planning.cpython-310.pyc      | Bin 0 -> 2577 bytes
+ .../__pycache__/path_planning.cpython-313.pyc      | Bin 0 -> 3330 bytes
+ .../__pycache__/visualization.cpython-310.pyc      | Bin 0 -> 4292 bytes
+ .../__pycache__/visualization.cpython-313.pyc      | Bin 0 -> 6216 bytes
+ 47 files changed, 91 insertions(+), 58 deletions(-)
+57346ace1b75f5739f8e6eeb06f407dd3eb2dec0 2026-06-15T19:07:28+05:30 Clean repository and add production gitignore
+
+ gitignore => .gitignore                            |   0
+ .idea/.gitignore                                   |   5 -----
+ .idea/agentic-rl-manufacturing.iml                 |  17 -----------------
+ .idea/inspectionProfiles/profiles_settings.xml     |   6 ------
+ .idea/misc.xml                                     |  10 ----------
+ .idea/modules.xml                                  |   8 --------
+ models/ppo_manufacturing.zip                       | Bin 770839 -> 0 bytes
+ results/agent_comparison.png                       | Bin 25114 -> 0 bytes
+ results/comparison.csv                             |   3 ---
+ results/metrics_baseline.csv                       |  21 ---------------------
+ results/metrics_rl.csv                             |  21 ---------------------
+ results/training_reward_curve.png                  | Bin 50114 -> 0 bytes
+ results/training_rewards.npy                       | Bin 696 -> 0 bytes
+ src/agents/__pycache__/__init__.cpython-310.pyc    | Bin 757 -> 0 bytes
+ src/agents/__pycache__/__init__.cpython-313.pyc    | Bin 778 -> 0 bytes
+ .../__pycache__/evaluator_agent.cpython-310.pyc    | Bin 2013 -> 0 bytes
+ .../__pycache__/evaluator_agent.cpython-313.pyc    | Bin 2029 -> 0 bytes
+ .../__pycache__/executor_agent.cpython-310.pyc     | Bin 5706 -> 0 bytes
+ .../__pycache__/executor_agent.cpython-313.pyc     | Bin 6815 -> 0 bytes
+ .../__pycache__/orchestrator.cpython-310.pyc       | Bin 2887 -> 0 bytes
+ .../__pycache__/orchestrator.cpython-313.pyc       | Bin 3350 -> 0 bytes
+ .../__pycache__/planner_agent.cpython-310.pyc      | Bin 3265 -> 0 bytes
+ .../__pycache__/planner_agent.cpython-313.pyc      | Bin 4339 -> 0 bytes
+ .../__pycache__/recovery_agent.cpython-310.pyc     | Bin 2778 -> 0 bytes
+ .../__pycache__/recovery_agent.cpython-313.pyc     | Bin 3124 -> 0 bytes
+ src/api/__pycache__/main.cpython-313.pyc           | Bin 9592 -> 0 bytes
+ src/env/__pycache__/__init__.cpython-310.pyc       | Bin 508 -> 0 bytes
+ src/env/__pycache__/__init__.cpython-313.pyc       | Bin 528 -> 0 bytes
+ .../__pycache__/manufacturing_env.cpython-310.pyc  | Bin 11953 -> 0 bytes
+ .../__pycache__/manufacturing_env.cpython-313.pyc  | Bin 18059 -> 0 bytes
+ src/rl/__pycache__/__init__.cpython-310.pyc        | Bin 539 -> 0 bytes
+ src/rl/__pycache__/__init__.cpython-313.pyc        | Bin 556 -> 0 bytes
+ src/rl/__pycache__/evaluate.cpython-310.pyc        | Bin 4722 -> 0 bytes
+ src/rl/__pycache__/evaluate.cpython-313.pyc        | Bin 6917 -> 0 bytes
+ src/rl/__pycache__/rule_based.cpython-310.pyc      | Bin 4341 -> 0 bytes
+ src/rl/__pycache__/rule_based.cpython-313.pyc      | Bin 6226 -> 0 bytes
+ src/rl/__pycache__/train.cpython-310.pyc           | Bin 4236 -> 0 bytes
+ src/rl/__pycache__/train.cpython-313.pyc           | Bin 5999 -> 0 bytes
+ .../test_agents.cpython-310-pytest-8.2.2.pyc       | Bin 5658 -> 0 bytes
+ .../test_env.cpython-310-pytest-8.2.2.pyc          | Bin 2827 -> 0 bytes
+ .../test_rl.cpython-310-pytest-8.2.2.pyc           | Bin 2889 -> 0 bytes
+ src/utils/__pycache__/metrics.cpython-310.pyc      | Bin 2387 -> 0 bytes
+ src/utils/__pycache__/metrics.cpython-313.pyc      | Bin 2956 -> 0 bytes
+ .../__pycache__/path_planning.cpython-310.pyc      | Bin 2577 -> 0 bytes
+ .../__pycache__/path_planning.cpython-313.pyc      | Bin 3330 -> 0 bytes
+ .../__pycache__/visualization.cpython-310.pyc      | Bin 4292 -> 0 bytes
+ .../__pycache__/visualization.cpython-313.pyc      | Bin 6216 -> 0 bytes
+ 47 files changed, 91 deletions(-)
+fadeba5cdb8a299dd5f813cbfe742a4dd53ec1fa 2026-06-15T18:56:32+05:30 Initial commit: Agentic RL Manufacturing Framework
+
+ .idea/.gitignore                                   |   5 +
+ .idea/agentic-rl-manufacturing.iml                 |  17 +
+ .idea/inspectionProfiles/profiles_settings.xml     |   6 +
+ .idea/misc.xml                                     |  10 +
+ .idea/modules.xml                                  |   8 +
+ config.yaml                                        |  37 ++
+ experiments/run_evaluation.py                      |  50 +++
+ experiments/run_training.py                        |  43 +++
+ gitignore                                          |  58 +++
+ models/ppo_manufacturing.zip                       | Bin 0 -> 770839 bytes
+ requirements.txt                                   |  28 ++
+ results/agent_comparison.png                       | Bin 0 -> 25114 bytes
+ results/comparison.csv                             |   3 +
+ results/metrics_baseline.csv                       |  21 ++
+ results/metrics_rl.csv                             |  21 ++
+ results/training_reward_curve.png                  | Bin 0 -> 50114 bytes
+ results/training_rewards.npy                       | Bin 0 -> 696 bytes
+ src/__pycache__/__init__.cpython-310.pyc           | Bin 0 -> 504 bytes
+ src/__pycache__/manufacturing_env.cpython-310.pyc  | Bin 0 -> 11949 bytes
+ src/agents/__init__.py                             |  21 ++
+ src/agents/__pycache__/__init__.cpython-310.pyc    | Bin 0 -> 757 bytes
+ src/agents/__pycache__/__init__.cpython-313.pyc    | Bin 0 -> 778 bytes
+ .../__pycache__/evaluator_agent.cpython-310.pyc    | Bin 0 -> 2013 bytes
+ .../__pycache__/evaluator_agent.cpython-313.pyc    | Bin 0 -> 2029 bytes
+ .../__pycache__/executor_agent.cpython-310.pyc     | Bin 0 -> 5706 bytes
+ .../__pycache__/executor_agent.cpython-313.pyc     | Bin 0 -> 6815 bytes
+ .../__pycache__/orchestrator.cpython-310.pyc       | Bin 0 -> 2887 bytes
+ .../__pycache__/orchestrator.cpython-313.pyc       | Bin 0 -> 3350 bytes
+ .../__pycache__/planner_agent.cpython-310.pyc      | Bin 0 -> 3265 bytes
+ .../__pycache__/planner_agent.cpython-313.pyc      | Bin 0 -> 4339 bytes
+ .../__pycache__/recovery_agent.cpython-310.pyc     | Bin 0 -> 2778 bytes
+ .../__pycache__/recovery_agent.cpython-313.pyc     | Bin 0 -> 3124 bytes
+ src/agents/evaluator_agent.py                      |  51 +++
+ src/agents/executor_agent.py                       | 172 +++++++++
+ src/agents/orchestrator.py                         |  74 ++++
+ src/agents/planner_agent.py                        |  94 +++++
+ src/agents/recovery_agent.py                       |  69 ++++
+ src/api/__pycache__/main.cpython-313.pyc           | Bin 0 -> 9592 bytes
+ src/api/main.py                                    | 242 +++++++++++++
+ src/dashboard/dashboard.py                         | 249 +++++++++++++
+ src/env/__init__.py                                |  10 +
+ src/env/__pycache__/__init__.cpython-310.pyc       | Bin 0 -> 508 bytes
+ src/env/__pycache__/__init__.cpython-313.pyc       | Bin 0 -> 528 bytes
+ .../__pycache__/manufacturing_env.cpython-310.pyc  | Bin 0 -> 11953 bytes
+ .../__pycache__/manufacturing_env.cpython-313.pyc  | Bin 0 -> 18059 bytes
+ src/env/manufacturing_env.py                       | 403 +++++++++++++++++++++
+ src/rl/__init__.py                                 |  12 +
+ src/rl/__pycache__/__init__.cpython-310.pyc        | Bin 0 -> 539 bytes
+ src/rl/__pycache__/__init__.cpython-313.pyc        | Bin 0 -> 556 bytes
+ src/rl/__pycache__/evaluate.cpython-310.pyc        | Bin 0 -> 4722 bytes
+ src/rl/__pycache__/evaluate.cpython-313.pyc        | Bin 0 -> 6917 bytes
+ src/rl/__pycache__/rule_based.cpython-310.pyc      | Bin 0 -> 4341 bytes
+ src/rl/__pycache__/rule_based.cpython-313.pyc      | Bin 0 -> 6226 bytes
+ src/rl/__pycache__/train.cpython-310.pyc           | Bin 0 -> 4236 bytes
+ src/rl/__pycache__/train.cpython-313.pyc           | Bin 0 -> 5999 bytes
+ src/rl/evaluate.py                                 | 145 ++++++++
+ src/rl/rule_based.py                               | 195 ++++++++++
+ src/rl/train.py                                    | 128 +++++++
+ .../test_agents.cpython-310-pytest-8.2.2.pyc       | Bin 0 -> 5658 bytes
+ .../test_env.cpython-310-pytest-8.2.2.pyc          | Bin 0 -> 2827 bytes
+ .../test_rl.cpython-310-pytest-8.2.2.pyc           | Bin 0 -> 2889 bytes
+ src/tests/test_agents.py                           |  60 +++
+ src/tests/test_env.py                              |  37 ++
+ src/tests/test_rl.py                               |  32 ++
+ src/utils/__pycache__/metrics.cpython-310.pyc      | Bin 0 -> 2387 bytes
+ src/utils/__pycache__/metrics.cpython-313.pyc      | Bin 0 -> 2956 bytes
+ .../__pycache__/path_planning.cpython-310.pyc      | Bin 0 -> 2577 bytes
+ .../__pycache__/path_planning.cpython-313.pyc      | Bin 0 -> 3330 bytes
+ .../__pycache__/visualization.cpython-310.pyc      | Bin 0 -> 4292 bytes
+ .../__pycache__/visualization.cpython-313.pyc      | Bin 0 -> 6216 bytes
+ src/utils/metrics.py                               |  55 +++
+ src/utils/path_planning.py                         |  87 +++++
+ src/utils/visualization.py                         | 138 +++++++
+ 73 files changed, 2581 insertions(+)
+
+STDERR:

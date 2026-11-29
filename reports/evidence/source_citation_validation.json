@@ -1,0 +1,338 @@
+[
+  {
+    "report": "00_EXECUTIVE_SUMMARY.md",
+    "path": "src\\agents\\executor_agent.py",
+    "start": 105,
+    "end": 136,
+    "lines": 172
+  },
+  {
+    "report": "00_EXECUTIVE_SUMMARY.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 225,
+    "end": 246,
+    "lines": 403
+  },
+  {
+    "report": "00_EXECUTIVE_SUMMARY.md",
+    "path": "src\\dashboard\\dashboard.py",
+    "start": 114,
+    "end": 202,
+    "lines": 250
+  },
+  {
+    "report": "00_EXECUTIVE_SUMMARY.md",
+    "path": "src\\agents\\recovery_agent.py",
+    "start": 62,
+    "end": 69,
+    "lines": 69
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 49,
+    "end": 69,
+    "lines": 403
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 93,
+    "end": 163,
+    "lines": 403
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 165,
+    "end": 246,
+    "lines": 403
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 248,
+    "end": 366,
+    "lines": 403
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\train.py",
+    "start": 36,
+    "end": 55,
+    "lines": 128
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\train.py",
+    "start": 58,
+    "end": 72,
+    "lines": 128
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\train.py",
+    "start": 75,
+    "end": 119,
+    "lines": 128
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\evaluate.py",
+    "start": 37,
+    "end": 91,
+    "lines": 145
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\evaluate.py",
+    "start": 94,
+    "end": 145,
+    "lines": 145
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\rule_based.py",
+    "start": 23,
+    "end": 90,
+    "lines": 195
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\rule_based.py",
+    "start": 92,
+    "end": 195,
+    "lines": 195
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\utils\\path_planning.py",
+    "start": 17,
+    "end": 87,
+    "lines": 87
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\agents\\planner_agent.py",
+    "start": 26,
+    "end": 94,
+    "lines": 94
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\agents\\executor_agent.py",
+    "start": 50,
+    "end": 103,
+    "lines": 172
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\agents\\executor_agent.py",
+    "start": 105,
+    "end": 172,
+    "lines": 172
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\agents\\evaluator_agent.py",
+    "start": 16,
+    "end": 51,
+    "lines": 51
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\agents\\recovery_agent.py",
+    "start": 27,
+    "end": 69,
+    "lines": 69
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\agents\\orchestrator.py",
+    "start": 25,
+    "end": 74,
+    "lines": 74
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\api\\main.py",
+    "start": 39,
+    "end": 128,
+    "lines": 242
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\api\\main.py",
+    "start": 131,
+    "end": 242,
+    "lines": 242
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\dashboard\\dashboard.py",
+    "start": 35,
+    "end": 111,
+    "lines": 250
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\dashboard\\dashboard.py",
+    "start": 114,
+    "end": 249,
+    "lines": 250
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\utils\\metrics.py",
+    "start": 15,
+    "end": 55,
+    "lines": 55
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\utils\\visualization.py",
+    "start": 20,
+    "end": 138,
+    "lines": 138
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\env\\__init__.py",
+    "start": 8,
+    "end": 10,
+    "lines": 10
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\agents\\__init__.py",
+    "start": 9,
+    "end": 21,
+    "lines": 21
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\rl\\__init__.py",
+    "start": 8,
+    "end": 12,
+    "lines": 12
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "experiments\\run_training.py",
+    "start": 25,
+    "end": 43,
+    "lines": 43
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "experiments\\run_evaluation.py",
+    "start": 26,
+    "end": 50,
+    "lines": 50
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\tests\\test_env.py",
+    "start": 15,
+    "end": 37,
+    "lines": 37
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\tests\\test_rl.py",
+    "start": 17,
+    "end": 32,
+    "lines": 32
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "src\\tests\\test_agents.py",
+    "start": 23,
+    "end": 60,
+    "lines": 60
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "config.yaml",
+    "start": 1,
+    "end": 37,
+    "lines": 37
+  },
+  {
+    "report": "01_REPOSITORY_TECHNICAL_AUDIT.md",
+    "path": "requirements.txt",
+    "start": 1,
+    "end": 28,
+    "lines": 28
+  },
+  {
+    "report": "02_SYSTEM_ARCHITECTURE_AND_EXECUTION_FLOW.md",
+    "path": "src\\agents\\orchestrator.py",
+    "start": 63,
+    "end": 74,
+    "lines": 74
+  },
+  {
+    "report": "02_SYSTEM_ARCHITECTURE_AND_EXECUTION_FLOW.md",
+    "path": "src\\agents\\executor_agent.py",
+    "start": 135,
+    "end": 172,
+    "lines": 172
+  },
+  {
+    "report": "02_SYSTEM_ARCHITECTURE_AND_EXECUTION_FLOW.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 248,
+    "end": 366,
+    "lines": 403
+  },
+  {
+    "report": "03_RL_AND_PPO_TECHNICAL_DEEP_DIVE.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 115,
+    "end": 120,
+    "lines": 403
+  },
+  {
+    "report": "03_RL_AND_PPO_TECHNICAL_DEEP_DIVE.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 319,
+    "end": 366,
+    "lines": 403
+  },
+  {
+    "report": "03_RL_AND_PPO_TECHNICAL_DEEP_DIVE.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 329,
+    "end": 338,
+    "lines": 403
+  },
+  {
+    "report": "03_RL_AND_PPO_TECHNICAL_DEEP_DIVE.md",
+    "path": "src\\rl\\train.py",
+    "start": 85,
+    "end": 92,
+    "lines": 128
+  },
+  {
+    "report": "03_RL_AND_PPO_TECHNICAL_DEEP_DIVE.md",
+    "path": "config.yaml",
+    "start": 17,
+    "end": 17,
+    "lines": 37
+  },
+  {
+    "report": "06_WORLD_MODELS_AND_WORLD_ACTION_MODELS.md",
+    "path": "src\\rl\\train.py",
+    "start": 85,
+    "end": 99,
+    "lines": 128
+  },
+  {
+    "report": "06_WORLD_MODELS_AND_WORLD_ACTION_MODELS.md",
+    "path": "src\\env\\manufacturing_env.py",
+    "start": 298,
+    "end": 366,
+    "lines": 403
+  }
+]

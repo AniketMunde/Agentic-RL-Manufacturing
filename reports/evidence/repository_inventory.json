@@ -1,0 +1,934 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 225
+  },
+  {
+    "path": ".idea/.gitignore",
+    "bytes": 103
+  },
+  {
+    "path": ".idea/agentic-rl-manufacturing.iml",
+    "bytes": 672
+  },
+  {
+    "path": ".idea/inspectionProfiles/profiles_settings.xml",
+    "bytes": 174
+  },
+  {
+    "path": ".idea/misc.xml",
+    "bytes": 403
+  },
+  {
+    "path": ".idea/modules.xml",
+    "bytes": 307
+  },
+  {
+    "path": ".idea/vcs.xml",
+    "bytes": 185
+  },
+  {
+    "path": ".idea/workspace.xml",
+    "bytes": 2518
+  },
+  {
+    "path": ".pytest_cache/.gitignore",
+    "bytes": 39
+  },
+  {
+    "path": ".pytest_cache/CACHEDIR.TAG",
+    "bytes": 191
+  },
+  {
+    "path": ".pytest_cache/README.md",
+    "bytes": 310
+  },
+  {
+    "path": ".pytest_cache/v/cache/lastfailed",
+    "bytes": 2
+  },
+  {
+    "path": ".pytest_cache/v/cache/nodeids",
+    "bytes": 376
+  },
+  {
+    "path": ".pytest_cache/v/cache/stepwise",
+    "bytes": 2
+  },
+  {
+    "path": "config.yaml",
+    "bytes": 1250
+  },
+  {
+    "path": "experiments/run_evaluation.py",
+    "bytes": 1550,
+    "lines": 50,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 34,
+        "end": 35
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse",
+      "import os",
+      "import sys",
+      "from src.rl import evaluate_agent"
+    ]
+  },
+  {
+    "path": "experiments/run_training.py",
+    "bytes": 1141,
+    "lines": 43,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 33,
+        "end": 34
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse",
+      "import os",
+      "import sys",
+      "from src.rl import train_agent"
+    ]
+  },
+  {
+    "path": "models/ppo_manufacturing.zip",
+    "bytes": 770839
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 332
+  },
+  {
+    "path": "results/agent_comparison.png",
+    "bytes": 25114
+  },
+  {
+    "path": "results/comparison.csv",
+    "bytes": 182
+  },
+  {
+    "path": "results/metrics_baseline.csv",
+    "bytes": 735
+  },
+  {
+    "path": "results/metrics_rl.csv",
+    "bytes": 801
+  },
+  {
+    "path": "results/training_reward_curve.png",
+    "bytes": 50114
+  },
+  {
+    "path": "results/training_rewards.npy",
+    "bytes": 696
+  },
+  {
+    "path": "src/__pycache__/__init__.cpython-310.pyc",
+    "bytes": 504
+  },
+  {
+    "path": "src/__pycache__/manufacturing_env.cpython-310.pyc",
+    "bytes": 11949
+  },
+  {
+    "path": "src/agents/__init__.py",
+    "bytes": 604,
+    "lines": 21,
+    "definitions": [],
+    "imports": [
+      "from .planner_agent import PlannerAgent",
+      "from .executor_agent import ExecutorAgent",
+      "from .evaluator_agent import EvaluatorAgent",
+      "from .recovery_agent import RecoveryAgent",
+      "from .orchestrator import Orchestrator"
+    ]
+  },
+  {
+    "path": "src/agents/__pycache__/__init__.cpython-310.pyc",
+    "bytes": 757
+  },
+  {
+    "path": "src/agents/__pycache__/__init__.cpython-313.pyc",
+    "bytes": 778
+  },
+  {
+    "path": "src/agents/__pycache__/evaluator_agent.cpython-310.pyc",
+    "bytes": 2013
+  },
+  {
+    "path": "src/agents/__pycache__/evaluator_agent.cpython-313.pyc",
+    "bytes": 2029
+  },
+  {
+    "path": "src/agents/__pycache__/executor_agent.cpython-310.pyc",
+    "bytes": 5706
+  },
+  {
+    "path": "src/agents/__pycache__/executor_agent.cpython-313.pyc",
+    "bytes": 6815
+  },
+  {
+    "path": "src/agents/__pycache__/orchestrator.cpython-310.pyc",
+    "bytes": 2887
+  },
+  {
+    "path": "src/agents/__pycache__/orchestrator.cpython-313.pyc",
+    "bytes": 3350
+  },
+  {
+    "path": "src/agents/__pycache__/planner_agent.cpython-310.pyc",
+    "bytes": 3265
+  },
+  {
+    "path": "src/agents/__pycache__/planner_agent.cpython-313.pyc",
+    "bytes": 4339
+  },
+  {
+    "path": "src/agents/__pycache__/recovery_agent.cpython-310.pyc",
+    "bytes": 2778
+  },
+  {
+    "path": "src/agents/__pycache__/recovery_agent.cpython-313.pyc",
+    "bytes": 3124
+  },
+  {
+    "path": "src/agents/evaluator_agent.py",
+    "bytes": 1676,
+    "lines": 51,
+    "definitions": [
+      {
+        "name": "EvaluatorAgent",
+        "line": 16,
+        "end": 51
+      },
+      {
+        "name": "__init__",
+        "line": 19,
+        "end": 20
+      },
+      {
+        "name": "evaluate",
+        "line": 22,
+        "end": 51
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from typing import List, Dict, Any",
+      "from ..utils.metrics import compute_metrics"
+    ]
+  },
+  {
+    "path": "src/agents/executor_agent.py",
+    "bytes": 6450,
+    "lines": 172,
+    "definitions": [
+      {
+        "name": "ExecutorAgent",
+        "line": 36,
+        "end": 172
+      },
+      {
+        "name": "__init__",
+        "line": 50,
+        "end": 60
+      },
+      {
+        "name": "_step_rule_based",
+        "line": 62,
+        "end": 81
+      },
+      {
+        "name": "_step_rl",
+        "line": 83,
+        "end": 103
+      },
+      {
+        "name": "run",
+        "line": 105,
+        "end": 172
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from typing import List, Dict, Optional, Tuple, Any",
+      "import numpy as np",
+      "from ..env.manufacturing_env import ManufacturingEnv",
+      "from ..rl.rule_based import RuleBasedAgent",
+      "from stable_baselines3.common.base_class import BaseAlgorithm"
+    ]
+  },
+  {
+    "path": "src/agents/orchestrator.py",
+    "bytes": 2625,
+    "lines": 74,
+    "definitions": [
+      {
+        "name": "Orchestrator",
+        "line": 22,
+        "end": 74
+      },
+      {
+        "name": "__init__",
+        "line": 25,
+        "end": 37
+      },
+      {
+        "name": "run_command",
+        "line": 39,
+        "end": 74
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from typing import Dict, Any, Optional, List",
+      "from ..env.manufacturing_env import ManufacturingEnv",
+      "from .planner_agent import PlannerAgent",
+      "from .executor_agent import ExecutorAgent",
+      "from .evaluator_agent import EvaluatorAgent",
+      "from .recovery_agent import RecoveryAgent"
+    ]
+  },
+  {
+    "path": "src/agents/planner_agent.py",
+    "bytes": 3657,
+    "lines": 94,
+    "definitions": [
+      {
+        "name": "PlannerAgent",
+        "line": 23,
+        "end": 94
+      },
+      {
+        "name": "__init__",
+        "line": 26,
+        "end": 38
+      },
+      {
+        "name": "plan",
+        "line": 40,
+        "end": 94
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import re",
+      "from typing import List, Dict, Any, Optional",
+      "from langchain.chat_models import ChatOpenAI",
+      "from langchain.schema import HumanMessage",
+      "import json"
+    ]
+  },
+  {
+    "path": "src/agents/recovery_agent.py",
+    "bytes": 2453,
+    "lines": 69,
+    "definitions": [
+      {
+        "name": "RecoveryAgent",
+        "line": 24,
+        "end": 69
+      },
+      {
+        "name": "__init__",
+        "line": 27,
+        "end": 39
+      },
+      {
+        "name": "recover",
+        "line": 41,
+        "end": 69
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from typing import List, Dict, Any, Optional",
+      "from ..env.manufacturing_env import ManufacturingEnv",
+      "from .planner_agent import PlannerAgent",
+      "from .executor_agent import ExecutorAgent",
+      "from .evaluator_agent import EvaluatorAgent"
+    ]
+  },
+  {
+    "path": "src/api/__pycache__/main.cpython-313.pyc",
+    "bytes": 9592
+  },
+  {
+    "path": "src/api/main.py",
+    "bytes": 7443,
+    "lines": 242,
+    "definitions": [
+      {
+        "name": "load_config",
+        "line": 39,
+        "end": 57
+      },
+      {
+        "name": "create_environment",
+        "line": 60,
+        "end": 74
+      },
+      {
+        "name": "load_rl_model",
+        "line": 77,
+        "end": 102
+      },
+      {
+        "name": "PlanRequest",
+        "line": 131,
+        "end": 133
+      },
+      {
+        "name": "RunRequest",
+        "line": 136,
+        "end": 140
+      },
+      {
+        "name": "EvaluateRequest",
+        "line": 143,
+        "end": 147
+      },
+      {
+        "name": "health",
+        "line": 151,
+        "end": 153
+      },
+      {
+        "name": "plan",
+        "line": 157,
+        "end": 171
+      },
+      {
+        "name": "run_episode",
+        "line": 175,
+        "end": 202
+      },
+      {
+        "name": "evaluate",
+        "line": 206,
+        "end": 242
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import os",
+      "import yaml",
+      "from typing import List, Dict, Any, Optional",
+      "from fastapi import FastAPI, HTTPException",
+      "from pydantic import BaseModel",
+      "from ..env.manufacturing_env import ManufacturingEnv",
+      "from ..agents import PlannerAgent, ExecutorAgent, EvaluatorAgent, RecoveryAgent, Orchestrator",
+      "from stable_baselines3 import PPO"
+    ]
+  },
+  {
+    "path": "src/dashboard/dashboard.py",
+    "bytes": 6566,
+    "lines": 250,
+    "definitions": [
+      {
+        "name": "load_model",
+        "line": 35,
+        "end": 39
+      },
+      {
+        "name": "render_grid_html",
+        "line": 42,
+        "end": 96
+      },
+      {
+        "name": "task_table",
+        "line": 99,
+        "end": 111
+      },
+      {
+        "name": "run_live_episode",
+        "line": 114,
+        "end": 202
+      },
+      {
+        "name": "main",
+        "line": 205,
+        "end": 245
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import os",
+      "import sys",
+      "import time",
+      "from typing import Any, Dict, List",
+      "import streamlit as st",
+      "from src.env.manufacturing_env import ManufacturingEnv",
+      "from src.rl.rule_based import RuleBasedAgent",
+      "from src.agents.planner_agent import PlannerAgent",
+      "from stable_baselines3 import PPO"
+    ]
+  },
+  {
+    "path": "src/env/__init__.py",
+    "bytes": 330,
+    "lines": 10,
+    "definitions": [],
+    "imports": [
+      "from .manufacturing_env import ManufacturingEnv, Task"
+    ]
+  },
+  {
+    "path": "src/env/__pycache__/__init__.cpython-310.pyc",
+    "bytes": 508
+  },
+  {
+    "path": "src/env/__pycache__/__init__.cpython-313.pyc",
+    "bytes": 528
+  },
+  {
+    "path": "src/env/__pycache__/manufacturing_env.cpython-310.pyc",
+    "bytes": 11953
+  },
+  {
+    "path": "src/env/__pycache__/manufacturing_env.cpython-313.pyc",
+    "bytes": 18059
+  },
+  {
+    "path": "src/env/manufacturing_env.py",
+    "bytes": 14329,
+    "lines": 403,
+    "definitions": [
+      {
+        "name": "Task",
+        "line": 50,
+        "end": 69
+      },
+      {
+        "name": "ManufacturingEnv",
+        "line": 72,
+        "end": 403
+      },
+      {
+        "name": "__init__",
+        "line": 93,
+        "end": 128
+      },
+      {
+        "name": "_generate_obstacles",
+        "line": 130,
+        "end": 141
+      },
+      {
+        "name": "_generate_tasks",
+        "line": 143,
+        "end": 163
+      },
+      {
+        "name": "_update_dynamic_blocks",
+        "line": 165,
+        "end": 191
+      },
+      {
+        "name": "_get_current_task",
+        "line": 193,
+        "end": 197
+      },
+      {
+        "name": "_move_robot",
+        "line": 199,
+        "end": 223
+      },
+      {
+        "name": "_compute_observation",
+        "line": 225,
+        "end": 246
+      },
+      {
+        "name": "reset",
+        "line": 248,
+        "end": 296
+      },
+      {
+        "name": "step",
+        "line": 298,
+        "end": 366
+      },
+      {
+        "name": "render",
+        "line": 368,
+        "end": 399
+      },
+      {
+        "name": "close",
+        "line": 401,
+        "end": 403
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import random",
+      "from dataclasses import dataclass, field",
+      "from typing import List, Optional, Tuple, Dict, Any",
+      "import numpy as np",
+      "import gymnasium as gym",
+      "from gymnasium import spaces"
+    ]
+  },
+  {
+    "path": "src/rl/__init__.py",
+    "bytes": 384,
+    "lines": 12,
+    "definitions": [],
+    "imports": [
+      "from .train import main as train_agent",
+      "from .evaluate import main as evaluate_agent",
+      "from .rule_based import RuleBasedAgent"
+    ]
+  },
+  {
+    "path": "src/rl/__pycache__/__init__.cpython-310.pyc",
+    "bytes": 539
+  },
+  {
+    "path": "src/rl/__pycache__/__init__.cpython-313.pyc",
+    "bytes": 556
+  },
+  {
+    "path": "src/rl/__pycache__/evaluate.cpython-310.pyc",
+    "bytes": 4722
+  },
+  {
+    "path": "src/rl/__pycache__/evaluate.cpython-313.pyc",
+    "bytes": 6917
+  },
+  {
+    "path": "src/rl/__pycache__/rule_based.cpython-310.pyc",
+    "bytes": 4341
+  },
+  {
+    "path": "src/rl/__pycache__/rule_based.cpython-313.pyc",
+    "bytes": 6226
+  },
+  {
+    "path": "src/rl/__pycache__/train.cpython-310.pyc",
+    "bytes": 4236
+  },
+  {
+    "path": "src/rl/__pycache__/train.cpython-313.pyc",
+    "bytes": 5999
+  },
+  {
+    "path": "src/rl/evaluate.py",
+    "bytes": 5301,
+    "lines": 145,
+    "definitions": [
+      {
+        "name": "build_env",
+        "line": 37,
+        "end": 45
+      },
+      {
+        "name": "evaluate_rl_agent",
+        "line": 48,
+        "end": 81
+      },
+      {
+        "name": "evaluate_baseline",
+        "line": 84,
+        "end": 91
+      },
+      {
+        "name": "save_results_csv",
+        "line": 94,
+        "end": 103
+      },
+      {
+        "name": "main",
+        "line": 106,
+        "end": 136
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse",
+      "import csv",
+      "import os",
+      "import yaml",
+      "from typing import Any, Dict, List",
+      "from stable_baselines3 import PPO",
+      "from stable_baselines3.common.vec_env import DummyVecEnv",
+      "from ..env import ManufacturingEnv",
+      "from ..utils.metrics import compute_metrics",
+      "from ..utils.visualization import plot_comparison",
+      "from .rule_based import RuleBasedAgent"
+    ]
+  },
+  {
+    "path": "src/rl/rule_based.py",
+    "bytes": 6416,
+    "lines": 195,
+    "definitions": [
+      {
+        "name": "RuleBasedAgent",
+        "line": 20,
+        "end": 195
+      },
+      {
+        "name": "__init__",
+        "line": 23,
+        "end": 26
+      },
+      {
+        "name": "reset",
+        "line": 28,
+        "end": 34
+      },
+      {
+        "name": "compute_action",
+        "line": 36,
+        "end": 90
+      },
+      {
+        "name": "run_episode",
+        "line": 92,
+        "end": 195
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from typing import Dict, Any",
+      "import numpy as np",
+      "from ..env import ManufacturingEnv, Task",
+      "from ..utils.path_planning import astar_path"
+    ]
+  },
+  {
+    "path": "src/rl/train.py",
+    "bytes": 3988,
+    "lines": 128,
+    "definitions": [
+      {
+        "name": "RewardTrackerCallback",
+        "line": 36,
+        "end": 55
+      },
+      {
+        "name": "build_envs",
+        "line": 58,
+        "end": 72
+      },
+      {
+        "name": "main",
+        "line": 75,
+        "end": 119
+      },
+      {
+        "name": "__init__",
+        "line": 39,
+        "end": 42
+      },
+      {
+        "name": "_on_step",
+        "line": 44,
+        "end": 55
+      },
+      {
+        "name": "make_env",
+        "line": 69,
+        "end": 70
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse",
+      "import os",
+      "import yaml",
+      "from typing import Any, Dict, List",
+      "import numpy as np",
+      "from stable_baselines3 import PPO",
+      "from stable_baselines3.common.vec_env import DummyVecEnv",
+      "from stable_baselines3.common.callbacks import BaseCallback",
+      "from ..env import ManufacturingEnv",
+      "from ..utils.visualization import plot_training_curve"
+    ]
+  },
+  {
+    "path": "src/tests/__pycache__/test_agents.cpython-310-pytest-8.2.2.pyc",
+    "bytes": 5658
+  },
+  {
+    "path": "src/tests/__pycache__/test_env.cpython-310-pytest-8.2.2.pyc",
+    "bytes": 2827
+  },
+  {
+    "path": "src/tests/__pycache__/test_rl.cpython-310-pytest-8.2.2.pyc",
+    "bytes": 2889
+  },
+  {
+    "path": "src/tests/test_agents.py",
+    "bytes": 2405,
+    "lines": 60,
+    "definitions": [
+      {
+        "name": "test_planner_parses_command",
+        "line": 23,
+        "end": 30
+      },
+      {
+        "name": "test_executor_returns_metrics",
+        "line": 33,
+        "end": 38
+      },
+      {
+        "name": "test_evaluator_computes_metrics",
+        "line": 41,
+        "end": 48
+      },
+      {
+        "name": "test_orchestrator_runs_command",
+        "line": 51,
+        "end": 60
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import os",
+      "import sys",
+      "from src.env.manufacturing_env import ManufacturingEnv",
+      "from src.agents import PlannerAgent, ExecutorAgent, EvaluatorAgent, RecoveryAgent, Orchestrator"
+    ]
+  },
+  {
+    "path": "src/tests/test_env.py",
+    "bytes": 930,
+    "lines": 37,
+    "definitions": [
+      {
+        "name": "test_environment_reset_and_step",
+        "line": 15,
+        "end": 37
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import os",
+      "import sys",
+      "from src.env.manufacturing_env import ManufacturingEnv"
+    ]
+  },
+  {
+    "path": "src/tests/test_rl.py",
+    "bytes": 1156,
+    "lines": 32,
+    "definitions": [
+      {
+        "name": "test_rule_based_agent_runs_episode",
+        "line": 17,
+        "end": 32
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import os",
+      "import sys",
+      "from src.env.manufacturing_env import ManufacturingEnv",
+      "from src.rl.rule_based import RuleBasedAgent"
+    ]
+  },
+  {
+    "path": "src/utils/__pycache__/metrics.cpython-310.pyc",
+    "bytes": 2387
+  },
+  {
+    "path": "src/utils/__pycache__/metrics.cpython-313.pyc",
+    "bytes": 2956
+  },
+  {
+    "path": "src/utils/__pycache__/path_planning.cpython-310.pyc",
+    "bytes": 2577
+  },
+  {
+    "path": "src/utils/__pycache__/path_planning.cpython-313.pyc",
+    "bytes": 3330
+  },
+  {
+    "path": "src/utils/__pycache__/visualization.cpython-310.pyc",
+    "bytes": 4292
+  },
+  {
+    "path": "src/utils/__pycache__/visualization.cpython-313.pyc",
+    "bytes": 6216
+  },
+  {
+    "path": "src/utils/metrics.py",
+    "bytes": 1950,
+    "lines": 55,
+    "definitions": [
+      {
+        "name": "compute_metrics",
+        "line": 15,
+        "end": 55
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from typing import List, Dict"
+    ]
+  },
+  {
+    "path": "src/utils/path_planning.py",
+    "bytes": 2944,
+    "lines": 87,
+    "definitions": [
+      {
+        "name": "astar_path",
+        "line": 17,
+        "end": 87
+      },
+      {
+        "name": "heuristic",
+        "line": 52,
+        "end": 53
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from typing import Dict, List, Optional, Tuple, Set",
+      "import heapq"
+    ]
+  },
+  {
+    "path": "src/utils/visualization.py",
+    "bytes": 4588,
+    "lines": 138,
+    "definitions": [
+      {
+        "name": "plot_training_curve",
+        "line": 20,
+        "end": 40
+      },
+      {
+        "name": "plot_comparison",
+        "line": 43,
+        "end": 83
+      },
+      {
+        "name": "grid_to_image",
+        "line": 86,
+        "end": 138
+      }
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import os",
+      "from typing import List, Dict, Optional",
+      "import numpy as np",
+      "import matplotlib.pyplot as plt",
+      "from PIL import Image"
+    ]
+  }
+]
