@@ -1,0 +1,11 @@
+{
+  "source_research_commit": "d581142bfb04beaa2096152141f0782824d6642f",
+  "original_local_files_checked": 2754,
+  "changed_original_local_files": [],
+  "historical_live_hashes_verified": 203,
+  "historical_archive_members_verified": 264,
+  "phase1_protected_files_verified": 328,
+  "phase2_protected_files_verified": 50,
+  "raw_model_checkpoints_retained_locally": 21,
+  "raw_model_checkpoints_published": 0
+}

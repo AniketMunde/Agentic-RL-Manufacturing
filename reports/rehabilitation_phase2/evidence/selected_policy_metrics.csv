@@ -1,0 +1,4 @@
+training_seed,actual_collected,selected_at_collected,success_rate,completion_rate,mean_collisions,mean_steps_all,timeout_rate,stay_fraction,path_efficiency_success_only,mean_inference_ms,checkpoint,sha256
+101,24576,16384,1.0,1.0,0.0,2.78,0.0,0.0,1.0,0.3043518499374234,runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed101_eb77eb002c4149d9948b3a70fa48df14/checkpoint_016384.zip,bf1606ba18575b436721a44b817a26145d1b0f2a867dafd601bd97ae5485c16b
+202,24576,12288,1.0,1.0,0.0,2.78,0.0,0.0,1.0,0.30215168377617374,runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed202_34ff421567c84154b9efa47291dda1f3/checkpoint_012288.zip,39a057aa0602e36e1caf54f81ad903207649656579d684d090ed15dafdd99d89
+303,24576,16384,0.9,0.9,0.0,4.79,0.1,0.0,1.0,0.3035575159738073,runs/phase2/pilot_187a79bcd5144513931c2255acb9ab97/stage1_seed303_a72137f1e5824e7aa35ed0f2ac2747cf/checkpoint_016384.zip,12fd0b6285106298af4dbe20ae875c318992ce8e3c20a961d0559602e50179d6

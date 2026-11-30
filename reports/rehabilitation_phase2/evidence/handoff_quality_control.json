@@ -1,0 +1,43 @@
+{
+  "outcome": "PHASE 2 PILOT PARTIALLY ACCEPTED \u2014 FURTHER DIAGNOSTICS REQUIRED",
+  "required_reports": [
+    "PHASE2_PREREGISTERED_PROTOCOL.md",
+    "PHASE2_IMPLEMENTATION_JOURNAL.md",
+    "HISTORICAL_PPO_FAILURE_ANALYSIS.md",
+    "BASELINE_EVALUATION_REPORT.md",
+    "REWARD_FUNCTION_ANALYSIS.md",
+    "CURRICULUM_DESIGN.md",
+    "PPO_TRAINING_DIAGNOSTICS.md",
+    "PPO_VALIDATION_RESULTS.md",
+    "POLICY_FAILURE_ANALYSIS.md",
+    "COMPUTATIONAL_RESOURCE_REPORT.md",
+    "PHASE2_REGRESSION_REPORT.md",
+    "PHASE2_ACCEPTANCE_REPORT.md",
+    "PHASE3_SCIENTIFIC_BENCHMARK_PROPOSAL.md"
+  ],
+  "addendum": "PROTOCOL_DEVIATIONS.md",
+  "protected_phase1_hashes_rechecked": 328,
+  "raw_artifact_hashes_rechecked": 142,
+  "frozen_protocol_sha256": "0f53198170519155515789e5478af8ba2b0eb18aa554188afdd875816d3e5f91",
+  "training_source_unchanged_from_commit": "e8f4058",
+  "final_tests": {
+    "passed": 131,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 19
+  },
+  "actual_collected": 73728,
+  "stage2_attempted": false,
+  "held_out_rollouts": 0,
+  "plots_visually_inspected": [
+    "success.png",
+    "training_diagnostics.png",
+    "representative_failures.png"
+  ],
+  "broken_local_links": [],
+  "whitespace_check": "PASS",
+  "phase1_commit": "7647441848da0ba4bcccc0dc65cf8e5001e1b3d3",
+  "branch": "rehabilitation/phase2",
+  "head_before_handoff_commit": "e8f4058ea89fa3462a06da72a51901c49de7ffe9"
+}

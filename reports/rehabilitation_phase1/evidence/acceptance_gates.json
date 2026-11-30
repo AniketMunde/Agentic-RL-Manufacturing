@@ -1,0 +1,25 @@
+{
+  "outcome": "PHASE 1 ACCEPTED",
+  "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true,
+    "G": true,
+    "H": true,
+    "I": true,
+    "J": true
+  },
+  "tests": {
+    "tests": 103,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 30.771,
+    "warnings": 19
+  },
+  "http_socket_passed": true,
+  "pip_check_exit": 0
+}

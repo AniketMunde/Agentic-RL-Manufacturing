@@ -1,0 +1,120 @@
+{
+  "commit": "ab62bdaacfe5fe227d92769b406758b987884f82",
+  "pytest_exit": 0,
+  "probes": [
+    {
+      "name": "empty_path_crash",
+      "exception": "IndexError",
+      "message": "pop from empty list",
+      "trace": "Traceback (most recent call last):\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\reports\\rehabilitation_phase1\\tools\\reproduce_defects.py\", line 13, in probe\n    try:rows.append({'name':name,'result':fn()})\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\reports\\rehabilitation_phase1\\tools\\reproduce_defects.py\", line 18, in at_goal\n    return RuleBasedAgent(e).compute_action()\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\src\\rl\\rule_based.py\", line 79, in compute_action\n    next_pos = self.current_path.pop(0)\nIndexError: pop from empty list\n"
+    },
+    {
+      "name": "zero_retry_crash",
+      "exception": "UnboundLocalError",
+      "message": "local variable 'result' referenced before assignment",
+      "trace": "Traceback (most recent call last):\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\reports\\rehabilitation_phase1\\tools\\reproduce_defects.py\", line 13, in probe\n    try:rows.append({'name':name,'result':fn()})\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\reports\\rehabilitation_phase1\\tools\\reproduce_defects.py\", line 22, in zero_retries\n    return RecoveryAgent(e,PlannerAgent(),ExecutorAgent(e),EvaluatorAgent(),max_retries=0).recover('Move item A from x to y')\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\src\\agents\\recovery_agent.py\", line 69, in recover\n    return {**result, \"recovered\": False, \"attempts\": self.max_retries}\nUnboundLocalError: local variable 'result' referenced before assignment\n"
+    },
+    {
+      "name": "callback_omits_second_environment",
+      "result": {
+        "recorded_returns": [],
+        "current": 1.0
+      }
+    },
+    {
+      "name": "hidden_goal_alias",
+      "result": {
+        "same_observation": true,
+        "rewards": [
+          0.9,
+          -0.1
+        ]
+      }
+    },
+    {
+      "name": "ignored_instruction",
+      "result": {
+        "different_commands_same_mission": true,
+        "runs": [
+          {
+            "tasks": [
+              {
+                "pickup": [
+                  1,
+                  2
+                ],
+                "dropoff": [
+                  0,
+                  1
+                ],
+                "priority": 3,
+                "status": "completed"
+              }
+            ],
+            "result": {
+              "reward": 10.5,
+              "steps": 5,
+              "success": true,
+              "collisions": 0,
+              "tasks_completed": 1,
+              "total_tasks": 1
+            }
+          },
+          {
+            "tasks": [
+              {
+                "pickup": [
+                  1,
+                  2
+                ],
+                "dropoff": [
+                  0,
+                  1
+                ],
+                "priority": 3,
+                "status": "completed"
+              }
+            ],
+            "result": {
+              "reward": 10.5,
+              "steps": 5,
+              "success": true,
+              "collisions": 0,
+              "tasks_completed": 1,
+              "total_tasks": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "stale_path_after_collision",
+      "result": {
+        "collision": true,
+        "next_action": 3,
+        "remaining_cache": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "name": "real_http_controller_label_and_zero_count",
+      "result": {
+        "http_status": 200,
+        "actual_use_rl": false,
+        "reported": "rl",
+        "zero_episode_http_status": 200,
+        "zero_episode_result_count": 1
+      }
+    },
+    {
+      "name": "pinned_checkpoint_incompatibility",
+      "exception": "ModuleNotFoundError",
+      "message": "No module named 'numpy._core.numeric'",
+      "trace": "Traceback (most recent call last):\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\reports\\rehabilitation_phase1\\tools\\reproduce_defects.py\", line 13, in probe\n    try:rows.append({'name':name,'result':fn()})\n  File \"[LOCAL_USER_PROFILE]\\Desktop\\agentic-rl-manufacturing\\reports\\rehabilitation_phase1\\tools\\reproduce_defects.py\", line 64, in checkpoint\n    return str(PPO.load(ROOT/'models/ppo_manufacturing.zip',device='cpu'))\n  File \"[LOCAL_USER_PROFILE]\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\stable_baselines3\\common\\base_class.py\", line 680, in load\n    data, params, pytorch_variables = load_from_zip_file(\n  File \"[LOCAL_USER_PROFILE]\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\stable_baselines3\\common\\save_util.py\", line 434, in load_from_zip_file\n    data = json_to_data(json_data, custom_objects=custom_objects)\n  File \"[LOCAL_USER_PROFILE]\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\stable_baselines3\\common\\save_util.py\", line 165, in json_to_data\n    deserialized_object = cloudpickle.loads(base64_object)\nModuleNotFoundError: No module named 'numpy._core.numeric'\n"
+    }
+  ]
+}

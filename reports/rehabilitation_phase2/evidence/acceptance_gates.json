@@ -1,0 +1,53 @@
+{
+  "outcome": "PHASE 2 PILOT PARTIALLY ACCEPTED \u2014 FURTHER DIAGNOSTICS REQUIRED",
+  "gates": {
+    "A": {
+      "criterion": "Phase1 preservation",
+      "status": "PASS"
+    },
+    "B": {
+      "criterion": "Regression correctness",
+      "status": "PASS"
+    },
+    "C": {
+      "criterion": "Experiment reproducibility",
+      "status": "PASS_WITH_DOCUMENTED_DEVIATION_D1",
+      "deviation": "Stage2 redundant seed annotation differs from already-frozen bank; no Stage2 learning, Stage1 exact"
+    },
+    "D": {
+      "criterion": "Meaningful Stage1 learning >=80% all seeds",
+      "status": "PASS"
+    },
+    "E": {
+      "criterion": "Preregistered Stage1 engineering success >=98% all seeds",
+      "status": "FAIL"
+    },
+    "F": {
+      "criterion": "Behavioral diagnostics and failure visibility",
+      "status": "PASS"
+    },
+    "G": {
+      "criterion": "Scientific integrity",
+      "status": "PASS"
+    },
+    "H": {
+      "criterion": "CPU/resource compliance",
+      "status": "PASS"
+    },
+    "I": {
+      "criterion": "Honest reporting",
+      "status": "PASS"
+    }
+  },
+  "learning_sanity_established": true,
+  "engineering_stage1_passed_all_seeds": false,
+  "full_curriculum_accepted": false,
+  "actual_collected": 73728,
+  "final_tests": {
+    "passed": 131,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 19
+  }
+}

@@ -1,0 +1,17 @@
+# Store the reviewed publication bytes exactly on every platform. In particular,
+# frozen protocol/manifest hashes must survive checkout. CRLF is valid in copied
+# historical text; other trailing whitespace remains an error.
+* -text
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Preserve scientific evidence byte-for-byte across Windows checkouts.
+reports/** -text
+scenarios/v2/** -text
+scenarios/phase2_v1/** -text
+artifacts/historical_v1/** -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.npy binary
+*.pyc binary

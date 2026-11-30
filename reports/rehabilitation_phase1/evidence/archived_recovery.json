@@ -1,0 +1,83 @@
+{
+  "resets": [
+    {
+      "robot": [
+        2,
+        0
+      ],
+      "tasks": [
+        {
+          "pickup": [
+            2,
+            1
+          ],
+          "dropoff": [
+            1,
+            2
+          ],
+          "priority": 1,
+          "status": "pending"
+        }
+      ],
+      "step_count": 0
+    },
+    {
+      "robot": [
+        0,
+        1
+      ],
+      "tasks": [
+        {
+          "pickup": [
+            0,
+            2
+          ],
+          "dropoff": [
+            3,
+            1
+          ],
+          "priority": 2,
+          "status": "pending"
+        }
+      ],
+      "step_count": 0
+    }
+  ],
+  "outcome": {
+    "plan": [
+      {
+        "item": "A",
+        "source": "storage",
+        "destination": "assembly",
+        "priority": 1
+      }
+    ],
+    "episode_result": {
+      "reward": 0.9,
+      "steps": 1,
+      "success": false,
+      "collisions": 0,
+      "tasks_completed": 0,
+      "total_tasks": 1
+    },
+    "metrics": {
+      "success_rate": 0.0,
+      "avg_reward": 0.9,
+      "avg_steps": 1.0,
+      "avg_collisions": 0.0,
+      "task_completion_rate": 0.0
+    },
+    "recovery": {
+      "reward": 0.9,
+      "steps": 1,
+      "success": false,
+      "collisions": 0,
+      "tasks_completed": 0,
+      "total_tasks": 1,
+      "recovered": false,
+      "attempts": 1
+    }
+  },
+  "actual_total_steps": 2,
+  "scope": "Archived source follow-up after live rehabilitation; not a current v2 execution."
+}

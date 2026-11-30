@@ -1,0 +1,31 @@
+{
+  "suite_results": {
+    "portable": {
+      "tests": 131,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "warnings": 19,
+      "seconds": 4.705
+    },
+    "archive_enabled": {
+      "tests": 131,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "warnings": 19,
+      "seconds": 5.158
+    }
+  },
+  "stage1_baseline_success": {
+    "random": 0.46,
+    "always_stay": 0.0,
+    "greedy": 1.0,
+    "astar": 1.0
+  },
+  "baseline_episode_count_per_controller": 100,
+  "new_training": false,
+  "final_held_out_rollouts": 0,
+  "suite_worktree": "Actual isolated release/phase2 worktree",
+  "private_archive_test": "Explicit default skip; all original assertions pass when supplied"
+}

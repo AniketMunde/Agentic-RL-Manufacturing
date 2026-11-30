@@ -1,0 +1,152 @@
+[
+  {
+    "scenario_id": "phase2-s1-validation-1300009",
+    "robot": [
+      0,
+      3
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.8695652173913043
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300020",
+    "robot": [
+      1,
+      0
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.9130434782608695
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300034",
+    "robot": [
+      3,
+      1
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.8695652173913043
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300037",
+    "robot": [
+      1,
+      2
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.9565217391304348
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300049",
+    "robot": [
+      0,
+      2
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.9130434782608695
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300052",
+    "robot": [
+      2,
+      0
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.8695652173913043
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300053",
+    "robot": [
+      1,
+      1
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.8695652173913043
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300072",
+    "robot": [
+      2,
+      1
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.9130434782608695
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300083",
+    "robot": [
+      0,
+      0
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.8260869565217391
+  },
+  {
+    "scenario_id": "phase2-s1-validation-1300096",
+    "robot": [
+      0,
+      1
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "steps": 24,
+    "collisions": 0,
+    "stay_fraction": 0.0,
+    "oscillation_fraction": 0.8260869565217391
+  }
+]

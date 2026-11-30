@@ -23,3 +23,10 @@ Thumbs.db
 
 # Environment variables
 .env
+
+# Versioned run outputs are written here, never into historical results/.
+runs/
+
+# Generated audit page/contact-sheet renders remain preserved locally and in the
+# historical snapshot; avoid committing duplicate raster review copies.
+/reports/pdf_qa/

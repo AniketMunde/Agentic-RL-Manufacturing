@@ -1,0 +1,151 @@
+{
+  "scenario_id": "development-v2-107",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    1,
+    0
+  ],
+  "static_obstacles": [
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      9,
+      8
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        9,
+        7
+      ],
+      "dropoff": [
+        1,
+        2
+      ],
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        6,
+        3
+      ],
+      "dropoff": [
+        3,
+        1
+      ],
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        9,
+        2
+      ],
+      "dropoff": [
+        0,
+        0
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 107,
+  "dynamic_events": [
+    {
+      "step": 91,
+      "cell": [
+        8,
+        1
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 101,
+      "cell": [
+        2,
+        1
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 131,
+      "cell": [
+        9,
+        7
+      ],
+      "lifetime": 6
+    }
+  ],
+  "observation_mode": "full",
+  "role": "development",
+  "mission_id": "development-107",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

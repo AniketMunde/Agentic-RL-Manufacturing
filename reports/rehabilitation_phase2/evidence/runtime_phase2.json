@@ -1,0 +1,16 @@
+{
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "logical_cpus": 16,
+  "dependencies": {
+    "numpy": "1.26.4",
+    "gymnasium": "0.29.1",
+    "stable-baselines3": "2.3.2",
+    "torch": "2.3.1",
+    "fastapi": "0.111.0",
+    "streamlit": "1.36.0",
+    "httpx": "0.28.1"
+  },
+  "pip_check": "No broken requirements found",
+  "dependency_changes": "None"
+}

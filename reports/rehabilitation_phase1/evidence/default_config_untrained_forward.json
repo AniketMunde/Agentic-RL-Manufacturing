@@ -1,0 +1,38 @@
+{
+  "scope": "Randomly initialized default-config policy; one vector step only, no learn/save.",
+  "num_timesteps": 0,
+  "n_envs": 4,
+  "policy": "MultiInputActorCriticPolicy(\n  (features_extractor): CombinedExtractor(\n    (extractors): ModuleDict(\n      (context): Flatten(start_dim=1, end_dim=-1)\n      (grid): Flatten(start_dim=1, end_dim=-1)\n      (schedule): Flatten(start_dim=1, end_dim=-1)\n      (tasks): Flatten(start_dim=1, end_dim=-1)\n    )\n  )\n  (pi_features_extractor): CombinedExtractor(\n    (extractors): ModuleDict(\n      (context): Flatten(start_dim=1, end_dim=-1)\n      (grid): Flatten(start_dim=1, end_dim=-1)\n      (schedule): Flatten(start_dim=1, end_dim=-1)\n      (tasks): Flatten(start_dim=1, end_dim=-1)\n    )\n  )\n  (vf_features_extractor): CombinedExtractor(\n    (extractors): ModuleDict(\n      (context): Flatten(start_dim=1, end_dim=-1)\n      (grid): Flatten(start_dim=1, end_dim=-1)\n      (schedule): Flatten(start_dim=1, end_dim=-1)\n      (tasks): Flatten(start_dim=1, end_dim=-1)\n    )\n  )\n  (mlp_extractor): MlpExtractor(\n    (policy_net): Sequential(\n      (0): Linear(in_features=1635, out_features=64, bias=True)\n      (1): Tanh()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): Tanh()\n    )\n    (value_net): Sequential(\n      (0): Linear(in_features=1635, out_features=64, bias=True)\n      (1): Tanh()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): Tanh()\n    )\n  )\n  (action_net): Linear(in_features=64, out_features=5, bias=True)\n  (value_net): Linear(in_features=64, out_features=1, bias=True)\n)",
+  "parameter_count": 218118,
+  "observation_shapes": {
+    "context": [
+      4,
+      8
+    ],
+    "grid": [
+      4,
+      10,
+      10,
+      8
+    ],
+    "schedule": [
+      4,
+      200,
+      4
+    ],
+    "tasks": [
+      4,
+      3,
+      9
+    ]
+  },
+  "action_shape": [
+    4
+  ],
+  "reward_shape": [
+    4
+  ],
+  "all_finite": true,
+  "torch_runtime": "2.3.1+cpu",
+  "cuda_available": false
+}

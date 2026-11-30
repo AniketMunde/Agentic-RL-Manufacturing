@@ -1,0 +1,99 @@
+{
+  "scenario_id": "phase2-s4-validation-4300068",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    3,
+    0
+  ],
+  "static_obstacles": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        5,
+        3
+      ],
+      "dropoff": [
+        2,
+        1
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 80,
+  "seed": 4300068,
+  "dynamic_events": [
+    {
+      "step": 33,
+      "cell": [
+        0,
+        0
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 43,
+      "cell": [
+        5,
+        1
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 49,
+      "cell": [
+        2,
+        1
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 60,
+      "cell": [
+        0,
+        1
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 79,
+      "cell": [
+        3,
+        1
+      ],
+      "lifetime": 4
+    }
+  ],
+  "observation_mode": "full",
+  "role": "validation",
+  "mission_id": "phase2-s4-validation-4300068",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}
