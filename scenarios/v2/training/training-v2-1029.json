@@ -1,0 +1,183 @@
+{
+  "scenario_id": "training-v2-1029",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    5,
+    5
+  ],
+  "static_obstacles": [
+    [
+      0,
+      4
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      4,
+      6
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        5,
+        3
+      ],
+      "dropoff": [
+        1,
+        7
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        4,
+        7
+      ],
+      "dropoff": [
+        8,
+        4
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        9,
+        5
+      ],
+      "dropoff": [
+        1,
+        9
+      ],
+      "priority": 2,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 1029,
+  "dynamic_events": [
+    {
+      "step": 33,
+      "cell": [
+        5,
+        1
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 56,
+      "cell": [
+        9,
+        3
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 94,
+      "cell": [
+        7,
+        1
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 124,
+      "cell": [
+        7,
+        4
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 128,
+      "cell": [
+        3,
+        1
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 144,
+      "cell": [
+        9,
+        0
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 187,
+      "cell": [
+        5,
+        6
+      ],
+      "lifetime": 4
+    }
+  ],
+  "observation_mode": "full",
+  "role": "training",
+  "mission_id": "training-1029",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

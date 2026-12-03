@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "missions": 1,
+  "actual_transitions": 98,
+  "wall_seconds": 0.8124751000432298,
+  "authorized_max_missions": 3,
+  "authorized_max_transitions": 1000,
+  "application_requests_reuse_this_record": true
+}

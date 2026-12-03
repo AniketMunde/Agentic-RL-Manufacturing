@@ -1,403 +1,197 @@
-"""Custom Gymnasium environment for a smart manufacturing grid world.
-
-This environment simulates a 2D manufacturing floor represented as a
-grid. A robot must perform pick-and-drop tasks while avoiding static
-obstacles and dynamically blocked cells. The environment provides rich
-observation channels indicating the locations of obstacles, task
-pick-up points, drop-off points, and the robot itself.
-
-Key features:
- - Randomized start position and obstacle placement at each reset.
- - Support for multiple tasks with priority levels.
- - Dynamic blocked cells that can appear/disappear over time.
- - Reward shaping based on task completion, path efficiency,
-   collision avoidance, and time penalties.
-
-The observation space is a 3D tensor of shape
-``(grid_size, grid_size, 4)`` where the channels correspond to:
-
-```
-  channel 0: static obstacles (1 if obstacle, else 0)
-  channel 1: pick-up locations for pending tasks
-  channel 2: drop-off locations for the current task
-  channel 3: robot position
-```
-
-The action space is ``Discrete(5)`` representing the following actions:
-
-0 → move up
-1 → move down
-2 → move left
-3 → move right
-4 → stay in place
-
-The environment returns a reward and additional information at each step.
-
-"""
-
+"""Explicit missions and observation v2. Full/partial access is declared, never privileged silently."""
 from __future__ import annotations
-
-import random
-from dataclasses import dataclass, field
-from typing import List, Optional, Tuple, Dict, Any
-
-import numpy as np
+from copy import deepcopy
+from typing import Any
 import gymnasium as gym
 from gymnasium import spaces
+import numpy as np
+from ..domain import OBSERVATION_VERSION, REWARD_VERSION, ControllerAction, EnvironmentState, Scenario, Task, integer
+from ..scenarios import generate_scenario, scenario_fingerprint
+from .transition import advance_dynamic,mechanics
 
-
-@dataclass
-class Task:
-    """Represents a single pick-and-drop task.
-
-    Attributes
-    ----------
-    pickup : Tuple[int, int]
-        Grid coordinates of the item to pick up.
-    dropoff : Tuple[int, int]
-        Grid coordinates of the item's destination.
-    priority : int
-        Priority of the task. Larger numbers denote higher priority.
-    status : str
-        Current status of the task; one of ``"pending"``, ``"picked"``
-        or ``"completed"``.
-    """
-
-    pickup: Tuple[int, int]
-    dropoff: Tuple[int, int]
-    priority: int
-    status: str = field(default="pending")
+REWARD_COMPONENTS = {'time': -.1, 'collision': -5., 'pickup': 1., 'delivery': 10.}
+GRID_CHANNELS = ('static_occupancy','dynamic_occupancy','remaining_dynamic_lifetime','robot',
+                 'active_pickup','active_dropoff','active_navigation_target','pending_pickups')
+TASK_FEATURES = ('pickup_row','pickup_col','dropoff_row','dropoff_col','priority','pending','picked','completed','active')
+CONTEXT_FEATURES = ('carrying','delivery_fraction','remaining_budget','active_priority',
+                    'active_index','elapsed_budget','full_observation','tasks_remaining_fraction')
 
 
 class ManufacturingEnv(gym.Env):
-    """Smart manufacturing reinforcement learning environment.
+    metadata = {'render_modes': ['console'], 'render_fps': 4}
 
-    Parameters
-    ----------
-    grid_size : int
-        Size of the square grid world (N x N).
-    num_obstacles : int
-        Number of static obstacles to place in the grid at reset.
-    num_tasks : int
-        Number of pick-and-drop tasks per episode.
-    max_steps : int
-        Maximum number of steps per episode before termination.
-    dynamic_block_prob : float
-        Probability that a free cell becomes temporarily blocked at each step.
-    seed : Optional[int]
-        Random seed for reproducibility.
-    """
-
-    metadata = {"render_modes": ["console"], "render_fps": 4}
-
-    def __init__(
-        self,
-        grid_size: int = 10,
-        num_obstacles: int = 10,
-        num_tasks: int = 3,
-        max_steps: int = 200,
-        dynamic_block_prob: float = 0.02,
-        seed: Optional[int] = None,
-    ) -> None:
+    def __init__(self, grid_size=10, num_obstacles=10, num_tasks=3, max_steps=200,
+                 dynamic_block_prob=.02, seed=None, *, scenario: Scenario | None=None,
+                 observation_mode='full', render_mode=None):
         super().__init__()
-        self.grid_size = grid_size
-        self.num_obstacles = num_obstacles
-        self.num_tasks = num_tasks
-        self.max_steps = max_steps
+        integer(grid_size,'grid_size',2); integer(num_obstacles,'num_obstacles')
+        integer(num_tasks,'num_tasks',1); integer(max_steps,'max_steps',1)
+        if num_obstacles > grid_size*grid_size-3: raise ValueError('Too many obstacles')
+        if observation_mode not in {'full','partial'}: raise ValueError('Invalid observation mode')
+        if render_mode not in {None,'console'}: raise ValueError('Only console rendering is supported')
+        if isinstance(dynamic_block_prob,bool) or not isinstance(dynamic_block_prob,(int,float)) or not 0 <= dynamic_block_prob <= 1:
+            raise ValueError('Invalid dynamic block probability')
+        if seed is not None: integer(seed,'seed')
+        self._fixed_scenario = deepcopy(scenario)
+        self.grid_shape = scenario.grid_shape if scenario else (grid_size,grid_size)
+        self.grid_size = self.grid_shape[0]
+        self.num_obstacles = len(scenario.static_obstacles) if scenario else num_obstacles
+        self.num_tasks = len(scenario.tasks) if scenario else num_tasks
+        self.max_steps = scenario.max_steps if scenario else max_steps
+        self.observation_mode = scenario.observation_mode if scenario else observation_mode
         self.dynamic_block_prob = dynamic_block_prob
-        self._rng = random.Random(seed)
-
-        # Define action and observation space
-        # Actions: 0=Up, 1=Down, 2=Left, 3=Right, 4=Stay
+        self.initial_seed = seed; self.render_mode = render_mode
+        self.schema_version = f'{OBSERVATION_VERSION}_{self.observation_mode}'
+        rows,cols = self.grid_shape
         self.action_space = spaces.Discrete(5)
+        self.observation_space = spaces.Dict({
+            'grid': spaces.Box(0.,1.,(rows,cols,8),dtype=np.float32),
+            'tasks': spaces.Box(0.,1.,(self.num_tasks,9),dtype=np.float32),
+            'context': spaces.Box(0.,1.,(8,),dtype=np.float32),
+            'schedule': spaces.Box(0.,1.,(self.max_steps,4),dtype=np.float32)})
+        self.scenario = None; self.tasks = []; self.obstacles = []; self.dynamic_blocks = {}
+        self.robot_pos = (0,0); self.current_task_index = self.step_count = 0; self._done = False
+        self._has_reset = False
+        self.execution_budget = self.max_steps
 
-        # Observation: multi-channel binary grid
-        self.observation_space = spaces.Box(
-            low=0.0,
-            high=1.0,
-            shape=(self.grid_size, self.grid_size, 4),
-            dtype=np.float32,
-        )
+    def observation_contract(self) -> dict[str,Any]:
+        return {'version':self.schema_version,'dtype':'float32','range':[0,1],
+                'shapes':{k:list(v.shape) for k,v in self.observation_space.spaces.items()},
+                'grid_channels':GRID_CHANNELS,'task_features':TASK_FEATURES,'context_features':CONTEXT_FEATURES,
+                'schedule_features':('birth','row','col','lifetime'),
+                'coordinates_normalization':'row/(rows-1), col/(cols-1)',
+                'time_normalization':'steps/max_steps','priority_normalization':'priority/3',
+                'event_semantics':'birth before action; blocks action indices step..step+lifetime-1',
+                'information_access':'same observation for all non-oracle controllers'}
 
-        # Initialize state variables
-        self.obstacles: List[Tuple[int, int]] = []
-        self.dynamic_blocks: Dict[Tuple[int, int], int] = {}
-        self.tasks: List[Task] = []
-        self.robot_pos: Tuple[int, int] = (0, 0)
-        self.current_task_index: int = 0
-        self.step_count: int = 0
-
-    def _generate_obstacles(self) -> List[Tuple[int, int]]:
-        """Randomly generate obstacle coordinates avoiding robot and tasks."""
-        obstacles = set()
-        while len(obstacles) < self.num_obstacles:
-            x = self._rng.randrange(self.grid_size)
-            y = self._rng.randrange(self.grid_size)
-            # Avoid placing obstacles on current robot or task positions
-            if (x, y) == self.robot_pos:
-                continue
-            # Avoid tasks positions (we don't know tasks yet but we can filter later)
-            obstacles.add((x, y))
-        return list(obstacles)
-
-    def _generate_tasks(self) -> List[Task]:
-        """Generate a list of tasks with random pickup/dropoff and priorities."""
-        tasks: List[Task] = []
-        for _ in range(self.num_tasks):
-            # ensure pickup and dropoff are not obstacles or equal
-            while True:
-                pickup = (
-                    self._rng.randrange(self.grid_size),
-                    self._rng.randrange(self.grid_size),
-                )
-                dropoff = (
-                    self._rng.randrange(self.grid_size),
-                    self._rng.randrange(self.grid_size),
-                )
-                if pickup != dropoff and pickup not in self.obstacles and dropoff not in self.obstacles:
-                    break
-            priority = self._rng.randint(1, 3)
-            tasks.append(Task(pickup, dropoff, priority))
-        # Sort tasks by priority descending (higher priority first)
-        tasks.sort(key=lambda t: t.priority, reverse=True)
-        return tasks
-
-    def _update_dynamic_blocks(self) -> None:
-        """Update dynamic blocked cells, adding and removing as time progresses."""
-        # Decrease lifetime and remove expired dynamic blocks
-        to_remove = [pos for pos, lifetime in self.dynamic_blocks.items() if lifetime <= 0]
-        for pos in to_remove:
-            del self.dynamic_blocks[pos]
-        # Randomly add new dynamic block with given probability
-        if self._rng.random() < self.dynamic_block_prob:
-            # Choose a free cell (not obstacle, not robot, not tasks)
-            empty_cells = [
-                (x, y)
-                for x in range(self.grid_size)
-                for y in range(self.grid_size)
-                if (
-                    (x, y) not in self.obstacles
-                    and (x, y) != self.robot_pos
-                    and all(task.pickup != (x, y) for task in self.tasks if task.status == "pending")
-                    and (x, y) not in self.dynamic_blocks
-                )
-            ]
-            if empty_cells:
-                pos = self._rng.choice(empty_cells)
-                # dynamic block lifetime between 3 and 6 steps
-                self.dynamic_blocks[pos] = self._rng.randint(3, 6)
-        # Decrease lifetime for existing blocks
-        for pos in list(self.dynamic_blocks.keys()):
-            self.dynamic_blocks[pos] -= 1
-
-    def _get_current_task(self) -> Optional[Task]:
-        """Return the current task being executed or None if none left."""
-        if self.current_task_index < len(self.tasks):
-            return self.tasks[self.current_task_index]
-        return None
-
-    def _move_robot(self, action: int) -> Tuple[Tuple[int, int], bool]:
-        """Compute the robot's next position based on the action.
-
-        Returns a tuple ``(new_pos, collision)`` where ``collision`` is True
-        if the robot attempted to move into an obstacle or dynamic block.
-        """
-        x, y = self.robot_pos
-        if action == 0:  # up
-            new_pos = (x - 1, y)
-        elif action == 1:  # down
-            new_pos = (x + 1, y)
-        elif action == 2:  # left
-            new_pos = (x, y - 1)
-        elif action == 3:  # right
-            new_pos = (x, y + 1)
-        else:  # stay
-            new_pos = (x, y)
-        # Check bounds
-        new_x, new_y = new_pos
-        if not (0 <= new_x < self.grid_size and 0 <= new_y < self.grid_size):
-            return self.robot_pos, True
-        # Check obstacles and dynamic blocks
-        if new_pos in self.obstacles or new_pos in self.dynamic_blocks:
-            return self.robot_pos, True
-        return new_pos, False
-
-    def _compute_observation(self) -> np.ndarray:
-        """Generate the observation tensor from the current state."""
-        obs = np.zeros((self.grid_size, self.grid_size, 4), dtype=np.float32)
-        # Channel 0: static + dynamic obstacles
-        for (x, y) in self.obstacles:
-            obs[x, y, 0] = 1.0
-        for (x, y) in self.dynamic_blocks.keys():
-            obs[x, y, 0] = 1.0
-        # Channel 1: pickup locations for pending tasks
-        for task in self.tasks:
-            if task.status == "pending":
-                px, py = task.pickup
-                obs[px, py, 1] = 1.0
-        # Channel 2: dropoff location for current picked task
-        current_task = self._get_current_task()
-        if current_task and current_task.status == "picked":
-            dx, dy = current_task.dropoff
-            obs[dx, dy, 2] = 1.0
-        # Channel 3: robot position
-        rx, ry = self.robot_pos
-        obs[rx, ry, 3] = 1.0
-        return obs
-
-    def reset(
-        self,
-        *,
-        seed: Optional[int] = None,
-        options: Optional[Dict[str, Any]] = None,
-    ) -> Tuple[np.ndarray, Dict[str, Any]]:
-        """Reset the environment to start a new episode.
-
-        Returns
-        -------
-        observation : np.ndarray
-            Initial observation tensor.
-        info : dict
-            Additional information about the reset, including the list of tasks.
-        """
-        super().reset(seed=seed)
-        if seed is not None:
-            self._rng.seed(seed)
-
-        # Reset counters
-        self.step_count = 0
-        self.current_task_index = 0
-        self.dynamic_blocks.clear()
-
-        # Place robot at random free location
-        self.robot_pos = (
-            self._rng.randrange(self.grid_size),
-            self._rng.randrange(self.grid_size),
-        )
-
-        # Generate obstacles
-        self.obstacles = self._generate_obstacles()
-
-        # Generate tasks (after obstacles so we avoid collisions)
-        self.tasks = self._generate_tasks()
-
-        # Ensure robot is not on an obstacle or task
-        while (
-            self.robot_pos in self.obstacles
-            or any(task.pickup == self.robot_pos or task.dropoff == self.robot_pos for task in self.tasks)
-        ):
-            self.robot_pos = (
-                self._rng.randrange(self.grid_size),
-                self._rng.randrange(self.grid_size),
-            )
-
-        observation = self._compute_observation()
-        info = {"tasks": [task.__dict__.copy() for task in self.tasks]}
-        return observation, info
-
-    def step(self, action: int) -> Tuple[np.ndarray, float, bool, bool, Dict[str, Any]]:
-        """Perform one step in the environment.
-
-        Parameters
-        ----------
-        action : int
-            Discrete action index.
-
-        Returns
-        -------
-        observation : np.ndarray
-            The observation tensor after performing the action.
-        reward : float
-            Reward obtained from this step.
-        terminated : bool
-            Whether the episode has terminated (all tasks completed).
-        truncated : bool
-            Whether the episode was truncated (e.g. max steps reached).
-        info : dict
-            Additional diagnostic information.
-        """
-        assert self.action_space.contains(action), f"Invalid action: {action}"
-
-        self.step_count += 1
-        reward = 0.0
-        collision = False
-        info: Dict[str, Any] = {}
-
-        # Update dynamic blocks first
-        self._update_dynamic_blocks()
-
-        # Move the robot
-        new_pos, collision = self._move_robot(action)
-        if collision:
-            # Collision penalty
-            reward -= 5.0
+    def reset(self, *, seed=None, options=None):
+        if seed is not None: integer(seed,'seed')
+        super().reset(seed=seed if seed is not None else self.initial_seed if not self._has_reset else None)
+        self._has_reset = True
+        options = options or {}
+        if set(options)-{'scenario'}: raise ValueError('Unknown reset options')
+        supplied = options.get('scenario',self._fixed_scenario)
+        if supplied is not None:
+            scenario = Scenario.from_dict(supplied.to_dict() if isinstance(supplied,Scenario) else supplied)
+            if seed is not None and seed != scenario.seed: raise ValueError('Cannot override an explicit scenario seed')
         else:
-            self.robot_pos = new_pos
+            scenario = generate_scenario(grid_shape=self.grid_shape,num_obstacles=self.num_obstacles,
+                num_tasks=self.num_tasks,max_steps=self.max_steps,dynamic_block_prob=self.dynamic_block_prob,
+                seed=int(self.np_random.integers(0,2**31)),observation_mode=self.observation_mode)
+        if (scenario.grid_shape != self.grid_shape or len(scenario.tasks) != self.num_tasks
+                or scenario.max_steps != self.max_steps or scenario.observation_mode != self.observation_mode):
+            raise ValueError('Scenario changes observation contract; construct a matching environment')
+        self.scenario = scenario; self.robot_pos = scenario.initial_robot
+        self.obstacles = list(scenario.static_obstacles); self.tasks = deepcopy(list(scenario.tasks))
+        self.dynamic_blocks = {}; self.current_task_index = self.step_count = 0; self._done = False
+        self.execution_budget = self.max_steps
+        return self._compute_observation(),self._info()
 
-        # Time penalty for each step
-        reward -= 0.1
+    def _get_current_task(self) -> Task | None:
+        return self.tasks[self.current_task_index] if self.current_task_index < len(self.tasks) else None
 
-        # Interact with current task if any
-        current_task = self._get_current_task()
-        if current_task:
-            if current_task.status == "pending" and self.robot_pos == current_task.pickup:
-                current_task.status = "picked"
-                reward += 1.0  # small reward for picking
-            elif current_task.status == "picked" and self.robot_pos == current_task.dropoff:
-                current_task.status = "completed"
-                reward += 10.0  # reward for successful delivery
-                self.current_task_index += 1
+    def snapshot(self) -> EnvironmentState:
+        if self.scenario is None: raise RuntimeError('Reset the environment first')
+        return EnvironmentState(self.scenario.scenario_id,self.scenario.mission_id,self.grid_shape,self.robot_pos,
+            tuple(self.obstacles),tuple((x,y,expiry) for (x,y),expiry in sorted(self.dynamic_blocks.items())),
+            tuple(deepcopy(self.tasks)),self.current_task_index,self.step_count,self.max_steps,self.execution_budget,
+            scenario_fingerprint(self.scenario))
 
-        # Check termination conditions
-        terminated = self.current_task_index >= len(self.tasks)
-        truncated = self.step_count >= self.max_steps and not terminated
+    def set_execution_budget(self, limit):
+        integer(limit,'execution_budget',1)
+        if not self.step_count <= limit <= self.max_steps:
+            raise ValueError('Execution budget must cover elapsed steps and not exceed scenario budget')
+        self.execution_budget = limit
 
-        observation = self._compute_observation()
+    def restore_state(self, scenario: Scenario, state: EnvironmentState) -> None:
+        if state.scenario_sha256 != scenario_fingerprint(scenario):
+            raise ValueError('State fingerprint does not match the exact scenario')
+        if (state.scenario_id,state.mission_id,state.grid_shape,state.max_steps) != (
+                scenario.scenario_id,scenario.mission_id,scenario.grid_shape,scenario.max_steps):
+            raise ValueError('State belongs to another scenario')
+        if state.static_obstacles != scenario.static_obstacles or len(state.tasks) != len(scenario.tasks):
+            raise ValueError('State topology/tasks differ from scenario')
+        for a,b in zip(scenario.tasks,state.tasks):
+            if (a.task_id,a.item,a.pickup,a.dropoff,a.priority) != (b.task_id,b.item,b.pickup,b.dropoff,b.priority):
+                raise ValueError('State changed task identity')
+        for x,y,expiry in state.dynamic_blocks:
+            if not (0 <= x < self.grid_shape[0] and 0 <= y < self.grid_shape[1]) or (x,y) in scenario.static_obstacles or expiry < state.step_count:
+                raise ValueError('Invalid restored block')
+        expected = {}
+        for event in scenario.dynamic_events:
+            expiry=event.step+event.lifetime-1
+            if event.step <= state.step_count <= expiry:
+                expected[event.cell]=max(expected.get(event.cell,0),expiry)
+        if {(x,y):expiry for x,y,expiry in state.dynamic_blocks} != expected:
+            raise ValueError('Restored occupancy does not match the scenario event clock')
+        self.reset(options={'scenario':scenario})
+        self.robot_pos = state.robot_pos; self.tasks = deepcopy(list(state.tasks))
+        self.current_task_index = state.current_task_index; self.step_count = state.step_count
+        self.execution_budget = state.execution_budget if state.execution_budget is not None else self.max_steps
+        self.dynamic_blocks = {(x,y):expiry for x,y,expiry in state.dynamic_blocks}
+        self._done = self.current_task_index == len(self.tasks) or self.step_count >= self.execution_budget
 
-        # Metrics for info
-        info.update(
-            {
-                "step_count": self.step_count,
-                "collision": collision,
-                "tasks_remaining": len(self.tasks) - self.current_task_index,
-            }
-        )
+    def _info(self, **extra):
+        task = self._get_current_task()
+        return {'scenario_id':self.scenario.scenario_id,'mission_id':self.scenario.mission_id,
+                'step_count':self.step_count,'tasks_remaining':len(self.tasks)-self.current_task_index,
+                'tasks_completed':self.current_task_index,'total_tasks':len(self.tasks),
+                'active_task_id':task.task_id if task else None,'observation_schema':self.schema_version,
+                'reward_version':REWARD_VERSION,**extra}
 
-        return observation, float(reward), terminated, truncated, info
+    def _compute_observation(self):
+        rows,cols = self.grid_shape; grid = np.zeros((rows,cols,8),np.float32)
+        for x,y in self.obstacles: grid[x,y,0] = 1
+        for (x,y),expiry in self.dynamic_blocks.items():
+            grid[x,y,1] = 1
+            if self.observation_mode == 'full': grid[x,y,2] = max(0,expiry-self.step_count)/self.max_steps
+        grid[self.robot_pos[0],self.robot_pos[1],3] = 1
+        features = np.zeros((self.num_tasks,9),np.float32); task = self._get_current_task()
+        for i,t in enumerate(self.tasks):
+            features[i] = (t.pickup[0]/(rows-1),t.pickup[1]/(cols-1),t.dropoff[0]/(rows-1),t.dropoff[1]/(cols-1),
+                           t.priority/3,t.status=='pending',t.status=='picked',t.status=='completed',i==self.current_task_index)
+            if t.status == 'pending': grid[t.pickup[0],t.pickup[1],7] = 1
+        carrying = bool(task and task.status == 'picked')
+        if task:
+            grid[task.pickup[0],task.pickup[1],4] = 1; grid[task.dropoff[0],task.dropoff[1],5] = 1
+            target = task.dropoff if carrying else task.pickup; grid[target[0],target[1],6] = 1
+        context = np.array([carrying,self.current_task_index/self.num_tasks,
+            max(0,self.execution_budget-self.step_count)/self.max_steps,task.priority/3 if task else 0,
+            self.current_task_index/self.num_tasks,self.step_count/self.max_steps,self.observation_mode=='full',
+            (self.num_tasks-self.current_task_index)/self.num_tasks],np.float32)
+        schedule = np.zeros((self.max_steps,4),np.float32)
+        if self.observation_mode == 'full' and self.scenario:
+            for e in self.scenario.dynamic_events:
+                if e.step > self.step_count: schedule[e.step-1] = (1,e.cell[0]/(rows-1),e.cell[1]/(cols-1),e.lifetime/self.max_steps)
+        return {'grid':grid,'tasks':features,'context':context,'schedule':schedule}
 
-    def render(self, mode: str = "console") -> None:
-        """Render the current environment state.
+    def step(self, action):
+        if self.scenario is None or self._done: raise RuntimeError('reset required before stepping a new/finished episode')
+        if isinstance(action,bool) or not isinstance(action,(int,np.integer)) or not self.action_space.contains(int(action)):
+            raise ValueError(f'Invalid action: {action!r}')
+        action = ControllerAction(int(action)); self.step_count += 1
+        birth=next(((e.cell,e.lifetime) for e in self.scenario.dynamic_events if e.step==self.step_count),None)
+        self.dynamic_blocks=advance_dynamic(self.dynamic_blocks,self.step_count,birth)
+        task = self._get_current_task()
+        outcome=mechanics(self.grid_shape,self.robot_pos,self.obstacles,self.dynamic_blocks,action,
+            task.status if task else None,task.pickup if task else None,task.dropoff if task else None,
+            self.current_task_index,len(self.tasks),self.step_count,self.execution_budget)
+        self.robot_pos=outcome['position'];self.current_task_index=outcome['index']
+        if task:task.status=outcome['status']
+        collision=outcome['collision'];components=outcome['components'];terminated=outcome['terminated'];truncated=outcome['timeout'];self._done=terminated or truncated
+        reason = ('success' if terminated else
+                  ('runner_budget' if self.execution_budget < self.max_steps else 'environment_budget') if truncated else 'running')
+        return self._compute_observation(),float(sum(components.values())),bool(terminated),bool(truncated),self._info(
+            collision=collision,reward_components=components,success=terminated,termination_reason=reason)
 
-        Parameters
-        ----------
-        mode : str
-            Rendering mode. Only ``"console"`` is supported.
-        """
-        if mode != "console":
-            raise NotImplementedError("Only console render mode is supported.")
-        grid = np.full((self.grid_size, self.grid_size), fill_value='.')
-        # Obstacles
-        for (x, y) in self.obstacles:
-            grid[x, y] = '#'
-        # Dynamic blocks
-        for (x, y) in self.dynamic_blocks.keys():
-            grid[x, y] = 'X'
-        # Pending pickups
-        for task in self.tasks:
-            if task.status == "pending":
-                px, py = task.pickup
-                grid[px, py] = 'P'
-        # Current dropoff if picked
-        current_task = self._get_current_task()
-        if current_task and current_task.status == "picked":
-            dx, dy = current_task.dropoff
-            grid[dx, dy] = 'D'
-        # Robot
-        rx, ry = self.robot_pos
-        grid[rx, ry] = 'R'
-        # Print grid
-        print("\n".join("".join(row) for row in grid))
+    def render(self, mode='console'):
+        if mode != 'console': raise ValueError('Only console rendering is supported')
+        grid = np.full(self.grid_shape,'.',dtype='<U1')
+        for p in self.obstacles: grid[p] = '#'
+        for p in self.dynamic_blocks: grid[p] = 'X'
+        task = self._get_current_task()
+        if task: grid[task.pickup] = 'P'; grid[task.dropoff] = 'D'
+        grid[self.robot_pos] = 'R'; print('\n'.join(''.join(row) for row in grid))
 
-    def close(self) -> None:
-        """Clean up resources (no-op for this environment)."""
+    def close(self):
         pass

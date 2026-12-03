@@ -1,0 +1,29 @@
+# Final release summary
+
+Phase5 began from verified c6e9561 on rehabilitation/phase5. A* remains the operational default; accepted Stage1/2 PPO remains limited to its compatible curriculum. Deterministic MPC is a development reference, probabilistic MPC experimental, and Phase4 decision-value acceptance remains FAIL. Failed Stage3 policies and world models, structured reconstruction and autoregressive evidence are retained.
+
+Final protocol was frozen before the one-shot run:48 independent partial6x6 missions (12 per condition), protected Stage1/2 final-ID and5x5 shift definitions, and the protected full10x10 bank. Main geometry/tasks exclude historical configurations under D4 equivalence, ignoring events/budgets/identities. Protected PPO role holdout does not imply D4-independent geometries. Incompatible PPO/MPC shapes were not resized or adapted. Protected Stage3-5 remained outside the frozen resource scope.
+
+| Independent controller | Success /48 | Collisions/mission | Reward | p95 action ms |
+| --- | ---: | ---: | ---: | ---: |
+| A* |48/48|0.042|11.952|0.533|
+| Greedy |9/48|48.104|-242.835|0.765|
+| Deterministic MPC |48/48|0.062|11.846|10.274|
+| Risk-aware MPC |48/48|0.104|11.538|213.668|
+
+All six accepted PPO profiles completed24/24 compatible final-ID missions each. Separate A*/greedy5x5 shift results were24/24 per stage/controller. Protected10x10 A*16/16, greedy2/16. Profile replicates are not pooled as independent scenarios.
+Paired2000-resample scenario-bootstrap intervals and Wilson success intervals are retained by condition in metrics.json; all event streams were checked policy independent. Primary risk-aware minus A* success/collision differences were0 with observed paired intervals[0,0], not population equivalence. Activity-shift collision difference+0.25/mission,95%CI[0,0.667]. Small samples, frozen-hazard misspecification, horizon3 and16 particles limit claims.
+Final evaluation consumed560 runs,9,710 simulator transitions and134.91s, below30,000/3600s. Actual steps were charged independently from imagined transitions. No final evaluation was repeated or tuned. All raw results remain local. The16x16 four-task A* demonstration completed in98 transitions, one mission; UI requests reuse its saved canonical record (within3-mission/1000-transition authorization).
+
+The five React workspaces and legacy Streamlit are retained. Final evaluation groups are separate from development evidence. Demonstration controllers are restricted to its A* recording. The built frontend and API share one loopback server, with dependency/build/port checks, health verification and foreground Ctrl+C shutdown. Missing release checkpoints/data have explicit unavailable states.
+
+Private validation:232 Python tests PASS (20 existing dependency/deprecation warnings); six frontend unit tests PASS; strict TypeScript and production build PASS;15 actual Chrome tests PASS across1366x768,1920x1080 and820x900, including125% layout/DPR emulation, saved industrial2D/3D, final results, API failures, playback, synchronization and fallback. An initial README inventory failure was preserved, then its reader was adapted to verify the exact historical README Git object; final full regression passed. The scientific benchmark was unaffected.
+
+Five actual screenshots are in screenshots/ and were visually reviewed. Root README now covers scope, architecture, findings, installation/startup, limitations and reproduction. Dependency lockfile unchanged; direct and transitive license labels reviewed. webgl-constants' missing metadata was resolved from its MIT LICENSE. MPL/CC-BY/transitive notice obligations are disclosed; no project-wide license invented.
+
+Historical manifests preserve2663 protected files (README replacement explicitly authorized and historical bytes verified),2001 old raw artifacts, accepted checkpoint/data hashes, previous release worktree and private branch refs. Existing scientific protocols/checkpoints/banks are unchanged. No training, optimization, extra research phase, PDF, push or history rewrite.
+
+Start from repository root: powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\start-local.ps1 (or use the configured Python interpreter with -m src.api.launch). First install requirements.txt, then npm.cmd ci and npm.cmd run build in frontend. Open http://127.0.0.1:8010. Launcher CheckOnly passed; the browser suite used this same launch engine. PowerShell policy is process-scoped; no global policy change.
+
+Sanitized candidate: separate runs/phase5_release worktree, based on previously verified public7f1f5a7 rather than private rehabilitation history. Allowlisted source/tests/configuration, compact evidence, notices, README and five verified screenshots; no new checkpoint/dataset files, node_modules, caches or private machine paths. Accepted PPO is intentionally unavailable without matching authorized local checkpoints. The release default Python suite is self-contained runtime/contracts; full historical research tests require excluded private artifacts.
+Independent candidate validation:97 self-contained Python runtime/contract tests PASS, six frontend unit tests/type checking/build PASS,15 real-Chrome tests PASS with checkpoints explicitly unavailable. Launcher CheckOnly PASS in both worktrees. Two inherited tests were made portable with manifest-less placeholder fixtures, retaining rejection/fallback assertions; no weight files were copied. Final reachable-object audit is recorded with the local release manifest. Publication remains blocked by unconfirmed project/artifact rights and a legacy checkpoint already present in older public-base ancestry. No private research commits or new weight objects may be introduced; inherited public history is not rewritten or claimed checkpoint-free.

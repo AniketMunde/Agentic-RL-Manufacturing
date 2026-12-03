@@ -1,0 +1,143 @@
+{
+  "scenario_id": "phase2-s5-final_id-5400003",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    0,
+    0
+  ],
+  "static_obstacles": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        1,
+        1
+      ],
+      "dropoff": [
+        5,
+        5
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        0,
+        4
+      ],
+      "dropoff": [
+        1,
+        1
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        0,
+        3
+      ],
+      "dropoff": [
+        2,
+        0
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 120,
+  "seed": 5400003,
+  "dynamic_events": [
+    {
+      "step": 2,
+      "cell": [
+        0,
+        4
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 39,
+      "cell": [
+        1,
+        1
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 62,
+      "cell": [
+        1,
+        1
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 96,
+      "cell": [
+        3,
+        1
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 101,
+      "cell": [
+        5,
+        3
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 103,
+      "cell": [
+        0,
+        5
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 110,
+      "cell": [
+        5,
+        0
+      ],
+      "lifetime": 4
+    }
+  ],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "phase2-s5-final_id-5400003",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

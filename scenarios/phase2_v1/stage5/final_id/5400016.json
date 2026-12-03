@@ -1,0 +1,111 @@
+{
+  "scenario_id": "phase2-s5-final_id-5400016",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    3,
+    4
+  ],
+  "static_obstacles": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        5,
+        4
+      ],
+      "dropoff": [
+        2,
+        0
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        0,
+        1
+      ],
+      "dropoff": [
+        2,
+        1
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        2,
+        5
+      ],
+      "dropoff": [
+        1,
+        5
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 120,
+  "seed": 5400016,
+  "dynamic_events": [
+    {
+      "step": 17,
+      "cell": [
+        1,
+        0
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 92,
+      "cell": [
+        1,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 118,
+      "cell": [
+        0,
+        1
+      ],
+      "lifetime": 5
+    }
+  ],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "phase2-s5-final_id-5400016",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

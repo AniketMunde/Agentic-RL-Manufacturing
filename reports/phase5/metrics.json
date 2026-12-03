@@ -1,0 +1,1663 @@
+{
+  "version": "phase5_final_v1",
+  "complete": true,
+  "independent_summaries": {
+    "astar": {
+      "missions": 48,
+      "success_rate": 1.0,
+      "completion_rate": 1.0,
+      "pickups_mean": 1.25,
+      "deliveries_mean": 1.25,
+      "mean_collisions": 0.041666666666666664,
+      "collision_rate": 0.002621231979030144,
+      "timeout_rate": 0.0,
+      "external_reward": 11.952083333333334,
+      "mean_steps": 15.895833333333334,
+      "mean_waiting_actions": 0.8333333333333334,
+      "path_efficiency_success_only": 0.9541670351524919,
+      "latency_median_ms": 0.2535000676289201,
+      "latency_p95_ms": 0.5327600054442878,
+      "latency_max_ms": 1.8792999908328056,
+      "planning_calls": 0,
+      "imagined_transitions": 0,
+      "environmental_prediction_calls": 0
+    },
+    "greedy": {
+      "missions": 48,
+      "success_rate": 0.1875,
+      "completion_rate": 0.20833333333333334,
+      "pickups_mean": 0.5208333333333334,
+      "deliveries_mean": 0.22916666666666666,
+      "mean_collisions": 48.104166666666664,
+      "collision_rate": 0.9382364892320195,
+      "timeout_rate": 0.8125,
+      "external_reward": -242.8354166666667,
+      "mean_steps": 51.270833333333336,
+      "mean_waiting_actions": 0.0,
+      "path_efficiency_success_only": 0.9907407407407407,
+      "latency_median_ms": 0.35370001569390297,
+      "latency_p95_ms": 0.7651000050827861,
+      "latency_max_ms": 2.628799993544817,
+      "planning_calls": 0,
+      "imagined_transitions": 0,
+      "environmental_prediction_calls": 0
+    },
+    "deterministic_mpc": {
+      "missions": 48,
+      "success_rate": 1.0,
+      "completion_rate": 1.0,
+      "pickups_mean": 1.25,
+      "deliveries_mean": 1.25,
+      "mean_collisions": 0.0625,
+      "collision_rate": 0.003926701570680628,
+      "timeout_rate": 0.0,
+      "external_reward": 11.845833333333337,
+      "mean_steps": 15.916666666666666,
+      "mean_waiting_actions": 0.08333333333333333,
+      "path_efficiency_success_only": 0.953598133648509,
+      "latency_median_ms": 6.017250067088753,
+      "latency_p95_ms": 10.274449939606711,
+      "latency_max_ms": 133.25979991350323,
+      "planning_calls": 764,
+      "imagined_transitions": 120712,
+      "environmental_prediction_calls": 0
+    },
+    "risk_aware_mpc": {
+      "missions": 48,
+      "success_rate": 1.0,
+      "completion_rate": 1.0,
+      "pickups_mean": 1.25,
+      "deliveries_mean": 1.25,
+      "mean_collisions": 0.10416666666666667,
+      "collision_rate": 0.006157635467980296,
+      "timeout_rate": 0.0,
+      "external_reward": 11.537500000000001,
+      "mean_steps": 16.916666666666668,
+      "mean_waiting_actions": 0.08333333333333333,
+      "path_efficiency_success_only": 0.9156950977348592,
+      "latency_median_ms": 112.38434998085722,
+      "latency_p95_ms": 213.6684599972794,
+      "latency_max_ms": 460.44239995535463,
+      "planning_calls": 812,
+      "imagined_transitions": 2013760,
+      "environmental_prediction_calls": 38976
+    }
+  },
+  "conditions": {
+    "primary": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.008264462809917356,
+        "timeout_rate": 0.0,
+        "external_reward": 9.575000000000001,
+        "mean_steps": 10.083333333333334,
+        "mean_waiting_actions": 0.3333333333333333,
+        "path_efficiency_success_only": 0.9702380952380952,
+        "latency_median_ms": 0.242499983869493,
+        "latency_p95_ms": 0.36514997482299794,
+        "latency_max_ms": 0.6066999631002545,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.25,
+        "completion_rate": 0.25,
+        "pickups_mean": 0.6666666666666666,
+        "deliveries_mean": 0.25,
+        "mean_collisions": 28.0,
+        "collision_rate": 0.8727272727272727,
+        "timeout_rate": 0.75,
+        "external_reward": -140.04166666666654,
+        "mean_steps": 32.083333333333336,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9722222222222222,
+        "latency_median_ms": 0.33199996687471867,
+        "latency_p95_ms": 0.645580026321113,
+        "latency_max_ms": 1.612599939107895,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.08894003962896138,
+          0.53231033912066
+        ]
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.008264462809917356,
+        "timeout_rate": 0.0,
+        "external_reward": 9.575000000000001,
+        "mean_steps": 10.083333333333334,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9702380952380952,
+        "latency_median_ms": 4.718999960459769,
+        "latency_p95_ms": 7.549500092864037,
+        "latency_max_ms": 113.58190001919866,
+        "planning_calls": 121,
+        "imagined_transitions": 19118,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.007874015748031496,
+        "timeout_rate": 0.0,
+        "external_reward": 9.525,
+        "mean_steps": 10.583333333333334,
+        "mean_waiting_actions": 0.16666666666666666,
+        "path_efficiency_success_only": 0.9326923076923076,
+        "latency_median_ms": 95.66880005877465,
+        "latency_p95_ms": 126.44568000687286,
+        "latency_max_ms": 215.2089000446722,
+        "planning_calls": 127,
+        "imagined_transitions": 314960,
+        "environmental_prediction_calls": 6096,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      }
+    },
+    "narrow": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.005649717514124294,
+        "timeout_rate": 0.0,
+        "external_reward": 9.108333333333333,
+        "mean_steps": 14.75,
+        "mean_waiting_actions": 0.5,
+        "path_efficiency_success_only": 0.9635854341736695,
+        "latency_median_ms": 0.22690003970637918,
+        "latency_p95_ms": 0.39142506429925533,
+        "latency_max_ms": 1.120499917306006,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.08333333333333333,
+        "completion_rate": 0.08333333333333333,
+        "pickups_mean": 0.3333333333333333,
+        "deliveries_mean": 0.08333333333333333,
+        "mean_collisions": 53.75,
+        "collision_rate": 0.967016491754123,
+        "timeout_rate": 0.9166666666666666,
+        "external_reward": -273.14166666666665,
+        "mean_steps": 55.583333333333336,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.3347999881953001,
+        "latency_p95_ms": 0.6138300173915922,
+        "latency_max_ms": 1.7038999358192086,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.014864709450773478,
+          0.35388592179859524
+        ]
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.005714285714285714,
+        "timeout_rate": 0.0,
+        "external_reward": 9.125,
+        "mean_steps": 14.583333333333334,
+        "mean_waiting_actions": 0.3333333333333333,
+        "path_efficiency_success_only": 0.9754901960784315,
+        "latency_median_ms": 5.109800025820732,
+        "latency_p95_ms": 7.573460019193589,
+        "latency_max_ms": 9.002999984659255,
+        "planning_calls": 175,
+        "imagined_transitions": 27650,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.005319148936170213,
+        "timeout_rate": 0.0,
+        "external_reward": 9.016666666666666,
+        "mean_steps": 15.666666666666666,
+        "mean_waiting_actions": 0.08333333333333333,
+        "path_efficiency_success_only": 0.9261487050960735,
+        "latency_median_ms": 104.20420003356412,
+        "latency_p95_ms": 124.784260004526,
+        "latency_max_ms": 142.36350008286536,
+        "planning_calls": 188,
+        "imagined_transitions": 466240,
+        "environmental_prediction_calls": 9024,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      }
+    },
+    "activity_shift": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.858333333333333,
+        "mean_steps": 11.416666666666666,
+        "mean_waiting_actions": 0.6666666666666666,
+        "path_efficiency_success_only": 0.9346757044125464,
+        "latency_median_ms": 0.12119999155402184,
+        "latency_p95_ms": 0.6193800363689657,
+        "latency_max_ms": 0.9814000222831964,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.4166666666666667,
+        "completion_rate": 0.4166666666666667,
+        "pickups_mean": 0.5833333333333334,
+        "deliveries_mean": 0.4166666666666667,
+        "mean_collisions": 33.5,
+        "collision_rate": 0.8953229398663697,
+        "timeout_rate": 0.5833333333333334,
+        "external_reward": -166.49166666666665,
+        "mean_steps": 37.416666666666664,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.09310001041740179,
+        "latency_p95_ms": 0.6650399416685104,
+        "latency_max_ms": 1.9612000323832035,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.19325746190524656,
+          0.6804926643446272
+        ]
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.007142857142857143,
+        "timeout_rate": 0.0,
+        "external_reward": 9.416666666666666,
+        "mean_steps": 11.666666666666666,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9231791600212653,
+        "latency_median_ms": 2.257299958728254,
+        "latency_p95_ms": 7.587844959925857,
+        "latency_max_ms": 11.327399988658726,
+        "planning_calls": 140,
+        "imagined_transitions": 22120,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.25,
+        "collision_rate": 0.02112676056338028,
+        "timeout_rate": 0.0,
+        "external_reward": 8.566666666666668,
+        "mean_steps": 11.833333333333334,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9130220269926154,
+        "latency_median_ms": 32.51414996339008,
+        "latency_p95_ms": 135.51506509538737,
+        "latency_max_ms": 228.3506999956444,
+        "planning_calls": 142,
+        "imagined_transitions": 352160,
+        "environmental_prediction_calls": 6816,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      }
+    },
+    "multitask": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 2.0,
+        "deliveries_mean": 2.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 19.266666666666673,
+        "mean_steps": 27.333333333333332,
+        "mean_waiting_actions": 1.8333333333333333,
+        "path_efficiency_success_only": 0.9481689067856559,
+        "latency_median_ms": 0.29039999935775995,
+        "latency_p95_ms": 0.5837400676682587,
+        "latency_max_ms": 1.8792999908328056,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.0,
+        "completion_rate": 0.08333333333333333,
+        "pickups_mean": 0.5,
+        "deliveries_mean": 0.16666666666666666,
+        "mean_collisions": 77.16666666666667,
+        "collision_rate": 0.9645833333333333,
+        "timeout_rate": 1.0,
+        "external_reward": -391.66666666666697,
+        "mean_steps": 80.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": null,
+        "latency_median_ms": 0.38415001472458243,
+        "latency_p95_ms": 0.9311899833846836,
+        "latency_max_ms": 2.628799993544817,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.0,
+          0.2425007574992425
+        ]
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 2.0,
+        "deliveries_mean": 2.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 19.266666666666673,
+        "mean_steps": 27.333333333333332,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9454850832562443,
+        "latency_median_ms": 7.2266500210389495,
+        "latency_p95_ms": 12.86700501805171,
+        "latency_max_ms": 133.25979991350323,
+        "planning_calls": 328,
+        "imagined_transitions": 51824,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 2.0,
+        "deliveries_mean": 2.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 19.04166666666667,
+        "mean_steps": 29.583333333333332,
+        "mean_waiting_actions": 0.08333333333333333,
+        "path_efficiency_success_only": 0.8909173511584405,
+        "latency_median_ms": 134.6090999431908,
+        "latency_p95_ms": 256.92435000091797,
+        "latency_max_ms": 460.44239995535463,
+        "planning_calls": 355,
+        "imagined_transitions": 880400,
+        "environmental_prediction_calls": 17040,
+        "success_wilson95": [
+          0.7574992425007574,
+          1.0
+        ]
+      }
+    },
+    "stage1_final_id": {
+      "astar": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.766666666666667,
+        "mean_steps": 2.3333333333333335,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.2480500261299312,
+        "latency_p95_ms": 0.826675008283928,
+        "latency_max_ms": 1.3192999176681042,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.766666666666667,
+        "mean_steps": 2.3333333333333335,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.40990003617480397,
+        "latency_p95_ms": 1.5027000044938177,
+        "latency_max_ms": 5.839299992658198,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "ppo_seed101": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.766666666666667,
+        "mean_steps": 2.3333333333333335,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 1.2814500369131565,
+        "latency_p95_ms": 3.4241249959450215,
+        "latency_max_ms": 12.237000046297908,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "ppo_seed202": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.766666666666667,
+        "mean_steps": 2.3333333333333335,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 1.3065999955870211,
+        "latency_p95_ms": 4.509424936259165,
+        "latency_max_ms": 6.770099978893995,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "ppo_seed303": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.766666666666667,
+        "mean_steps": 2.3333333333333335,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 1.2116999714635313,
+        "latency_p95_ms": 5.928450031206012,
+        "latency_max_ms": 7.714099949225783,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    "stage1_distribution_shift": {
+      "astar": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.700000000000001,
+        "mean_steps": 3.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.2963500446639955,
+        "latency_p95_ms": 1.3975650130305446,
+        "latency_max_ms": 2.9074999038130045,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.700000000000001,
+        "mean_steps": 3.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.4134500049985945,
+        "latency_p95_ms": 1.8072250357363373,
+        "latency_max_ms": 2.3813999723643064,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    "stage2_final_id": {
+      "astar": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.5,
+        "mean_steps": 5.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.263049965724349,
+        "latency_p95_ms": 1.1004049971234053,
+        "latency_max_ms": 2.1202999632805586,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.5,
+        "mean_steps": 5.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.36025006556883454,
+        "latency_p95_ms": 1.7065799445845187,
+        "latency_max_ms": 3.0249999836087227,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "ppo_seed101": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.5,
+        "mean_steps": 5.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 1.1509499745443463,
+        "latency_p95_ms": 5.253534944495186,
+        "latency_max_ms": 17.268899944610894,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "ppo_seed202": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.5,
+        "mean_steps": 5.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 1.095100014936179,
+        "latency_p95_ms": 5.3442800766788405,
+        "latency_max_ms": 8.190300082787871,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "ppo_seed303": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.491666666666667,
+        "mean_steps": 5.083333333333333,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.986111111111111,
+        "latency_median_ms": 1.1397500056773424,
+        "latency_p95_ms": 7.334345084382221,
+        "latency_max_ms": 11.757100000977516,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    "stage2_distribution_shift": {
+      "astar": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.279166666666667,
+        "mean_steps": 7.208333333333333,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.268799951300025,
+        "latency_p95_ms": 1.1652000015601518,
+        "latency_max_ms": 3.8353001000359654,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.279166666666667,
+        "mean_steps": 7.208333333333333,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.38730003871023655,
+        "latency_p95_ms": 1.016060030087829,
+        "latency_max_ms": 11.90149993635714,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    "protected_v2_full": {
+      "astar": {
+        "missions": 16,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 3.0,
+        "deliveries_mean": 3.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 28.72499999999999,
+        "mean_steps": 42.75,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.3193000447936356,
+        "latency_p95_ms": 1.5543699613772335,
+        "latency_max_ms": 4.549199948087335,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.8063865817272802,
+          1.0
+        ]
+      },
+      "greedy": {
+        "missions": 16,
+        "success_rate": 0.125,
+        "completion_rate": 0.125,
+        "pickups_mean": 0.4375,
+        "deliveries_mean": 0.375,
+        "mean_collisions": 172.875,
+        "collision_rate": 0.96916608269096,
+        "timeout_rate": 0.875,
+        "external_reward": -878.0250000000028,
+        "mean_steps": 178.375,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.39395003113895655,
+        "latency_p95_ms": 1.950219948776066,
+        "latency_max_ms": 11.179000022821128,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0,
+        "success_wilson95": [
+          0.034976749337057134,
+          0.3602333143674828
+        ]
+      }
+    }
+  },
+  "paired_vs_astar": {
+    "primary": {
+      "greedy": {
+        "pairs": 12,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": -0.75,
+          "paired_bootstrap95": [
+            -1.0,
+            -0.5
+          ]
+        },
+        "collisions": {
+          "mean_difference": 27.916666666666668,
+          "paired_bootstrap95": [
+            18.583333333333332,
+            36.66874999999999
+          ]
+        },
+        "reward": {
+          "mean_difference": -149.6166666666666,
+          "paired_bootstrap95": [
+            -197.05999999999986,
+            -98.77374999999994
+          ]
+        },
+        "steps": {
+          "mean_difference": 22.0,
+          "paired_bootstrap95": [
+            14.416666666666666,
+            29.083333333333332
+          ]
+        }
+      },
+      "deterministic_mpc": {
+        "pairs": 12,
+        "left": "deterministic_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "risk_aware_mpc": {
+        "pairs": 12,
+        "left": "risk_aware_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": -0.04999999999999997,
+          "paired_bootstrap95": [
+            -0.1416666666666666,
+            0.016666666666666607
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.5,
+          "paired_bootstrap95": [
+            -0.16666666666666666,
+            1.5833333333333333
+          ]
+        }
+      }
+    },
+    "narrow": {
+      "greedy": {
+        "pairs": 12,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": -0.9166666666666666,
+          "paired_bootstrap95": [
+            -1.0,
+            -0.75
+          ]
+        },
+        "collisions": {
+          "mean_difference": 53.666666666666664,
+          "paired_bootstrap95": [
+            43.583333333333336,
+            59.083333333333336
+          ]
+        },
+        "reward": {
+          "mean_difference": -282.25,
+          "paired_bootstrap95": [
+            -310.4920833333333,
+            -229.808125
+          ]
+        },
+        "steps": {
+          "mean_difference": 40.833333333333336,
+          "paired_bootstrap95": [
+            32.0,
+            46.916666666666664
+          ]
+        }
+      },
+      "deterministic_mpc": {
+        "pairs": 12,
+        "left": "deterministic_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.016666666666666757,
+          "paired_bootstrap95": [
+            0.0,
+            0.050000000000000266
+          ]
+        },
+        "steps": {
+          "mean_difference": -0.16666666666666666,
+          "paired_bootstrap95": [
+            -0.5,
+            0.0
+          ]
+        }
+      },
+      "risk_aware_mpc": {
+        "pairs": 12,
+        "left": "risk_aware_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": -0.09166666666666685,
+          "paired_bootstrap95": [
+            -0.1916666666666671,
+            1.4802973661668753e-16
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.9166666666666666,
+          "paired_bootstrap95": [
+            0.0,
+            1.9166666666666667
+          ]
+        }
+      }
+    },
+    "activity_shift": {
+      "greedy": {
+        "pairs": 12,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": -0.5833333333333334,
+          "paired_bootstrap95": [
+            -0.8333333333333334,
+            -0.3333333333333333
+          ]
+        },
+        "collisions": {
+          "mean_difference": 33.5,
+          "paired_bootstrap95": [
+            18.666666666666668,
+            48.416666666666664
+          ]
+        },
+        "reward": {
+          "mean_difference": -176.34999999999994,
+          "paired_bootstrap95": [
+            -254.3297916666667,
+            -98.2833333333333
+          ]
+        },
+        "steps": {
+          "mean_difference": 26.0,
+          "paired_bootstrap95": [
+            14.0,
+            38.166666666666664
+          ]
+        }
+      },
+      "deterministic_mpc": {
+        "pairs": 12,
+        "left": "deterministic_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.08333333333333333,
+          "paired_bootstrap95": [
+            0.0,
+            0.25
+          ]
+        },
+        "reward": {
+          "mean_difference": -0.4416666666666665,
+          "paired_bootstrap95": [
+            -1.308333333333333,
+            0.033333333333333215
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.25,
+          "paired_bootstrap95": [
+            -0.5,
+            1.4166666666666667
+          ]
+        }
+      },
+      "risk_aware_mpc": {
+        "pairs": 12,
+        "left": "risk_aware_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.25,
+          "paired_bootstrap95": [
+            0.0,
+            0.6666666666666666
+          ]
+        },
+        "reward": {
+          "mean_difference": -1.2916666666666663,
+          "paired_bootstrap95": [
+            -3.25,
+            -2.9605947323337506e-16
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.4166666666666667,
+          "paired_bootstrap95": [
+            -0.5,
+            1.6666666666666667
+          ]
+        }
+      }
+    },
+    "multitask": {
+      "greedy": {
+        "pairs": 12,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": -1.0,
+          "paired_bootstrap95": [
+            -1.0,
+            -1.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 77.16666666666667,
+          "paired_bootstrap95": [
+            74.41666666666667,
+            79.41666666666667
+          ]
+        },
+        "reward": {
+          "mean_difference": -410.9333333333338,
+          "paired_bootstrap95": [
+            -424.3083333333338,
+            -393.5314583333336
+          ]
+        },
+        "steps": {
+          "mean_difference": 52.666666666666664,
+          "paired_bootstrap95": [
+            46.16458333333333,
+            58.66874999999999
+          ]
+        }
+      },
+      "deterministic_mpc": {
+        "pairs": 12,
+        "left": "deterministic_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            -0.05000000000000071,
+            0.05000000000000071
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            -0.5,
+            0.5
+          ]
+        }
+      },
+      "risk_aware_mpc": {
+        "pairs": 12,
+        "left": "risk_aware_mpc",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": -0.22499999999999964,
+          "paired_bootstrap95": [
+            -0.4666666666666659,
+            -0.058333333333332675
+          ]
+        },
+        "steps": {
+          "mean_difference": 2.25,
+          "paired_bootstrap95": [
+            0.6645833333333334,
+            4.833333333333333
+          ]
+        }
+      }
+    },
+    "stage1_final_id": {
+      "greedy": {
+        "pairs": 24,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ppo_seed101": {
+        "pairs": 24,
+        "left": "ppo_seed101",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ppo_seed202": {
+        "pairs": 24,
+        "left": "ppo_seed202",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ppo_seed303": {
+        "pairs": 24,
+        "left": "ppo_seed303",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "stage1_distribution_shift": {
+      "greedy": {
+        "pairs": 24,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "stage2_final_id": {
+      "greedy": {
+        "pairs": 24,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ppo_seed101": {
+        "pairs": 24,
+        "left": "ppo_seed101",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ppo_seed202": {
+        "pairs": 24,
+        "left": "ppo_seed202",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ppo_seed303": {
+        "pairs": 24,
+        "left": "ppo_seed303",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": -0.008333333333333304,
+          "paired_bootstrap95": [
+            -0.02499999999999991,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.08333333333333333,
+          "paired_bootstrap95": [
+            0.0,
+            0.25
+          ]
+        }
+      }
+    },
+    "stage2_distribution_shift": {
+      "greedy": {
+        "pairs": 24,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collisions": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "mean_difference": 0.0,
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "protected_v2_full": {
+      "greedy": {
+        "pairs": 16,
+        "left": "greedy",
+        "right": "astar",
+        "success": {
+          "mean_difference": -0.875,
+          "paired_bootstrap95": [
+            -1.0,
+            -0.6875
+          ]
+        },
+        "collisions": {
+          "mean_difference": 172.875,
+          "paired_bootstrap95": [
+            135.9375,
+            197.875
+          ]
+        },
+        "reward": {
+          "mean_difference": -906.7500000000027,
+          "paired_bootstrap95": [
+            -1038.389218750003,
+            -713.8317187500022
+          ]
+        },
+        "steps": {
+          "mean_difference": 135.625,
+          "paired_bootstrap95": [
+            106.6859375,
+            157.87656249999998
+          ]
+        }
+      }
+    }
+  },
+  "resources": {
+    "status": "complete",
+    "actual_transitions": 9710,
+    "completed_runs": 560,
+    "wall_seconds": 134.9088545999257
+  },
+  "scope": "Independent partial6x6 versus separate protected full-information banks. PPO profiles are paired within stage, not pooled as independent scenarios.",
+  "recommendation": "Retain A*. Phase4 probabilistic decision-value gate remains FAIL. No final-result tuning or population equivalence claim.",
+  "policy_independent_events_verified": true,
+  "protocol_sha256": "ebee533e9884ffaaf0c0f4cf88a24f98a9adb3ee6d6c48a3293e76b58a5ad0e8"
+}

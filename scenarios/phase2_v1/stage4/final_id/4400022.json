@@ -1,0 +1,91 @@
+{
+  "scenario_id": "phase2-s4-final_id-4400022",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    0,
+    4
+  ],
+  "static_obstacles": [
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        2,
+        1
+      ],
+      "dropoff": [
+        0,
+        2
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 80,
+  "seed": 4400022,
+  "dynamic_events": [
+    {
+      "step": 8,
+      "cell": [
+        1,
+        4
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 30,
+      "cell": [
+        2,
+        4
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 51,
+      "cell": [
+        3,
+        3
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 64,
+      "cell": [
+        5,
+        5
+      ],
+      "lifetime": 3
+    }
+  ],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "phase2-s4-final_id-4400022",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

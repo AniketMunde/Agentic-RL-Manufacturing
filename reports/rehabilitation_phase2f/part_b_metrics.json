@@ -1,0 +1,1584 @@
+{
+  "per_seed": [
+    {
+      "kind": "action_conditioned",
+      "seed": 101,
+      "condition": "evaluation",
+      "metrics": {
+        "examples": 4000,
+        "position_accuracy": 0.937,
+        "displacement_error_l1": 0.063,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 0.6965998256320837,
+            "recall": 0.7764820213799806,
+            "f1": 0.734375,
+            "accuracy": 0.8555
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 0.23636363636363636,
+            "recall": 0.17333333333333334,
+            "f1": 0.2,
+            "accuracy": 0.974
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.23300970873786409,
+            "recall": 0.8888888888888888,
+            "f1": 0.36923076923076925,
+            "accuracy": 0.9795
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 0.9605839416058394,
+            "recall": 0.897680763983629,
+            "f1": 0.928067700987306,
+            "accuracy": 0.9745
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.24,
+            "recall": 0.8888888888888888,
+            "f1": 0.3779527559055118,
+            "accuracy": 0.98025
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.24742268041237114,
+            "recall": 0.8888888888888888,
+            "f1": 0.3870967741935484,
+            "accuracy": 0.981
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 0.8947368421052632,
+            "recall": 0.21935483870967742,
+            "f1": 0.3523316062176166,
+            "accuracy": 0.96875
+          }
+        },
+        "dynamic_occupancy_iou": 0.005798221878623889,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 1.2722212076187134,
+        "invalid_predicted_position_rate": 0.0395,
+        "collision_motion_inconsistency": 0.09375,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.00125
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 800,
+        "action_sensitive_groups": 800,
+        "changed_motion_predictions_on_sensitive_groups": 1.0,
+        "all_five_motion_predictions_correct": 0.715,
+        "collision_action_sensitive_groups": 680,
+        "collision_all_five_correct": 0.41911764705882354,
+        "pickup_action_sensitive_groups": 75,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 27,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.21989700035192072,
+      "p95_inference_ms": 0.2808000426739454,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_agnostic",
+      "seed": 101,
+      "condition": "evaluation",
+      "metrics": {
+        "examples": 4000,
+        "position_accuracy": 0.4275,
+        "displacement_error_l1": 0.69275,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 0.36666666666666664,
+            "recall": 0.41690962099125367,
+            "f1": 0.39017735334242837,
+            "accuracy": 0.66475
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 0.18461538461538463,
+            "recall": 0.32,
+            "f1": 0.23414634146341462,
+            "accuracy": 0.96075
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.8888888888888888,
+            "f1": 0.326530612244898,
+            "accuracy": 0.97525
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 0.9605839416058394,
+            "recall": 0.897680763983629,
+            "f1": 0.928067700987306,
+            "accuracy": 0.9745
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.8888888888888888,
+            "f1": 0.326530612244898,
+            "accuracy": 0.97525
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.8888888888888888,
+            "f1": 0.326530612244898,
+            "accuracy": 0.97525
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 0.7037037037037037,
+            "recall": 0.6129032258064516,
+            "f1": 0.6551724137931035,
+            "accuracy": 0.975
+          }
+        },
+        "dynamic_occupancy_iou": 0.005504587155963303,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 1.8185105323791504,
+        "invalid_predicted_position_rate": 0.0025,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 800,
+        "action_sensitive_groups": 800,
+        "changed_motion_predictions_on_sensitive_groups": 0.0,
+        "all_five_motion_predictions_correct": 0.0,
+        "collision_action_sensitive_groups": 680,
+        "collision_all_five_correct": 0.0,
+        "pickup_action_sensitive_groups": 75,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 27,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.22169399890117347,
+      "p95_inference_ms": 0.35420001368038356,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_conditioned",
+      "seed": 202,
+      "condition": "evaluation",
+      "metrics": {
+        "examples": 4000,
+        "position_accuracy": 0.92,
+        "displacement_error_l1": 0.08,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 0.7158878504672898,
+            "recall": 0.7444120505344995,
+            "f1": 0.7298713673177705,
+            "accuracy": 0.85825
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 0.75,
+            "recall": 0.04,
+            "f1": 0.07594936708860758,
+            "accuracy": 0.98175
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.25287356321839083,
+            "recall": 0.8148148148148148,
+            "f1": 0.3859649122807018,
+            "accuracy": 0.9825
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 0.9377652050919377,
+            "recall": 0.9045020463847203,
+            "f1": 0.9208333333333333,
+            "accuracy": 0.9715
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2558139534883721,
+            "recall": 0.8148148148148148,
+            "f1": 0.3893805309734513,
+            "accuracy": 0.98275
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.25287356321839083,
+            "recall": 0.8148148148148148,
+            "f1": 0.3859649122807018,
+            "accuracy": 0.9825
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 0.75,
+            "recall": 0.2709677419354839,
+            "f1": 0.3981042654028436,
+            "accuracy": 0.96825
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 1.345884084701538,
+        "invalid_predicted_position_rate": 0.053,
+        "collision_motion_inconsistency": 0.0745,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.00075
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 800,
+        "action_sensitive_groups": 800,
+        "changed_motion_predictions_on_sensitive_groups": 1.0,
+        "all_five_motion_predictions_correct": 0.635,
+        "collision_action_sensitive_groups": 680,
+        "collision_all_five_correct": 0.4176470588235294,
+        "pickup_action_sensitive_groups": 75,
+        "pickup_all_five_correct": 0.04,
+        "delivery_action_sensitive_groups": 27,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.1959969976451248,
+      "p95_inference_ms": 0.25932499556802213,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_agnostic",
+      "seed": 202,
+      "condition": "evaluation",
+      "metrics": {
+        "examples": 4000,
+        "position_accuracy": 0.419,
+        "displacement_error_l1": 0.71175,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 0.3765182186234818,
+            "recall": 0.4518950437317784,
+            "f1": 0.4107773851590105,
+            "accuracy": 0.6665
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 0.18787878787878787,
+            "recall": 0.41333333333333333,
+            "f1": 0.2583333333333333,
+            "accuracy": 0.9555
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.9629629629629629,
+            "f1": 0.33121019108280253,
+            "accuracy": 0.97375
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 0.9428571428571428,
+            "recall": 0.9004092769440655,
+            "f1": 0.9211444521981856,
+            "accuracy": 0.97175
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.9629629629629629,
+            "f1": 0.33121019108280253,
+            "accuracy": 0.97375
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1": 0.33333333333333337,
+            "accuracy": 0.973
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 0.6666666666666666,
+            "recall": 0.45161290322580644,
+            "f1": 0.5384615384615384,
+            "accuracy": 0.97
+          }
+        },
+        "dynamic_occupancy_iou": 0.006872852233676976,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 1.9348942041397095,
+        "invalid_predicted_position_rate": 0.005,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.00125
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 800,
+        "action_sensitive_groups": 800,
+        "changed_motion_predictions_on_sensitive_groups": 0.0,
+        "all_five_motion_predictions_correct": 0.0,
+        "collision_action_sensitive_groups": 680,
+        "collision_all_five_correct": 0.0,
+        "pickup_action_sensitive_groups": 75,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 27,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.19532100181095302,
+      "p95_inference_ms": 0.21521000307984647,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_conditioned",
+      "seed": 303,
+      "condition": "evaluation",
+      "metrics": {
+        "examples": 4000,
+        "position_accuracy": 0.9275,
+        "displacement_error_l1": 0.0725,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 0.617816091954023,
+            "recall": 0.6268221574344023,
+            "f1": 0.6222865412445732,
+            "accuracy": 0.80425
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 0.23529411764705882,
+            "recall": 0.10666666666666667,
+            "f1": 0.14678899082568808,
+            "accuracy": 0.97675
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.23170731707317074,
+            "recall": 0.7037037037037037,
+            "f1": 0.3486238532110092,
+            "accuracy": 0.98225
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 0.9605839416058394,
+            "recall": 0.897680763983629,
+            "f1": 0.928067700987306,
+            "accuracy": 0.9745
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.24,
+            "recall": 0.6666666666666666,
+            "f1": 0.3529411764705882,
+            "accuracy": 0.9835
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.24691358024691357,
+            "recall": 0.7407407407407407,
+            "f1": 0.37037037037037035,
+            "accuracy": 0.983
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 0.8227848101265823,
+            "recall": 0.41935483870967744,
+            "f1": 0.5555555555555556,
+            "accuracy": 0.974
+          }
+        },
+        "dynamic_occupancy_iou": 0.0008169934640522876,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 1.4648048877716064,
+        "invalid_predicted_position_rate": 0.04725,
+        "collision_motion_inconsistency": 0.102,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.002
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 800,
+        "action_sensitive_groups": 800,
+        "changed_motion_predictions_on_sensitive_groups": 1.0,
+        "all_five_motion_predictions_correct": 0.68625,
+        "collision_action_sensitive_groups": 680,
+        "collision_all_five_correct": 0.20441176470588235,
+        "pickup_action_sensitive_groups": 75,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 27,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.2030359988566488,
+      "p95_inference_ms": 0.25373995304107666,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_agnostic",
+      "seed": 303,
+      "condition": "evaluation",
+      "metrics": {
+        "examples": 4000,
+        "position_accuracy": 0.42925,
+        "displacement_error_l1": 0.68325,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 0.36727272727272725,
+            "recall": 0.49076773566569487,
+            "f1": 0.42013311148086524,
+            "accuracy": 0.6515
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 0.18571428571428572,
+            "recall": 0.3466666666666667,
+            "f1": 0.24186046511627907,
+            "accuracy": 0.95925
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.9259259259259259,
+            "f1": 0.32894736842105265,
+            "accuracy": 0.9745
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 0.9605839416058394,
+            "recall": 0.897680763983629,
+            "f1": 0.928067700987306,
+            "accuracy": 0.9745
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.9259259259259259,
+            "f1": 0.32894736842105265,
+            "accuracy": 0.9745
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.2,
+            "recall": 0.9629629629629629,
+            "f1": 0.33121019108280253,
+            "accuracy": 0.97375
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 0.5094339622641509,
+            "recall": 0.8709677419354839,
+            "f1": 0.6428571428571428,
+            "accuracy": 0.9625
+          }
+        },
+        "dynamic_occupancy_iou": 0.0020964360587002098,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 1.8080651760101318,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.00375,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.00125
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 800,
+        "action_sensitive_groups": 800,
+        "changed_motion_predictions_on_sensitive_groups": 0.0,
+        "all_five_motion_predictions_correct": 0.0,
+        "collision_action_sensitive_groups": 680,
+        "collision_all_five_correct": 0.0,
+        "pickup_action_sensitive_groups": 75,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 27,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.2032810018863529,
+      "p95_inference_ms": 0.22773008677177123,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_conditioned",
+      "seed": 101,
+      "condition": "partial_evaluation",
+      "metrics": {
+        "examples": 2000,
+        "position_accuracy": 0.945,
+        "displacement_error_l1": 0.055,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.8280632411067194,
+            "recall": 0.8313492063492064,
+            "f1": 0.8297029702970298,
+            "accuracy": 0.914
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 0.5,
+            "recall": 0.08333333333333333,
+            "f1": 0.14285714285714285,
+            "accuracy": 0.988
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2222222222222222,
+            "recall": 0.6153846153846154,
+            "f1": 0.326530612244898,
+            "accuracy": 0.9835
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.953405017921147,
+            "recall": 0.9140893470790378,
+            "f1": 0.9333333333333333,
+            "accuracy": 0.981
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2571428571428571,
+            "recall": 0.6923076923076923,
+            "f1": 0.37499999999999994,
+            "accuracy": 0.985
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.22857142857142856,
+            "recall": 0.6153846153846154,
+            "f1": 0.3333333333333333,
+            "accuracy": 0.984
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 0.7941176470588235,
+            "recall": 0.36,
+            "f1": 0.49541284403669716,
+            "accuracy": 0.9725
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 1.1672685146331787,
+        "invalid_predicted_position_rate": 0.034,
+        "collision_motion_inconsistency": 0.06,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.002
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 400,
+        "action_sensitive_groups": 400,
+        "changed_motion_predictions_on_sensitive_groups": 1.0,
+        "all_five_motion_predictions_correct": 0.76,
+        "collision_action_sensitive_groups": 334,
+        "collision_all_five_correct": 0.5568862275449101,
+        "pickup_action_sensitive_groups": 24,
+        "pickup_all_five_correct": 0.041666666666666664,
+        "delivery_action_sensitive_groups": 13,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.2052989974617958,
+      "p95_inference_ms": 0.30916991527192295,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_agnostic",
+      "seed": 101,
+      "condition": "partial_evaluation",
+      "metrics": {
+        "examples": 2000,
+        "position_accuracy": 0.414,
+        "displacement_error_l1": 0.7415,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.4549019607843137,
+            "recall": 0.4603174603174603,
+            "f1": 0.45759368836291914,
+            "accuracy": 0.725
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 0.2,
+            "recall": 0.041666666666666664,
+            "f1": 0.06896551724137931,
+            "accuracy": 0.9865
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.6923076923076923,
+            "f1": 0.31034482758620696,
+            "accuracy": 0.98
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.9527272727272728,
+            "recall": 0.9003436426116839,
+            "f1": 0.9257950530035336,
+            "accuracy": 0.979
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.6923076923076923,
+            "f1": 0.31034482758620696,
+            "accuracy": 0.98
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.6923076923076923,
+            "f1": 0.31034482758620696,
+            "accuracy": 0.98
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 0.39285714285714285,
+            "recall": 0.7333333333333333,
+            "f1": 0.5116279069767441,
+            "accuracy": 0.9475
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 1.715331792831421,
+        "invalid_predicted_position_rate": 0.0025,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 400,
+        "action_sensitive_groups": 400,
+        "changed_motion_predictions_on_sensitive_groups": 0.0,
+        "all_five_motion_predictions_correct": 0.0,
+        "collision_action_sensitive_groups": 334,
+        "collision_all_five_correct": 0.0,
+        "pickup_action_sensitive_groups": 24,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 13,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.19594999961555004,
+      "p95_inference_ms": 0.21882003056816757,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_conditioned",
+      "seed": 202,
+      "condition": "partial_evaluation",
+      "metrics": {
+        "examples": 2000,
+        "position_accuracy": 0.937,
+        "displacement_error_l1": 0.063,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.8799171842650103,
+            "recall": 0.8432539682539683,
+            "f1": 0.8611955420466059,
+            "accuracy": 0.9315
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 1.0,
+            "recall": 0.041666666666666664,
+            "f1": 0.07999999999999999,
+            "accuracy": 0.9885
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2391304347826087,
+            "recall": 0.8461538461538461,
+            "f1": 0.3728813559322034,
+            "accuracy": 0.9815
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.9535714285714286,
+            "recall": 0.9175257731958762,
+            "f1": 0.9352014010507881,
+            "accuracy": 0.9815
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.22727272727272727,
+            "recall": 0.7692307692307693,
+            "f1": 0.3508771929824561,
+            "accuracy": 0.9815
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.23255813953488372,
+            "recall": 0.7692307692307693,
+            "f1": 0.3571428571428571,
+            "accuracy": 0.982
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.9625
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 1.219122290611267,
+        "invalid_predicted_position_rate": 0.0435,
+        "collision_motion_inconsistency": 0.0515,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0025
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 400,
+        "action_sensitive_groups": 400,
+        "changed_motion_predictions_on_sensitive_groups": 1.0,
+        "all_five_motion_predictions_correct": 0.7175,
+        "collision_action_sensitive_groups": 334,
+        "collision_all_five_correct": 0.6946107784431138,
+        "pickup_action_sensitive_groups": 24,
+        "pickup_all_five_correct": 0.041666666666666664,
+        "delivery_action_sensitive_groups": 13,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.19291100092232227,
+      "p95_inference_ms": 0.22305495222099125,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_agnostic",
+      "seed": 202,
+      "condition": "partial_evaluation",
+      "metrics": {
+        "examples": 2000,
+        "position_accuracy": 0.4265,
+        "displacement_error_l1": 0.7035,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.4585858585858586,
+            "recall": 0.4503968253968254,
+            "f1": 0.4544544544544544,
+            "accuracy": 0.7275
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 0.1625,
+            "recall": 0.5416666666666666,
+            "f1": 0.25,
+            "accuracy": 0.961
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.9230769230769231,
+            "f1": 0.32876712328767127,
+            "accuracy": 0.9755
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.9403508771929825,
+            "recall": 0.9209621993127147,
+            "f1": 0.9305555555555555,
+            "accuracy": 0.98
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.9230769230769231,
+            "f1": 0.32876712328767127,
+            "accuracy": 0.9755
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.9230769230769231,
+            "f1": 0.32876712328767127,
+            "accuracy": 0.9755
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "accuracy": 0.97
+          }
+        },
+        "dynamic_occupancy_iou": 0.003745318352059925,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 1.8509889841079712,
+        "invalid_predicted_position_rate": 0.005,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 400,
+        "action_sensitive_groups": 400,
+        "changed_motion_predictions_on_sensitive_groups": 0.0,
+        "all_five_motion_predictions_correct": 0.0,
+        "collision_action_sensitive_groups": 334,
+        "collision_all_five_correct": 0.0,
+        "pickup_action_sensitive_groups": 24,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 13,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.20060599665157497,
+      "p95_inference_ms": 0.2890399831812828,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_conditioned",
+      "seed": 303,
+      "condition": "partial_evaluation",
+      "metrics": {
+        "examples": 2000,
+        "position_accuracy": 0.944,
+        "displacement_error_l1": 0.056,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.7858823529411765,
+            "recall": 0.6626984126984127,
+            "f1": 0.7190527448869751,
+            "accuracy": 0.8695
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.988
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2222222222222222,
+            "recall": 0.3076923076923077,
+            "f1": 0.2580645161290323,
+            "accuracy": 0.9885
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.9535714285714286,
+            "recall": 0.9175257731958762,
+            "f1": 0.9352014010507881,
+            "accuracy": 0.9815
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2222222222222222,
+            "recall": 0.3076923076923077,
+            "f1": 0.2580645161290323,
+            "accuracy": 0.9885
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.23529411764705882,
+            "recall": 0.3076923076923077,
+            "f1": 0.26666666666666666,
+            "accuracy": 0.989
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 0.6666666666666666,
+            "recall": 0.37333333333333335,
+            "f1": 0.4786324786324786,
+            "accuracy": 0.9695
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 1.2113171815872192,
+        "invalid_predicted_position_rate": 0.031,
+        "collision_motion_inconsistency": 0.061,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0015
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 400,
+        "action_sensitive_groups": 400,
+        "changed_motion_predictions_on_sensitive_groups": 1.0,
+        "all_five_motion_predictions_correct": 0.755,
+        "collision_action_sensitive_groups": 334,
+        "collision_all_five_correct": 0.3772455089820359,
+        "pickup_action_sensitive_groups": 24,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 13,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.20097000407986343,
+      "p95_inference_ms": 0.23160001146607098,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    },
+    {
+      "kind": "action_agnostic",
+      "seed": 303,
+      "condition": "partial_evaluation",
+      "metrics": {
+        "examples": 2000,
+        "position_accuracy": 0.414,
+        "displacement_error_l1": 0.7255,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.3889655172413793,
+            "recall": 0.5595238095238095,
+            "f1": 0.45890968266883647,
+            "accuracy": 0.6675
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 0.17777777777777778,
+            "recall": 0.3333333333333333,
+            "f1": 0.23188405797101452,
+            "accuracy": 0.9735
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.6923076923076923,
+            "f1": 0.31034482758620696,
+            "accuracy": 0.98
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.9535714285714286,
+            "recall": 0.9175257731958762,
+            "f1": 0.9352014010507881,
+            "accuracy": 0.9815
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.6923076923076923,
+            "f1": 0.31034482758620696,
+            "accuracy": 0.98
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.2,
+            "recall": 0.8461538461538461,
+            "f1": 0.3235294117647059,
+            "accuracy": 0.977
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 0.3,
+            "recall": 0.8,
+            "f1": 0.4363636363636363,
+            "accuracy": 0.9225
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 1.678063988685608,
+        "invalid_predicted_position_rate": 0.005,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.005
+      },
+      "action_conditioning": {
+        "counterfactual_groups": 400,
+        "action_sensitive_groups": 400,
+        "changed_motion_predictions_on_sensitive_groups": 0.0,
+        "all_five_motion_predictions_correct": 0.0,
+        "collision_action_sensitive_groups": 334,
+        "collision_all_five_correct": 0.0,
+        "pickup_action_sensitive_groups": 24,
+        "pickup_all_five_correct": 0.0,
+        "delivery_action_sensitive_groups": 13,
+        "delivery_all_five_correct": 0.0
+      },
+      "mean_inference_ms": 0.19594000186771154,
+      "p95_inference_ms": 0.21949004149064422,
+      "latency_scope": "100 CPU1-thread batch1 input tensor conversion + neural inference/decoding, after10 warmups; no simulator step"
+    }
+  ],
+  "baselines": {
+    "evaluation": {
+      "persistence": {
+        "examples": 4000,
+        "position_accuracy": 0.45725,
+        "displacement_error_l1": 0.54275,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.74275
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.98125
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.99325
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 0.9605839416058394,
+            "recall": 0.897680763983629,
+            "f1": 0.928067700987306,
+            "accuracy": 0.9745
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.99325
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.99325
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.96125
+          }
+        },
+        "dynamic_occupancy_iou": 0.5126903553299492,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 1.3724999735135583,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      },
+      "public_rules": {
+        "examples": 4000,
+        "position_accuracy": 1.0,
+        "displacement_error_l1": 0.0,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 1.0,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 2.862401297373113e-08,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      },
+      "canonical_simulator_oracle": {
+        "examples": 4000,
+        "position_accuracy": 1.0,
+        "displacement_error_l1": 0.0,
+        "events": {
+          "collision": {
+            "prevalence": 0.25725,
+            "positives": 1029,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "pickup": {
+            "prevalence": 0.01875,
+            "positives": 75,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.18325,
+            "positives": 733,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.00675,
+            "positives": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.03875,
+            "positives": 155,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 1.0,
+        "dynamic_cell_prevalence": 0.016145833333333335,
+        "dynamic_occupancy_nonempty_frames": 2090,
+        "reward_mae": 0.0,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      }
+    },
+    "partial_evaluation": {
+      "persistence": {
+        "examples": 2000,
+        "position_accuracy": 0.452,
+        "displacement_error_l1": 0.548,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.748
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.988
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.9935
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.9535714285714286,
+            "recall": 0.9175257731958762,
+            "f1": 0.9352014010507881,
+            "accuracy": 0.9815
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.9935
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.9935
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.9625
+          }
+        },
+        "dynamic_occupancy_iou": 0.49206349206349204,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 1.3369999742887915,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      },
+      "public_rules": {
+        "examples": 2000,
+        "position_accuracy": 0.99,
+        "displacement_error_l1": 0.01,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 0.9801587301587301,
+            "recall": 0.9801587301587301,
+            "f1": 0.9801587301587301,
+            "accuracy": 0.99
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 0.9583333333333334,
+            "recall": 0.9583333333333334,
+            "f1": 0.9583333333333334,
+            "accuracy": 0.999
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 0.9965635738831615,
+            "recall": 0.9965635738831615,
+            "f1": 0.9965635738831615,
+            "accuracy": 0.999
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 0.49206349206349204,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 0.051000026894360714,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      },
+      "canonical_simulator_oracle": {
+        "examples": 2000,
+        "position_accuracy": 1.0,
+        "displacement_error_l1": 0.0,
+        "events": {
+          "collision": {
+            "prevalence": 0.252,
+            "positives": 504,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "pickup": {
+            "prevalence": 0.012,
+            "positives": 24,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.1455,
+            "positives": 291,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0065,
+            "positives": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.0375,
+            "positives": 75,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 1.0,
+        "dynamic_cell_prevalence": 0.016944444444444446,
+        "dynamic_occupancy_nonempty_frames": 1100,
+        "reward_mae": 0.0,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0
+      }
+    }
+  },
+  "gates": {
+    "101": {
+      "checks": {
+        "position": false,
+        "collision": false,
+        "pickup": false,
+        "delivery": false,
+        "occupancy": false,
+        "reward": false,
+        "termination": false,
+        "timeout": false,
+        "counterfactual_motion": false,
+        "action_advantage": true
+      },
+      "passed": false
+    },
+    "202": {
+      "checks": {
+        "position": false,
+        "collision": false,
+        "pickup": false,
+        "delivery": false,
+        "occupancy": false,
+        "reward": false,
+        "termination": false,
+        "timeout": false,
+        "counterfactual_motion": false,
+        "action_advantage": true
+      },
+      "passed": false
+    },
+    "303": {
+      "checks": {
+        "position": false,
+        "collision": false,
+        "pickup": false,
+        "delivery": false,
+        "occupancy": false,
+        "reward": false,
+        "termination": false,
+        "timeout": false,
+        "counterfactual_motion": false,
+        "action_advantage": true
+      },
+      "passed": false
+    }
+  },
+  "accepted": false,
+  "additional_simulator_evaluation_transitions": 0,
+  "unique_saved_reference_transitions": 6000,
+  "multistep": {
+    "horizon1": "EVALUATED",
+    "horizons3_5_10": "NOT EXECUTED",
+    "reason": "Not supported: independent heads do not define a validated autoregressive observation/state reconstruction"
+  },
+  "scope": "Full-information next-birth inputs are known schedules, not learned anticipation. Partial evaluation with absent future/lifetimes is a separate condition. Public rules/oracle are deterministic upper references, not learned competitors."
+}

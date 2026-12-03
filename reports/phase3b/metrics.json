@@ -1,0 +1,1199 @@
+{
+  "baselines": {
+    "persistence": {
+      "events": {
+        "birth": {
+          "prevalence": 0.002248995983935743,
+          "positives": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9977510040160642,
+          "brier": 0.0022489959374070168,
+          "ece": 0.002248995983935743,
+          "probability_mean": 0.0
+        },
+        "removal": {
+          "prevalence": 0.3158974358974359,
+          "positives": 308,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.6841025641025641,
+          "brier": 0.3158974349498749,
+          "ece": 0.3158974358974359,
+          "probability_mean": 0.0
+        },
+        "balanced_brier": 0.15907321544364095
+      },
+      "mechanics": {
+        "examples": 5000,
+        "position_accuracy": 0.9984,
+        "displacement_error_l1": 0.0016,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.9981829194427619,
+            "recall": 0.9969751966122202,
+            "f1": 0.9975786924939468,
+            "accuracy": 0.9984
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 0.5033962264150943,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 0.00800004055440415,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0,
+        "occupancy_iou_actual_nonempty": 0.6395833333333333,
+        "empty_union_cases": 3793,
+        "occupancy_false_positive_rate": 0.0017208338222065784,
+        "cross_component_consistency": 1.0,
+        "mechanics_source": "Shared canonical pure mechanics; perfect consistency/validity is rule-derived, not neural learning"
+      }
+    },
+    "constant": {
+      "events": {
+        "birth": {
+          "prevalence": 0.002248995983935743,
+          "positives": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9977510040160642,
+          "brier": 0.0022440077736973763,
+          "ece": 0.0002636799589173502,
+          "probability_mean": 0.002512675942853093
+        },
+        "removal": {
+          "prevalence": 0.3158974358974359,
+          "positives": 308,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.6841025641025641,
+          "brier": 0.21611586213111877,
+          "ece": 0.0030980994762518366,
+          "probability_mean": 0.31899553537368774
+        },
+        "balanced_brier": 0.10917993495240808
+      },
+      "mechanics": {
+        "examples": 5000,
+        "position_accuracy": 0.9984,
+        "displacement_error_l1": 0.0016,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.9981829194427619,
+            "recall": 0.9969751966122202,
+            "f1": 0.9975786924939468,
+            "accuracy": 0.9984
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 0.5033962264150943,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 0.00800004055440415,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0,
+        "occupancy_iou_actual_nonempty": 0.6395833333333333,
+        "empty_union_cases": 3793,
+        "occupancy_false_positive_rate": 0.0017208338222065784,
+        "cross_component_consistency": 1.0,
+        "mechanics_source": "Shared canonical pure mechanics; perfect consistency/validity is rule-derived, not neural learning"
+      }
+    },
+    "age_hazard": {
+      "events": {
+        "birth": {
+          "prevalence": 0.002248995983935743,
+          "positives": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9977510040160642,
+          "brier": 0.0022440077736973763,
+          "ece": 0.0002636799589173502,
+          "probability_mean": 0.002512675942853093
+        },
+        "removal": {
+          "prevalence": 0.3158974358974359,
+          "positives": 308,
+          "precision": 0.6419753086419753,
+          "recall": 0.6753246753246753,
+          "f1": 0.6582278481012659,
+          "accuracy": 0.7784615384615384,
+          "brier": 0.12790454924106598,
+          "ece": 0.015914510091145834,
+          "probability_mean": 0.3306055963039398
+        },
+        "balanced_brier": 0.06507427850738168
+      },
+      "mechanics": {
+        "examples": 5000,
+        "position_accuracy": 0.9986,
+        "displacement_error_l1": 0.0014,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.9993932038834952,
+            "recall": 0.9963702359346642,
+            "f1": 0.9978794304756134,
+            "accuracy": 0.9986
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 0.4932855863921218,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 0.007000040517449268,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0,
+        "occupancy_iou_actual_nonempty": 0.5404513888888888,
+        "empty_union_cases": 3954,
+        "occupancy_false_positive_rate": 0.0005587122799372008,
+        "cross_component_consistency": 1.0,
+        "mechanics_source": "Shared canonical pure mechanics; perfect consistency/validity is rule-derived, not neural learning"
+      }
+    }
+  },
+  "learned": [
+    {
+      "seed": 101,
+      "events": {
+        "birth": {
+          "prevalence": 0.002248995983935743,
+          "positives": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9977510040160642,
+          "brier": 0.0022439598105847836,
+          "ece": 0.0001431728713588423,
+          "probability_mean": 0.0023921688552945852
+        },
+        "removal": {
+          "prevalence": 0.3158974358974359,
+          "positives": 308,
+          "precision": 0.6419753086419753,
+          "recall": 0.6753246753246753,
+          "f1": 0.6582278481012659,
+          "accuracy": 0.7784615384615384,
+          "brier": 0.13071879744529724,
+          "ece": 0.05135874732182576,
+          "probability_mean": 0.3192852735519409
+        },
+        "balanced_brier": 0.06648137862794101
+      },
+      "mechanics": {
+        "examples": 5000,
+        "position_accuracy": 0.9986,
+        "displacement_error_l1": 0.0014,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.9993932038834952,
+            "recall": 0.9963702359346642,
+            "f1": 0.9978794304756134,
+            "accuracy": 0.9986
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 0.4932855863921218,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 0.007000040517449268,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0,
+        "occupancy_iou_actual_nonempty": 0.5404513888888888,
+        "empty_union_cases": 3954,
+        "occupancy_false_positive_rate": 0.0005587122799372008,
+        "cross_component_consistency": 1.0,
+        "mechanics_source": "Shared canonical pure mechanics; perfect consistency/validity is rule-derived, not neural learning"
+      },
+      "mean_inference_ms": 1.454646005295217,
+      "p95_inference_ms": 1.5144600067287683,
+      "learned_environment_gate": false,
+      "multistep_gate": true
+    },
+    {
+      "seed": 202,
+      "events": {
+        "birth": {
+          "prevalence": 0.002248995983935743,
+          "positives": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9977510040160642,
+          "brier": 0.002244005911052227,
+          "ece": 0.0002587437164412445,
+          "probability_mean": 0.0025077397003769875
+        },
+        "removal": {
+          "prevalence": 0.3158974358974359,
+          "positives": 308,
+          "precision": 0.9734513274336283,
+          "recall": 0.35714285714285715,
+          "f1": 0.5225653206650831,
+          "accuracy": 0.7938461538461539,
+          "brier": 0.12721353769302368,
+          "ece": 0.006709458673229586,
+          "probability_mean": 0.31655067205429077
+        },
+        "balanced_brier": 0.06472877180203795
+      },
+      "mechanics": {
+        "examples": 5000,
+        "position_accuracy": 0.9984,
+        "displacement_error_l1": 0.0016,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.9981829194427619,
+            "recall": 0.9969751966122202,
+            "f1": 0.9975786924939468,
+            "accuracy": 0.9984
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 0.5465020576131687,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 0.00800004055440415,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0,
+        "occupancy_iou_actual_nonempty": 0.6423611111111112,
+        "empty_union_cases": 3877,
+        "occupancy_false_positive_rate": 0.0011062503142756574,
+        "cross_component_consistency": 1.0,
+        "mechanics_source": "Shared canonical pure mechanics; perfect consistency/validity is rule-derived, not neural learning"
+      },
+      "mean_inference_ms": 1.5147240040823817,
+      "p95_inference_ms": 1.876385073410347,
+      "learned_environment_gate": false,
+      "multistep_gate": true
+    },
+    {
+      "seed": 303,
+      "events": {
+        "birth": {
+          "prevalence": 0.002248995983935743,
+          "positives": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9977510040160642,
+          "brier": 0.002244009869173169,
+          "ece": 0.0002645174507425732,
+          "probability_mean": 0.002513513434678316
+        },
+        "removal": {
+          "prevalence": 0.3158974358974359,
+          "positives": 308,
+          "precision": 0.9649122807017544,
+          "recall": 0.35714285714285715,
+          "f1": 0.5213270142180095,
+          "accuracy": 0.7928205128205128,
+          "brier": 0.12810055911540985,
+          "ece": 0.014912615544520882,
+          "probability_mean": 0.31034180521965027
+        },
+        "balanced_brier": 0.06517228449229151
+      },
+      "mechanics": {
+        "examples": 5000,
+        "position_accuracy": 0.9984,
+        "displacement_error_l1": 0.0016,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.9981829194427619,
+            "recall": 0.9969751966122202,
+            "f1": 0.9975786924939468,
+            "accuracy": 0.9984
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "dynamic_occupancy_iou": 0.5456790123456791,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 0.00800004055440415,
+        "invalid_predicted_position_rate": 0.0,
+        "collision_motion_inconsistency": 0.0,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0,
+        "occupancy_iou_actual_nonempty": 0.6418402777777779,
+        "empty_union_cases": 3877,
+        "occupancy_false_positive_rate": 0.0011062503142756574,
+        "cross_component_consistency": 1.0,
+        "mechanics_source": "Shared canonical pure mechanics; perfect consistency/validity is rule-derived, not neural learning"
+      },
+      "mean_inference_ms": 3.7597480101976544,
+      "p95_inference_ms": 7.56303503876552,
+      "learned_environment_gate": false,
+      "multistep_gate": true
+    }
+  ],
+  "old_model_matched_partial": [
+    {
+      "seed": 101,
+      "metrics": {
+        "examples": 5000,
+        "position_accuracy": 0.8596,
+        "displacement_error_l1": 0.1408,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.7312775330396476,
+            "recall": 0.5021173623714459,
+            "f1": 0.5954088952654233,
+            "accuracy": 0.7744
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 0.8888888888888888,
+            "recall": 0.06557377049180328,
+            "f1": 0.12213740458015268,
+            "accuracy": 0.977
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 0.9629629629629629,
+            "recall": 0.7722772277227723,
+            "f1": 0.8571428571428571,
+            "accuracy": 0.9948
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 0.9155518394648829,
+            "recall": 0.8997534921939194,
+            "f1": 0.9075839204309987,
+            "accuracy": 0.9554
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 0.9529411764705882,
+            "recall": 0.801980198019802,
+            "f1": 0.8709677419354839,
+            "accuracy": 0.9952
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 0.9647058823529412,
+            "recall": 0.8118811881188119,
+            "f1": 0.881720430107527,
+            "accuracy": 0.9956
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 0.22727272727272727,
+            "recall": 0.5,
+            "f1": 0.3125,
+            "accuracy": 0.956
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 1.5839509963989258,
+        "invalid_predicted_position_rate": 0.1234,
+        "collision_motion_inconsistency": 0.083,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0012
+      }
+    },
+    {
+      "seed": 202,
+      "metrics": {
+        "examples": 5000,
+        "position_accuracy": 0.8648,
+        "displacement_error_l1": 0.1352,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.75,
+            "recall": 0.52994555353902,
+            "f1": 0.6210563629918467,
+            "accuracy": 0.7862
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 1.0,
+            "recall": 0.02459016393442623,
+            "f1": 0.048,
+            "accuracy": 0.9762
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 0.9139784946236559,
+            "recall": 0.8415841584158416,
+            "f1": 0.8762886597938144,
+            "accuracy": 0.9952
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 0.9146644573322287,
+            "recall": 0.9071487263763353,
+            "f1": 0.9108910891089108,
+            "accuracy": 0.9568
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 0.9130434782608695,
+            "recall": 0.8316831683168316,
+            "f1": 0.8704663212435233,
+            "accuracy": 0.995
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 0.9222222222222223,
+            "recall": 0.8217821782178217,
+            "f1": 0.869109947643979,
+            "accuracy": 0.995
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 0.3333333333333333,
+            "recall": 0.13,
+            "f1": 0.18705035971223022,
+            "accuracy": 0.9774
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 1.5409629344940186,
+        "invalid_predicted_position_rate": 0.1204,
+        "collision_motion_inconsistency": 0.0868,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0008
+      }
+    },
+    {
+      "seed": 303,
+      "metrics": {
+        "examples": 5000,
+        "position_accuracy": 0.8756,
+        "displacement_error_l1": 0.1244,
+        "events": {
+          "collision": {
+            "prevalence": 0.3306,
+            "positives": 1653,
+            "precision": 0.6899563318777293,
+            "recall": 0.382335148215366,
+            "f1": 0.49202024133904243,
+            "accuracy": 0.739
+          },
+          "pickup": {
+            "prevalence": 0.0244,
+            "positives": 122,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "accuracy": 0.9756
+          },
+          "delivery": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 0.2871287128712871,
+            "f1": 0.4461538461538461,
+            "accuracy": 0.9856
+          },
+          "carrying": {
+            "prevalence": 0.2434,
+            "positives": 1217,
+            "precision": 0.9155518394648829,
+            "recall": 0.8997534921939194,
+            "f1": 0.9075839204309987,
+            "accuracy": 0.9554
+          },
+          "task_complete": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 0.32673267326732675,
+            "f1": 0.4925373134328358,
+            "accuracy": 0.9864
+          },
+          "terminated": {
+            "prevalence": 0.0202,
+            "positives": 101,
+            "precision": 1.0,
+            "recall": 0.3069306930693069,
+            "f1": 0.46969696969696967,
+            "accuracy": 0.986
+          },
+          "timeout": {
+            "prevalence": 0.02,
+            "positives": 100,
+            "precision": 0.28888888888888886,
+            "recall": 0.39,
+            "f1": 0.33191489361702126,
+            "accuracy": 0.9686
+          }
+        },
+        "dynamic_occupancy_iou": 0.0,
+        "dynamic_cell_prevalence": 0.00565,
+        "dynamic_occupancy_nonempty_frames": 960,
+        "reward_mae": 1.7201740741729736,
+        "invalid_predicted_position_rate": 0.1056,
+        "collision_motion_inconsistency": 0.0882,
+        "pickup_delivery_simultaneous_rate": 0.0,
+        "termination_progress_inconsistency": 0.0012
+      }
+    }
+  ],
+  "reconstruction": {
+    "examples": 5000,
+    "mismatches": 0,
+    "passed": true,
+    "scope": "Reference occupancy injected only for reconstruction correctness. Ordinary prediction/planning never receives future occupancy."
+  },
+  "multistep": {
+    "persistence": {
+      "1": {
+        "position": 1.0,
+        "occupancy_error": 0.0034722222222222225,
+        "occupancy_iou_nonempty": 0.6,
+        "occupancy_brier": 0.0034722222480922937,
+        "collision_error": 0.0,
+        "reward_error": 0.0,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "3": {
+        "position": 0.95,
+        "occupancy_error": 0.010416666666666666,
+        "occupancy_iou_nonempty": 0.1,
+        "occupancy_brier": 0.010416666744276881,
+        "collision_error": 0.025,
+        "reward_error": 0.3999999999999999,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "5": {
+        "position": 0.95,
+        "occupancy_error": 0.011805555555555555,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.011805555690079928,
+        "collision_error": 0.0,
+        "reward_error": 0.6499999999999999,
+        "task_progress_match": 0.975,
+        "termination_error": 0.025,
+        "premature_termination": 0.025,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "10": {
+        "position": 0.9,
+        "occupancy_error": 0.009027777777777777,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.009027777845039964,
+        "collision_error": 0.025,
+        "reward_error": 1.315,
+        "task_progress_match": 0.95,
+        "termination_error": 0.05,
+        "premature_termination": 0.05,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      }
+    },
+    "constant": {
+      "1": {
+        "position": 1.0,
+        "occupancy_error": 0.0034722222222222225,
+        "occupancy_iou_nonempty": 0.6,
+        "occupancy_brier": 0.0038465711768367328,
+        "collision_error": 0.0,
+        "reward_error": 0.0,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "3": {
+        "position": 0.95,
+        "occupancy_error": 0.010416666666666666,
+        "occupancy_iou_nonempty": 0.1,
+        "occupancy_brier": 0.007682291745004477,
+        "collision_error": 0.025,
+        "reward_error": 0.3999999999999999,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "5": {
+        "position": 0.95,
+        "occupancy_error": 0.011805555555555555,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.007486979159148177,
+        "collision_error": 0.0,
+        "reward_error": 0.6499999999999999,
+        "task_progress_match": 0.975,
+        "termination_error": 0.025,
+        "premature_termination": 0.025,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "10": {
+        "position": 0.9,
+        "occupancy_error": 0.009027777777777777,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.004673936584185867,
+        "collision_error": 0.025,
+        "reward_error": 1.315,
+        "task_progress_match": 0.95,
+        "termination_error": 0.05,
+        "premature_termination": 0.05,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      }
+    },
+    "age_hazard": {
+      "1": {
+        "position": 1.0,
+        "occupancy_error": 0.0034722222222222225,
+        "occupancy_iou_nonempty": 0.6,
+        "occupancy_brier": 0.003615993923813221,
+        "collision_error": 0.0,
+        "reward_error": 0.0,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "3": {
+        "position": 0.95,
+        "occupancy_error": 0.006944444444444445,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.007112630263873143,
+        "collision_error": 0.025,
+        "reward_error": 0.3999999999999999,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "5": {
+        "position": 0.95,
+        "occupancy_error": 0.006944444444444445,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.007402886239651707,
+        "collision_error": 0.0,
+        "reward_error": 0.6499999999999999,
+        "task_progress_match": 0.975,
+        "termination_error": 0.025,
+        "premature_termination": 0.025,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "10": {
+        "position": 0.9,
+        "occupancy_error": 0.004166666666666667,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.004616970469942317,
+        "collision_error": 0.025,
+        "reward_error": 1.315,
+        "task_progress_match": 0.95,
+        "termination_error": 0.05,
+        "premature_termination": 0.05,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      }
+    },
+    "learned_101": {
+      "1": {
+        "position": 1.0,
+        "occupancy_error": 0.0034722222222222225,
+        "occupancy_iou_nonempty": 0.6,
+        "occupancy_brier": 0.003518337689274631,
+        "collision_error": 0.0,
+        "reward_error": 0.0,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "3": {
+        "position": 0.95,
+        "occupancy_error": 0.006944444444444445,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.007153320349243586,
+        "collision_error": 0.025,
+        "reward_error": 0.3999999999999999,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "5": {
+        "position": 0.95,
+        "occupancy_error": 0.006944444444444445,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.007378472182062978,
+        "collision_error": 0.0,
+        "reward_error": 0.6499999999999999,
+        "task_progress_match": 0.975,
+        "termination_error": 0.025,
+        "premature_termination": 0.025,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "10": {
+        "position": 0.9,
+        "occupancy_error": 0.004166666666666667,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.004600694442706299,
+        "collision_error": 0.025,
+        "reward_error": 1.315,
+        "task_progress_match": 0.95,
+        "termination_error": 0.05,
+        "premature_termination": 0.05,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      }
+    },
+    "learned_202": {
+      "1": {
+        "position": 1.0,
+        "occupancy_error": 0.0034722222222222225,
+        "occupancy_iou_nonempty": 0.6,
+        "occupancy_brier": 0.0035237630172559875,
+        "collision_error": 0.0,
+        "reward_error": 0.0,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "3": {
+        "position": 0.95,
+        "occupancy_error": 0.0076388888888888895,
+        "occupancy_iou_nonempty": 0.1,
+        "occupancy_brier": 0.00675184458050353,
+        "collision_error": 0.025,
+        "reward_error": 0.3999999999999999,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "5": {
+        "position": 0.95,
+        "occupancy_error": 0.006944444444444445,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.0072401258397803755,
+        "collision_error": 0.0,
+        "reward_error": 0.6499999999999999,
+        "task_progress_match": 0.975,
+        "termination_error": 0.025,
+        "premature_termination": 0.025,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "10": {
+        "position": 0.9,
+        "occupancy_error": 0.004166666666666667,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.004386393176901038,
+        "collision_error": 0.025,
+        "reward_error": 1.315,
+        "task_progress_match": 0.95,
+        "termination_error": 0.05,
+        "premature_termination": 0.05,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      }
+    },
+    "learned_303": {
+      "1": {
+        "position": 1.0,
+        "occupancy_error": 0.0034722222222222225,
+        "occupancy_iou_nonempty": 0.6,
+        "occupancy_brier": 0.0033067490976463887,
+        "collision_error": 0.0,
+        "reward_error": 0.0,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "3": {
+        "position": 0.95,
+        "occupancy_error": 0.0076388888888888895,
+        "occupancy_iou_nonempty": 0.1,
+        "occupancy_brier": 0.007272677993569232,
+        "collision_error": 0.025,
+        "reward_error": 0.3999999999999999,
+        "task_progress_match": 1.0,
+        "termination_error": 0.0,
+        "premature_termination": 0.0,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "5": {
+        "position": 0.95,
+        "occupancy_error": 0.006944444444444445,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.007389322959716083,
+        "collision_error": 0.0,
+        "reward_error": 0.6499999999999999,
+        "task_progress_match": 0.975,
+        "termination_error": 0.025,
+        "premature_termination": 0.025,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      },
+      "10": {
+        "position": 0.9,
+        "occupancy_error": 0.004166666666666667,
+        "occupancy_iou_nonempty": 0.0,
+        "occupancy_brier": 0.004619683208875358,
+        "collision_error": 0.025,
+        "reward_error": 1.315,
+        "task_progress_match": 0.95,
+        "termination_error": 0.05,
+        "premature_termination": 0.05,
+        "missed_termination": 0.0,
+        "invalid": 0.0
+      }
+    }
+  },
+  "learned_environment_accepted": false,
+  "learned_mpc_permitted": false,
+  "interpretation": "Known mechanics and consistency are rule-derived. Independent random future births have no observable location/timing signal; calibrated probability is the objective. Occupancy age carries removal information; age-hazard baseline is a strong public-data comparator.",
+  "old_phase3a_status": "FAILED; preserved. Previously inspected results are not untouched confirmation."
+}

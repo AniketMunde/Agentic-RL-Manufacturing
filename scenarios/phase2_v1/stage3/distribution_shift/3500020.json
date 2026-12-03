@@ -1,0 +1,62 @@
+{
+  "scenario_id": "phase2-s3-distribution_shift-3500020",
+  "grid_shape": [
+    7,
+    7
+  ],
+  "initial_robot": [
+    0,
+    6
+  ],
+  "static_obstacles": [
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        4,
+        1
+      ],
+      "dropoff": [
+        5,
+        1
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 60,
+  "seed": 3500020,
+  "dynamic_events": [],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "phase2-s3-distribution_shift-3500020",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

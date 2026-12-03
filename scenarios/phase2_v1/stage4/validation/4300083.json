@@ -1,0 +1,155 @@
+{
+  "scenario_id": "phase2-s4-validation-4300083",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    3,
+    0
+  ],
+  "static_obstacles": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        1,
+        0
+      ],
+      "dropoff": [
+        0,
+        0
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 80,
+  "seed": 4300083,
+  "dynamic_events": [
+    {
+      "step": 12,
+      "cell": [
+        2,
+        5
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 16,
+      "cell": [
+        1,
+        2
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 23,
+      "cell": [
+        4,
+        0
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 28,
+      "cell": [
+        5,
+        3
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 35,
+      "cell": [
+        3,
+        5
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 39,
+      "cell": [
+        2,
+        0
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 42,
+      "cell": [
+        0,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 45,
+      "cell": [
+        3,
+        0
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 49,
+      "cell": [
+        0,
+        4
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 64,
+      "cell": [
+        3,
+        5
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 79,
+      "cell": [
+        3,
+        1
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 80,
+      "cell": [
+        0,
+        4
+      ],
+      "lifetime": 3
+    }
+  ],
+  "observation_mode": "full",
+  "role": "validation",
+  "mission_id": "phase2-s4-validation-4300083",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

@@ -1,0 +1,58 @@
+{
+  "scenario_id": "phase2d-s3-id-7300155",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    1,
+    0
+  ],
+  "static_obstacles": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        3,
+        0
+      ],
+      "dropoff": [
+        1,
+        2
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 60,
+  "seed": 7300155,
+  "dynamic_events": [],
+  "observation_mode": "full",
+  "role": "validation",
+  "mission_id": "phase2d-s3-id-7300155",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

@@ -1,0 +1,167 @@
+{
+  "scenario_id": "final_test-v2-3004",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    3,
+    2
+  ],
+  "static_obstacles": [
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        8,
+        1
+      ],
+      "dropoff": [
+        5,
+        3
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        3,
+        6
+      ],
+      "dropoff": [
+        2,
+        9
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        4,
+        8
+      ],
+      "dropoff": [
+        5,
+        3
+      ],
+      "priority": 1,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 3004,
+  "dynamic_events": [
+    {
+      "step": 76,
+      "cell": [
+        5,
+        3
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 83,
+      "cell": [
+        3,
+        3
+      ],
+      "lifetime": 6
+    },
+    {
+      "step": 112,
+      "cell": [
+        8,
+        9
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 121,
+      "cell": [
+        9,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 142,
+      "cell": [
+        9,
+        9
+      ],
+      "lifetime": 5
+    }
+  ],
+  "observation_mode": "full",
+  "role": "final_test",
+  "mission_id": "final_test-3004",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

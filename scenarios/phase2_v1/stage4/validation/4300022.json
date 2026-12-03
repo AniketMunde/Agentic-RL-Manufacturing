@@ -1,0 +1,139 @@
+{
+  "scenario_id": "phase2-s4-validation-4300022",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    2,
+    1
+  ],
+  "static_obstacles": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      2
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        4,
+        1
+      ],
+      "dropoff": [
+        5,
+        4
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 80,
+  "seed": 4300022,
+  "dynamic_events": [
+    {
+      "step": 1,
+      "cell": [
+        3,
+        2
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 9,
+      "cell": [
+        3,
+        3
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 14,
+      "cell": [
+        0,
+        3
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 16,
+      "cell": [
+        0,
+        5
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 25,
+      "cell": [
+        4,
+        1
+      ],
+      "lifetime": 5
+    },
+    {
+      "step": 40,
+      "cell": [
+        4,
+        1
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 46,
+      "cell": [
+        0,
+        0
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 51,
+      "cell": [
+        2,
+        1
+      ],
+      "lifetime": 4
+    },
+    {
+      "step": 53,
+      "cell": [
+        0,
+        4
+      ],
+      "lifetime": 3
+    },
+    {
+      "step": 65,
+      "cell": [
+        3,
+        4
+      ],
+      "lifetime": 3
+    }
+  ],
+  "observation_mode": "full",
+  "role": "validation",
+  "mission_id": "phase2-s4-validation-4300022",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

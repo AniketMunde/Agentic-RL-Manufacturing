@@ -1,0 +1,2947 @@
+{
+  "complete": true,
+  "summaries": {
+    "astar": {
+      "missions": 84,
+      "success_rate": 1.0,
+      "completion_rate": 1.0,
+      "pickups_mean": 1.1428571428571428,
+      "deliveries_mean": 1.1428571428571428,
+      "mean_collisions": 0.047619047619047616,
+      "collision_rate": 0.0027567195037904893,
+      "timeout_rate": 0.0,
+      "external_reward": 10.605952380952383,
+      "mean_steps": 17.273809523809526,
+      "mean_waiting_actions": 1.1904761904761905,
+      "path_efficiency_success_only": 0.9361671404041155,
+      "latency_median_ms": 0.0619000056758523,
+      "latency_p95_ms": 0.10569998994469643,
+      "latency_max_ms": 0.3988000098615885,
+      "planning_calls": 0,
+      "imagined_transitions": 0,
+      "environmental_prediction_calls": 0
+    },
+    "greedy": {
+      "missions": 84,
+      "success_rate": 0.3333333333333333,
+      "completion_rate": 0.3333333333333333,
+      "pickups_mean": 0.5238095238095238,
+      "deliveries_mean": 0.3333333333333333,
+      "mean_collisions": 36.92857142857143,
+      "collision_rate": 0.9166666666666666,
+      "timeout_rate": 0.6666666666666666,
+      "external_reward": -184.81428571428575,
+      "mean_steps": 40.285714285714285,
+      "mean_waiting_actions": 0.0,
+      "path_efficiency_success_only": 0.9738095238095238,
+      "latency_median_ms": 0.06340001709759235,
+      "latency_p95_ms": 0.10225496371276674,
+      "latency_max_ms": 0.40499994065612555,
+      "planning_calls": 0,
+      "imagined_transitions": 0,
+      "environmental_prediction_calls": 0
+    },
+    "deterministic_mpc": {
+      "missions": 84,
+      "success_rate": 1.0,
+      "completion_rate": 1.0,
+      "pickups_mean": 1.1428571428571428,
+      "deliveries_mean": 1.1428571428571428,
+      "mean_collisions": 0.10714285714285714,
+      "collision_rate": 0.006258692628650904,
+      "timeout_rate": 0.0,
+      "external_reward": 10.323809523809526,
+      "mean_steps": 17.11904761904762,
+      "mean_waiting_actions": 0.0,
+      "path_efficiency_success_only": 0.942627886518669,
+      "latency_median_ms": 1.5659500495530665,
+      "latency_p95_ms": 2.094479999504983,
+      "latency_max_ms": 52.344399970024824,
+      "planning_calls": 1438,
+      "imagined_transitions": 222890,
+      "environmental_prediction_calls": 0
+    },
+    "risk_neutral_mpc": {
+      "missions": 84,
+      "success_rate": 1.0,
+      "completion_rate": 1.0,
+      "pickups_mean": 1.1428571428571428,
+      "deliveries_mean": 1.1428571428571428,
+      "mean_collisions": 0.14285714285714285,
+      "collision_rate": 0.007910349373764008,
+      "timeout_rate": 0.0,
+      "external_reward": 10.05119047619048,
+      "mean_steps": 18.05952380952381,
+      "mean_waiting_actions": 0.23809523809523808,
+      "path_efficiency_success_only": 0.9127156860377953,
+      "latency_median_ms": 26.699600042775273,
+      "latency_p95_ms": 34.39785996451974,
+      "latency_max_ms": 86.39000006951392,
+      "planning_calls": 1517,
+      "imagined_transitions": 3762160,
+      "environmental_prediction_calls": 72816
+    },
+    "risk_aware_mpc": {
+      "missions": 84,
+      "success_rate": 1.0,
+      "completion_rate": 1.0,
+      "pickups_mean": 1.1428571428571428,
+      "deliveries_mean": 1.1428571428571428,
+      "mean_collisions": 0.14285714285714285,
+      "collision_rate": 0.007848266841072597,
+      "timeout_rate": 0.0,
+      "external_reward": 10.036904761904761,
+      "mean_steps": 18.202380952380953,
+      "mean_waiting_actions": 0.19047619047619047,
+      "path_efficiency_success_only": 0.907670156854335,
+      "latency_median_ms": 26.52840001974255,
+      "latency_p95_ms": 34.215599996969104,
+      "latency_max_ms": 81.06570004019886,
+      "planning_calls": 1529,
+      "imagined_transitions": 3791920,
+      "environmental_prediction_calls": 73392
+    }
+  },
+  "conditions": {
+    "primary": {
+      "astar": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.012500000000001,
+        "mean_steps": 9.875,
+        "mean_waiting_actions": 0.4166666666666667,
+        "path_efficiency_success_only": 0.9743055555555555,
+        "latency_median_ms": 0.05774997407570481,
+        "latency_p95_ms": 0.10338003630749881,
+        "latency_max_ms": 0.188400037586689,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "greedy": {
+        "missions": 24,
+        "success_rate": 0.5416666666666666,
+        "completion_rate": 0.5416666666666666,
+        "pickups_mean": 0.75,
+        "deliveries_mean": 0.5416666666666666,
+        "mean_collisions": 16.833333333333332,
+        "collision_rate": 0.7579737335834896,
+        "timeout_rate": 0.4583333333333333,
+        "external_reward": -80.22083333333329,
+        "mean_steps": 22.208333333333332,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.06440002471208572,
+        "latency_p95_ms": 0.10145995765924452,
+        "latency_max_ms": 0.3961999900639057,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "deterministic_mpc": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.045833333333334,
+        "mean_steps": 9.541666666666666,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9963768115942028,
+        "latency_median_ms": 1.4479999663308263,
+        "latency_p95_ms": 1.8847799627110362,
+        "latency_max_ms": 2.295800019055605,
+        "planning_calls": 229,
+        "imagined_transitions": 35495,
+        "environmental_prediction_calls": 0
+      },
+      "risk_neutral_mpc": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.012500000000001,
+        "mean_steps": 9.875,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.970138888888889,
+        "latency_median_ms": 25.469299987889826,
+        "latency_p95_ms": 27.241499978117645,
+        "latency_max_ms": 34.454000066034496,
+        "planning_calls": 237,
+        "imagined_transitions": 587760,
+        "environmental_prediction_calls": 11376
+      },
+      "risk_aware_mpc": {
+        "missions": 24,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 10.004166666666668,
+        "mean_steps": 9.958333333333334,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9625631313131313,
+        "latency_median_ms": 25.33229999244213,
+        "latency_p95_ms": 26.99965998763218,
+        "latency_max_ms": 71.30420010071248,
+        "planning_calls": 239,
+        "imagined_transitions": 592720,
+        "environmental_prediction_calls": 11472
+      }
+    },
+    "static": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.9,
+        "mean_steps": 11.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.058999983593821526,
+        "latency_p95_ms": 0.10116001940332348,
+        "latency_max_ms": 0.17799995839595795,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.25,
+        "completion_rate": 0.25,
+        "pickups_mean": 0.75,
+        "deliveries_mean": 0.25,
+        "mean_collisions": 27.083333333333332,
+        "collision_rate": 0.8689839572192514,
+        "timeout_rate": 0.75,
+        "external_reward": -135.28333333333325,
+        "mean_steps": 31.166666666666668,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.06324995774775743,
+        "latency_p95_ms": 0.10118495556525875,
+        "latency_max_ms": 0.40499994065612555,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.9,
+        "mean_steps": 11.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 1.4325000229291618,
+        "latency_p95_ms": 1.8855299858842045,
+        "latency_max_ms": 2.078199991956353,
+        "planning_calls": 132,
+        "imagined_transitions": 20460,
+        "environmental_prediction_calls": 0
+      },
+      "risk_neutral_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.816666666666668,
+        "mean_steps": 11.833333333333334,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.957272764178135,
+        "latency_median_ms": 25.443950027693063,
+        "latency_p95_ms": 27.62378001352772,
+        "latency_max_ms": 78.32690002396703,
+        "planning_calls": 142,
+        "imagined_transitions": 352160,
+        "environmental_prediction_calls": 6816
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.816666666666668,
+        "mean_steps": 11.833333333333334,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.957272764178135,
+        "latency_median_ms": 25.259600020945072,
+        "latency_p95_ms": 27.105550037231296,
+        "latency_max_ms": 30.470199999399483,
+        "planning_calls": 142,
+        "imagined_transitions": 352160,
+        "environmental_prediction_calls": 6816
+      }
+    },
+    "narrow": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.891666666666667,
+        "mean_steps": 11.083333333333334,
+        "mean_waiting_actions": 0.16666666666666666,
+        "path_efficiency_success_only": 0.9777777777777779,
+        "latency_median_ms": 0.0619000056758523,
+        "latency_p95_ms": 0.1220099977217614,
+        "latency_max_ms": 0.1922000665217638,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.08333333333333333,
+        "completion_rate": 0.08333333333333333,
+        "pickups_mean": 0.3333333333333333,
+        "deliveries_mean": 0.08333333333333333,
+        "mean_collisions": 54.25,
+        "collision_rate": 0.9789473684210527,
+        "timeout_rate": 0.9166666666666666,
+        "external_reward": -275.625,
+        "mean_steps": 55.416666666666664,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 1.0,
+        "latency_median_ms": 0.06430002395063639,
+        "latency_p95_ms": 0.10293999221175908,
+        "latency_max_ms": 0.30860002152621746,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.891666666666667,
+        "mean_steps": 11.083333333333334,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9777777777777779,
+        "latency_median_ms": 1.5938000287860632,
+        "latency_p95_ms": 2.164259925484657,
+        "latency_max_ms": 50.336800049990416,
+        "planning_calls": 133,
+        "imagined_transitions": 20615,
+        "environmental_prediction_calls": 0
+      },
+      "risk_neutral_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.791666666666666,
+        "mean_steps": 12.083333333333334,
+        "mean_waiting_actions": 0.16666666666666666,
+        "path_efficiency_success_only": 0.910096677559913,
+        "latency_median_ms": 27.385400026105344,
+        "latency_p95_ms": 29.424880002625287,
+        "latency_max_ms": 30.911800102330744,
+        "planning_calls": 145,
+        "imagined_transitions": 359600,
+        "environmental_prediction_calls": 6960
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.0,
+        "collision_rate": 0.0,
+        "timeout_rate": 0.0,
+        "external_reward": 9.775,
+        "mean_steps": 12.25,
+        "mean_waiting_actions": 0.16666666666666666,
+        "path_efficiency_success_only": 0.8989855664488019,
+        "latency_median_ms": 27.53849991131574,
+        "latency_p95_ms": 29.91100004874169,
+        "latency_max_ms": 75.14900004025549,
+        "planning_calls": 147,
+        "imagined_transitions": 364560,
+        "environmental_prediction_calls": 7056
+      }
+    },
+    "temporary_blockage": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.16666666666666666,
+        "collision_rate": 0.013986013986013986,
+        "timeout_rate": 0.0,
+        "external_reward": 8.975000000000001,
+        "mean_steps": 11.916666666666666,
+        "mean_waiting_actions": 2.3333333333333335,
+        "path_efficiency_success_only": 0.8347811524894858,
+        "latency_median_ms": 0.06059999577701092,
+        "latency_p95_ms": 0.1145799877122044,
+        "latency_max_ms": 0.18930004443973303,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.5,
+        "completion_rate": 0.5,
+        "pickups_mean": 0.5833333333333334,
+        "deliveries_mean": 0.5,
+        "mean_collisions": 29.583333333333332,
+        "collision_rate": 0.8964646464646465,
+        "timeout_rate": 0.5,
+        "external_reward": -145.63333333333333,
+        "mean_steps": 33.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9444444444444443,
+        "latency_median_ms": 0.06230000872164965,
+        "latency_p95_ms": 0.0994250294752419,
+        "latency_max_ms": 0.24960003793239594,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.16666666666666666,
+        "collision_rate": 0.013422818791946308,
+        "timeout_rate": 0.0,
+        "external_reward": 8.925,
+        "mean_steps": 12.416666666666666,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.814907949337297,
+        "latency_median_ms": 1.479000085964799,
+        "latency_p95_ms": 1.8672200152650473,
+        "latency_max_ms": 2.564700087532401,
+        "planning_calls": 149,
+        "imagined_transitions": 23095,
+        "environmental_prediction_calls": 0
+      },
+      "risk_neutral_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.25,
+        "collision_rate": 0.02112676056338028,
+        "timeout_rate": 0.0,
+        "external_reward": 8.566666666666668,
+        "mean_steps": 11.833333333333334,
+        "mean_waiting_actions": 0.5,
+        "path_efficiency_success_only": 0.8409493284493285,
+        "latency_median_ms": 25.530499988235533,
+        "latency_p95_ms": 27.111064922064543,
+        "latency_max_ms": 34.01639999356121,
+        "planning_calls": 142,
+        "imagined_transitions": 352160,
+        "environmental_prediction_calls": 6816
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.25,
+        "collision_rate": 0.02112676056338028,
+        "timeout_rate": 0.0,
+        "external_reward": 8.566666666666668,
+        "mean_steps": 11.833333333333334,
+        "mean_waiting_actions": 0.5,
+        "path_efficiency_success_only": 0.8409493284493285,
+        "latency_median_ms": 25.529249978717417,
+        "latency_p95_ms": 27.422084927093234,
+        "latency_max_ms": 81.06570004019886,
+        "planning_calls": 142,
+        "imagined_transitions": 352160,
+        "environmental_prediction_calls": 6816
+      }
+    },
+    "high_activity": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.006622516556291391,
+        "timeout_rate": 0.0,
+        "external_reward": 9.325000000000001,
+        "mean_steps": 12.583333333333334,
+        "mean_waiting_actions": 1.3333333333333333,
+        "path_efficiency_success_only": 0.8593429038281979,
+        "latency_median_ms": 0.06180000491440296,
+        "latency_p95_ms": 0.10445998050272466,
+        "latency_max_ms": 0.3988000098615885,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.4166666666666667,
+        "completion_rate": 0.4166666666666667,
+        "pickups_mean": 0.5,
+        "deliveries_mean": 0.4166666666666667,
+        "mean_collisions": 33.916666666666664,
+        "collision_rate": 0.8925438596491229,
+        "timeout_rate": 0.5833333333333334,
+        "external_reward": -168.71666666666664,
+        "mean_steps": 38.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9199999999999999,
+        "latency_median_ms": 0.06720004603266716,
+        "latency_p95_ms": 0.10347506031394005,
+        "latency_max_ms": 0.3972999984398484,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.25,
+        "collision_rate": 0.019867549668874173,
+        "timeout_rate": 0.0,
+        "external_reward": 8.491666666666667,
+        "mean_steps": 12.583333333333334,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.8609898589065255,
+        "latency_median_ms": 1.4986000023782253,
+        "latency_p95_ms": 2.032749995123595,
+        "latency_max_ms": 52.344399970024824,
+        "planning_calls": 151,
+        "imagined_transitions": 23405,
+        "environmental_prediction_calls": 0
+      },
+      "risk_neutral_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.5,
+        "collision_rate": 0.04081632653061224,
+        "timeout_rate": 0.0,
+        "external_reward": 7.275000000000001,
+        "mean_steps": 12.25,
+        "mean_waiting_actions": 0.4166666666666667,
+        "path_efficiency_success_only": 0.8711530748663102,
+        "latency_median_ms": 25.98099992610514,
+        "latency_p95_ms": 28.14910999732092,
+        "latency_max_ms": 32.785399933345616,
+        "planning_calls": 147,
+        "imagined_transitions": 364560,
+        "environmental_prediction_calls": 7056
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 1.0,
+        "deliveries_mean": 1.0,
+        "mean_collisions": 0.5,
+        "collision_rate": 0.04081632653061224,
+        "timeout_rate": 0.0,
+        "external_reward": 7.275000000000001,
+        "mean_steps": 12.25,
+        "mean_waiting_actions": 0.4166666666666667,
+        "path_efficiency_success_only": 0.8711530748663102,
+        "latency_median_ms": 26.038200012408197,
+        "latency_p95_ms": 27.669720037374645,
+        "latency_max_ms": 29.629800003021955,
+        "planning_calls": 147,
+        "imagined_transitions": 364560,
+        "environmental_prediction_calls": 7056
+      }
+    },
+    "long_multitask": {
+      "astar": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 2.0,
+        "deliveries_mean": 2.0,
+        "mean_collisions": 0.08333333333333333,
+        "collision_rate": 0.0015267175572519084,
+        "timeout_rate": 0.0,
+        "external_reward": 16.12500000000001,
+        "mean_steps": 54.583333333333336,
+        "mean_waiting_actions": 3.6666666666666665,
+        "path_efficiency_success_only": 0.932657037622236,
+        "latency_median_ms": 0.06419990677386522,
+        "latency_p95_ms": 0.1034399727359414,
+        "latency_max_ms": 0.22130005527287722,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "greedy": {
+        "missions": 12,
+        "success_rate": 0.0,
+        "completion_rate": 0.0,
+        "pickups_mean": 0.0,
+        "deliveries_mean": 0.0,
+        "mean_collisions": 80.0,
+        "collision_rate": 1.0,
+        "timeout_rate": 1.0,
+        "external_reward": -408.00000000000045,
+        "mean_steps": 80.0,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": null,
+        "latency_median_ms": 0.0567000824958086,
+        "latency_p95_ms": 0.10171495960094033,
+        "latency_max_ms": 0.3206999972462654,
+        "planning_calls": 0,
+        "imagined_transitions": 0,
+        "environmental_prediction_calls": 0
+      },
+      "deterministic_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 2.0,
+        "deliveries_mean": 2.0,
+        "mean_collisions": 0.3333333333333333,
+        "collision_rate": 0.006211180124223602,
+        "timeout_rate": 0.0,
+        "external_reward": 14.966666666666676,
+        "mean_steps": 53.666666666666664,
+        "mean_waiting_actions": 0.0,
+        "path_efficiency_success_only": 0.9519659964206758,
+        "latency_median_ms": 1.7253999831154943,
+        "latency_p95_ms": 2.1641699655447155,
+        "latency_max_ms": 51.01159994956106,
+        "planning_calls": 644,
+        "imagined_transitions": 99820,
+        "environmental_prediction_calls": 0
+      },
+      "risk_neutral_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 2.0,
+        "deliveries_mean": 2.0,
+        "mean_collisions": 0.25,
+        "collision_rate": 0.004261363636363636,
+        "timeout_rate": 0.0,
+        "external_reward": 14.88333333333334,
+        "mean_steps": 58.666666666666664,
+        "mean_waiting_actions": 0.5833333333333334,
+        "path_efficiency_success_only": 0.8692601794331033,
+        "latency_median_ms": 30.72315000463277,
+        "latency_p95_ms": 35.12385998037644,
+        "latency_max_ms": 86.39000006951392,
+        "planning_calls": 704,
+        "imagined_transitions": 1745920,
+        "environmental_prediction_calls": 33792
+      },
+      "risk_aware_mpc": {
+        "missions": 12,
+        "success_rate": 1.0,
+        "completion_rate": 1.0,
+        "pickups_mean": 2.0,
+        "deliveries_mean": 2.0,
+        "mean_collisions": 0.25,
+        "collision_rate": 0.004213483146067416,
+        "timeout_rate": 0.0,
+        "external_reward": 14.816666666666672,
+        "mean_steps": 59.333333333333336,
+        "mean_waiting_actions": 0.25,
+        "path_efficiency_success_only": 0.860204101411508,
+        "latency_median_ms": 30.674699984956533,
+        "latency_p95_ms": 34.70182998571545,
+        "latency_max_ms": 53.8813000312075,
+        "planning_calls": 712,
+        "imagined_transitions": 1765760,
+        "environmental_prediction_calls": 34176
+      }
+    }
+  },
+  "paired_aware_vs_astar": {
+    "primary": {
+      "pairs": 24,
+      "left": "risk_aware_mpc",
+      "right": "astar",
+      "success": {
+        "mean_difference": 0.0,
+        "paired_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "collisions": {
+        "mean_difference": 0.0,
+        "paired_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "reward": {
+        "mean_difference": -0.008333333333333156,
+        "paired_bootstrap95": [
+          -0.04999999999999997,
+          0.041666666666666886
+        ]
+      },
+      "steps": {
+        "mean_difference": 0.08333333333333333,
+        "paired_bootstrap95": [
+          -0.4166666666666667,
+          0.5833333333333334
+        ]
+      }
+    },
+    "all": {
+      "pairs": 84,
+      "left": "risk_aware_mpc",
+      "right": "astar",
+      "success": {
+        "mean_difference": 0.0,
+        "paired_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "collisions": {
+        "mean_difference": 0.09523809523809523,
+        "paired_bootstrap95": [
+          0.011904761904761904,
+          0.20238095238095238
+        ]
+      },
+      "reward": {
+        "mean_difference": -0.5690476190476191,
+        "paired_bootstrap95": [
+          -1.1013690476190479,
+          -0.15119047619047604
+        ]
+      },
+      "steps": {
+        "mean_difference": 0.9285714285714286,
+        "paired_bootstrap95": [
+          0.40476190476190477,
+          1.4880952380952381
+        ]
+      }
+    }
+  },
+  "paired_aware_vs_neutral_primary": {
+    "pairs": 24,
+    "left": "risk_aware_mpc",
+    "right": "risk_neutral_mpc",
+    "success": {
+      "mean_difference": 0.0,
+      "paired_bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    "collisions": {
+      "mean_difference": 0.0,
+      "paired_bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    "reward": {
+      "mean_difference": -0.008333333333333304,
+      "paired_bootstrap95": [
+        -0.02499999999999991,
+        0.0
+      ]
+    },
+    "steps": {
+      "mean_difference": 0.08333333333333333,
+      "paired_bootstrap95": [
+        0.0,
+        0.25
+      ]
+    }
+  },
+  "risk_calibration": {
+    "risk_neutral_mpc": {
+      "decisions": 1517,
+      "mean_predicted_first_action_risk": 0.0006591957811470006,
+      "observed_first_action_collision_rate": 0.007910349373764008,
+      "brier": 0.007951549110085696,
+      "scope": "First-action probabilities versus actual executed first actions; horizon-any risk is not falsely scored against replanned future actions."
+    },
+    "risk_aware_mpc": {
+      "decisions": 1529,
+      "mean_predicted_first_action_risk": 0.0006540222367560497,
+      "observed_first_action_collision_rate": 0.007848266841072597,
+      "brier": 0.007889143230869849,
+      "scope": "First-action probabilities versus actual executed first actions; horizon-any risk is not falsely scored against replanned future actions."
+    }
+  },
+  "decision_value_accepted": false,
+  "policy_independent_events_verified": true,
+  "resources": {
+    "status": "complete",
+    "actual_transitions": 9319,
+    "wall_seconds": 96.26430049992632,
+    "completed": [
+      {
+        "index": 0,
+        "controller": "astar",
+        "steps": 11
+      },
+      {
+        "index": 0,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 0,
+        "controller": "deterministic_mpc",
+        "steps": 11
+      },
+      {
+        "index": 0,
+        "controller": "risk_neutral_mpc",
+        "steps": 11
+      },
+      {
+        "index": 0,
+        "controller": "risk_aware_mpc",
+        "steps": 11
+      },
+      {
+        "index": 1,
+        "controller": "astar",
+        "steps": 7
+      },
+      {
+        "index": 1,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 1,
+        "controller": "deterministic_mpc",
+        "steps": 7
+      },
+      {
+        "index": 1,
+        "controller": "risk_neutral_mpc",
+        "steps": 7
+      },
+      {
+        "index": 1,
+        "controller": "risk_aware_mpc",
+        "steps": 7
+      },
+      {
+        "index": 2,
+        "controller": "astar",
+        "steps": 5
+      },
+      {
+        "index": 2,
+        "controller": "greedy",
+        "steps": 5
+      },
+      {
+        "index": 2,
+        "controller": "deterministic_mpc",
+        "steps": 5
+      },
+      {
+        "index": 2,
+        "controller": "risk_neutral_mpc",
+        "steps": 5
+      },
+      {
+        "index": 2,
+        "controller": "risk_aware_mpc",
+        "steps": 5
+      },
+      {
+        "index": 3,
+        "controller": "astar",
+        "steps": 8
+      },
+      {
+        "index": 3,
+        "controller": "greedy",
+        "steps": 8
+      },
+      {
+        "index": 3,
+        "controller": "deterministic_mpc",
+        "steps": 8
+      },
+      {
+        "index": 3,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 3,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 4,
+        "controller": "astar",
+        "steps": 9
+      },
+      {
+        "index": 4,
+        "controller": "greedy",
+        "steps": 9
+      },
+      {
+        "index": 4,
+        "controller": "deterministic_mpc",
+        "steps": 9
+      },
+      {
+        "index": 4,
+        "controller": "risk_neutral_mpc",
+        "steps": 9
+      },
+      {
+        "index": 4,
+        "controller": "risk_aware_mpc",
+        "steps": 9
+      },
+      {
+        "index": 5,
+        "controller": "astar",
+        "steps": 10
+      },
+      {
+        "index": 5,
+        "controller": "greedy",
+        "steps": 8
+      },
+      {
+        "index": 5,
+        "controller": "deterministic_mpc",
+        "steps": 8
+      },
+      {
+        "index": 5,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 5,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 6,
+        "controller": "astar",
+        "steps": 6
+      },
+      {
+        "index": 6,
+        "controller": "greedy",
+        "steps": 6
+      },
+      {
+        "index": 6,
+        "controller": "deterministic_mpc",
+        "steps": 6
+      },
+      {
+        "index": 6,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 6,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 7,
+        "controller": "astar",
+        "steps": 6
+      },
+      {
+        "index": 7,
+        "controller": "greedy",
+        "steps": 6
+      },
+      {
+        "index": 7,
+        "controller": "deterministic_mpc",
+        "steps": 6
+      },
+      {
+        "index": 7,
+        "controller": "risk_neutral_mpc",
+        "steps": 6
+      },
+      {
+        "index": 7,
+        "controller": "risk_aware_mpc",
+        "steps": 6
+      },
+      {
+        "index": 8,
+        "controller": "astar",
+        "steps": 6
+      },
+      {
+        "index": 8,
+        "controller": "greedy",
+        "steps": 6
+      },
+      {
+        "index": 8,
+        "controller": "deterministic_mpc",
+        "steps": 6
+      },
+      {
+        "index": 8,
+        "controller": "risk_neutral_mpc",
+        "steps": 6
+      },
+      {
+        "index": 8,
+        "controller": "risk_aware_mpc",
+        "steps": 6
+      },
+      {
+        "index": 9,
+        "controller": "astar",
+        "steps": 10
+      },
+      {
+        "index": 9,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 9,
+        "controller": "deterministic_mpc",
+        "steps": 10
+      },
+      {
+        "index": 9,
+        "controller": "risk_neutral_mpc",
+        "steps": 10
+      },
+      {
+        "index": 9,
+        "controller": "risk_aware_mpc",
+        "steps": 10
+      },
+      {
+        "index": 10,
+        "controller": "astar",
+        "steps": 4
+      },
+      {
+        "index": 10,
+        "controller": "greedy",
+        "steps": 4
+      },
+      {
+        "index": 10,
+        "controller": "deterministic_mpc",
+        "steps": 4
+      },
+      {
+        "index": 10,
+        "controller": "risk_neutral_mpc",
+        "steps": 4
+      },
+      {
+        "index": 10,
+        "controller": "risk_aware_mpc",
+        "steps": 4
+      },
+      {
+        "index": 11,
+        "controller": "astar",
+        "steps": 11
+      },
+      {
+        "index": 11,
+        "controller": "greedy",
+        "steps": 11
+      },
+      {
+        "index": 11,
+        "controller": "deterministic_mpc",
+        "steps": 11
+      },
+      {
+        "index": 11,
+        "controller": "risk_neutral_mpc",
+        "steps": 11
+      },
+      {
+        "index": 11,
+        "controller": "risk_aware_mpc",
+        "steps": 11
+      },
+      {
+        "index": 12,
+        "controller": "astar",
+        "steps": 14
+      },
+      {
+        "index": 12,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 12,
+        "controller": "deterministic_mpc",
+        "steps": 14
+      },
+      {
+        "index": 12,
+        "controller": "risk_neutral_mpc",
+        "steps": 14
+      },
+      {
+        "index": 12,
+        "controller": "risk_aware_mpc",
+        "steps": 14
+      },
+      {
+        "index": 13,
+        "controller": "astar",
+        "steps": 7
+      },
+      {
+        "index": 13,
+        "controller": "greedy",
+        "steps": 7
+      },
+      {
+        "index": 13,
+        "controller": "deterministic_mpc",
+        "steps": 7
+      },
+      {
+        "index": 13,
+        "controller": "risk_neutral_mpc",
+        "steps": 7
+      },
+      {
+        "index": 13,
+        "controller": "risk_aware_mpc",
+        "steps": 7
+      },
+      {
+        "index": 14,
+        "controller": "astar",
+        "steps": 7
+      },
+      {
+        "index": 14,
+        "controller": "greedy",
+        "steps": 7
+      },
+      {
+        "index": 14,
+        "controller": "deterministic_mpc",
+        "steps": 7
+      },
+      {
+        "index": 14,
+        "controller": "risk_neutral_mpc",
+        "steps": 7
+      },
+      {
+        "index": 14,
+        "controller": "risk_aware_mpc",
+        "steps": 7
+      },
+      {
+        "index": 15,
+        "controller": "astar",
+        "steps": 6
+      },
+      {
+        "index": 15,
+        "controller": "greedy",
+        "steps": 6
+      },
+      {
+        "index": 15,
+        "controller": "deterministic_mpc",
+        "steps": 6
+      },
+      {
+        "index": 15,
+        "controller": "risk_neutral_mpc",
+        "steps": 6
+      },
+      {
+        "index": 15,
+        "controller": "risk_aware_mpc",
+        "steps": 6
+      },
+      {
+        "index": 16,
+        "controller": "astar",
+        "steps": 9
+      },
+      {
+        "index": 16,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 16,
+        "controller": "deterministic_mpc",
+        "steps": 9
+      },
+      {
+        "index": 16,
+        "controller": "risk_neutral_mpc",
+        "steps": 9
+      },
+      {
+        "index": 16,
+        "controller": "risk_aware_mpc",
+        "steps": 11
+      },
+      {
+        "index": 17,
+        "controller": "astar",
+        "steps": 7
+      },
+      {
+        "index": 17,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 17,
+        "controller": "deterministic_mpc",
+        "steps": 7
+      },
+      {
+        "index": 17,
+        "controller": "risk_neutral_mpc",
+        "steps": 7
+      },
+      {
+        "index": 17,
+        "controller": "risk_aware_mpc",
+        "steps": 7
+      },
+      {
+        "index": 18,
+        "controller": "astar",
+        "steps": 10
+      },
+      {
+        "index": 18,
+        "controller": "greedy",
+        "steps": 10
+      },
+      {
+        "index": 18,
+        "controller": "deterministic_mpc",
+        "steps": 10
+      },
+      {
+        "index": 18,
+        "controller": "risk_neutral_mpc",
+        "steps": 12
+      },
+      {
+        "index": 18,
+        "controller": "risk_aware_mpc",
+        "steps": 12
+      },
+      {
+        "index": 19,
+        "controller": "astar",
+        "steps": 24
+      },
+      {
+        "index": 19,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 19,
+        "controller": "deterministic_mpc",
+        "steps": 20
+      },
+      {
+        "index": 19,
+        "controller": "risk_neutral_mpc",
+        "steps": 24
+      },
+      {
+        "index": 19,
+        "controller": "risk_aware_mpc",
+        "steps": 24
+      },
+      {
+        "index": 20,
+        "controller": "astar",
+        "steps": 10
+      },
+      {
+        "index": 20,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 20,
+        "controller": "deterministic_mpc",
+        "steps": 10
+      },
+      {
+        "index": 20,
+        "controller": "risk_neutral_mpc",
+        "steps": 10
+      },
+      {
+        "index": 20,
+        "controller": "risk_aware_mpc",
+        "steps": 10
+      },
+      {
+        "index": 21,
+        "controller": "astar",
+        "steps": 13
+      },
+      {
+        "index": 21,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 21,
+        "controller": "deterministic_mpc",
+        "steps": 13
+      },
+      {
+        "index": 21,
+        "controller": "risk_neutral_mpc",
+        "steps": 15
+      },
+      {
+        "index": 21,
+        "controller": "risk_aware_mpc",
+        "steps": 15
+      },
+      {
+        "index": 22,
+        "controller": "astar",
+        "steps": 16
+      },
+      {
+        "index": 22,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 22,
+        "controller": "deterministic_mpc",
+        "steps": 12
+      },
+      {
+        "index": 22,
+        "controller": "risk_neutral_mpc",
+        "steps": 12
+      },
+      {
+        "index": 22,
+        "controller": "risk_aware_mpc",
+        "steps": 12
+      },
+      {
+        "index": 23,
+        "controller": "astar",
+        "steps": 21
+      },
+      {
+        "index": 23,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 23,
+        "controller": "deterministic_mpc",
+        "steps": 23
+      },
+      {
+        "index": 23,
+        "controller": "risk_neutral_mpc",
+        "steps": 21
+      },
+      {
+        "index": 23,
+        "controller": "risk_aware_mpc",
+        "steps": 21
+      },
+      {
+        "index": 24,
+        "controller": "astar",
+        "steps": 6
+      },
+      {
+        "index": 24,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 24,
+        "controller": "deterministic_mpc",
+        "steps": 6
+      },
+      {
+        "index": 24,
+        "controller": "risk_neutral_mpc",
+        "steps": 6
+      },
+      {
+        "index": 24,
+        "controller": "risk_aware_mpc",
+        "steps": 6
+      },
+      {
+        "index": 25,
+        "controller": "astar",
+        "steps": 11
+      },
+      {
+        "index": 25,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 25,
+        "controller": "deterministic_mpc",
+        "steps": 11
+      },
+      {
+        "index": 25,
+        "controller": "risk_neutral_mpc",
+        "steps": 11
+      },
+      {
+        "index": 25,
+        "controller": "risk_aware_mpc",
+        "steps": 11
+      },
+      {
+        "index": 26,
+        "controller": "astar",
+        "steps": 17
+      },
+      {
+        "index": 26,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 26,
+        "controller": "deterministic_mpc",
+        "steps": 17
+      },
+      {
+        "index": 26,
+        "controller": "risk_neutral_mpc",
+        "steps": 21
+      },
+      {
+        "index": 26,
+        "controller": "risk_aware_mpc",
+        "steps": 21
+      },
+      {
+        "index": 27,
+        "controller": "astar",
+        "steps": 13
+      },
+      {
+        "index": 27,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 27,
+        "controller": "deterministic_mpc",
+        "steps": 13
+      },
+      {
+        "index": 27,
+        "controller": "risk_neutral_mpc",
+        "steps": 17
+      },
+      {
+        "index": 27,
+        "controller": "risk_aware_mpc",
+        "steps": 17
+      },
+      {
+        "index": 28,
+        "controller": "astar",
+        "steps": 9
+      },
+      {
+        "index": 28,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 28,
+        "controller": "deterministic_mpc",
+        "steps": 9
+      },
+      {
+        "index": 28,
+        "controller": "risk_neutral_mpc",
+        "steps": 9
+      },
+      {
+        "index": 28,
+        "controller": "risk_aware_mpc",
+        "steps": 9
+      },
+      {
+        "index": 29,
+        "controller": "astar",
+        "steps": 18
+      },
+      {
+        "index": 29,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 29,
+        "controller": "deterministic_mpc",
+        "steps": 18
+      },
+      {
+        "index": 29,
+        "controller": "risk_neutral_mpc",
+        "steps": 18
+      },
+      {
+        "index": 29,
+        "controller": "risk_aware_mpc",
+        "steps": 18
+      },
+      {
+        "index": 30,
+        "controller": "astar",
+        "steps": 6
+      },
+      {
+        "index": 30,
+        "controller": "greedy",
+        "steps": 6
+      },
+      {
+        "index": 30,
+        "controller": "deterministic_mpc",
+        "steps": 6
+      },
+      {
+        "index": 30,
+        "controller": "risk_neutral_mpc",
+        "steps": 6
+      },
+      {
+        "index": 30,
+        "controller": "risk_aware_mpc",
+        "steps": 6
+      },
+      {
+        "index": 31,
+        "controller": "astar",
+        "steps": 7
+      },
+      {
+        "index": 31,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 31,
+        "controller": "deterministic_mpc",
+        "steps": 7
+      },
+      {
+        "index": 31,
+        "controller": "risk_neutral_mpc",
+        "steps": 7
+      },
+      {
+        "index": 31,
+        "controller": "risk_aware_mpc",
+        "steps": 7
+      },
+      {
+        "index": 32,
+        "controller": "astar",
+        "steps": 5
+      },
+      {
+        "index": 32,
+        "controller": "greedy",
+        "steps": 5
+      },
+      {
+        "index": 32,
+        "controller": "deterministic_mpc",
+        "steps": 5
+      },
+      {
+        "index": 32,
+        "controller": "risk_neutral_mpc",
+        "steps": 5
+      },
+      {
+        "index": 32,
+        "controller": "risk_aware_mpc",
+        "steps": 5
+      },
+      {
+        "index": 33,
+        "controller": "astar",
+        "steps": 21
+      },
+      {
+        "index": 33,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 33,
+        "controller": "deterministic_mpc",
+        "steps": 21
+      },
+      {
+        "index": 33,
+        "controller": "risk_neutral_mpc",
+        "steps": 23
+      },
+      {
+        "index": 33,
+        "controller": "risk_aware_mpc",
+        "steps": 23
+      },
+      {
+        "index": 34,
+        "controller": "astar",
+        "steps": 3
+      },
+      {
+        "index": 34,
+        "controller": "greedy",
+        "steps": 3
+      },
+      {
+        "index": 34,
+        "controller": "deterministic_mpc",
+        "steps": 3
+      },
+      {
+        "index": 34,
+        "controller": "risk_neutral_mpc",
+        "steps": 3
+      },
+      {
+        "index": 34,
+        "controller": "risk_aware_mpc",
+        "steps": 3
+      },
+      {
+        "index": 35,
+        "controller": "astar",
+        "steps": 16
+      },
+      {
+        "index": 35,
+        "controller": "greedy",
+        "steps": 40
+      },
+      {
+        "index": 35,
+        "controller": "deterministic_mpc",
+        "steps": 16
+      },
+      {
+        "index": 35,
+        "controller": "risk_neutral_mpc",
+        "steps": 16
+      },
+      {
+        "index": 35,
+        "controller": "risk_aware_mpc",
+        "steps": 16
+      },
+      {
+        "index": 36,
+        "controller": "astar",
+        "steps": 15
+      },
+      {
+        "index": 36,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 36,
+        "controller": "deterministic_mpc",
+        "steps": 15
+      },
+      {
+        "index": 36,
+        "controller": "risk_neutral_mpc",
+        "steps": 16
+      },
+      {
+        "index": 36,
+        "controller": "risk_aware_mpc",
+        "steps": 16
+      },
+      {
+        "index": 37,
+        "controller": "astar",
+        "steps": 8
+      },
+      {
+        "index": 37,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 37,
+        "controller": "deterministic_mpc",
+        "steps": 8
+      },
+      {
+        "index": 37,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 37,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 38,
+        "controller": "astar",
+        "steps": 8
+      },
+      {
+        "index": 38,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 38,
+        "controller": "deterministic_mpc",
+        "steps": 8
+      },
+      {
+        "index": 38,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 38,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 39,
+        "controller": "astar",
+        "steps": 6
+      },
+      {
+        "index": 39,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 39,
+        "controller": "deterministic_mpc",
+        "steps": 6
+      },
+      {
+        "index": 39,
+        "controller": "risk_neutral_mpc",
+        "steps": 6
+      },
+      {
+        "index": 39,
+        "controller": "risk_aware_mpc",
+        "steps": 6
+      },
+      {
+        "index": 40,
+        "controller": "astar",
+        "steps": 22
+      },
+      {
+        "index": 40,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 40,
+        "controller": "deterministic_mpc",
+        "steps": 22
+      },
+      {
+        "index": 40,
+        "controller": "risk_neutral_mpc",
+        "steps": 24
+      },
+      {
+        "index": 40,
+        "controller": "risk_aware_mpc",
+        "steps": 24
+      },
+      {
+        "index": 41,
+        "controller": "astar",
+        "steps": 12
+      },
+      {
+        "index": 41,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 41,
+        "controller": "deterministic_mpc",
+        "steps": 12
+      },
+      {
+        "index": 41,
+        "controller": "risk_neutral_mpc",
+        "steps": 17
+      },
+      {
+        "index": 41,
+        "controller": "risk_aware_mpc",
+        "steps": 17
+      },
+      {
+        "index": 42,
+        "controller": "astar",
+        "steps": 11
+      },
+      {
+        "index": 42,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 42,
+        "controller": "deterministic_mpc",
+        "steps": 11
+      },
+      {
+        "index": 42,
+        "controller": "risk_neutral_mpc",
+        "steps": 11
+      },
+      {
+        "index": 42,
+        "controller": "risk_aware_mpc",
+        "steps": 11
+      },
+      {
+        "index": 43,
+        "controller": "astar",
+        "steps": 5
+      },
+      {
+        "index": 43,
+        "controller": "greedy",
+        "steps": 5
+      },
+      {
+        "index": 43,
+        "controller": "deterministic_mpc",
+        "steps": 5
+      },
+      {
+        "index": 43,
+        "controller": "risk_neutral_mpc",
+        "steps": 5
+      },
+      {
+        "index": 43,
+        "controller": "risk_aware_mpc",
+        "steps": 5
+      },
+      {
+        "index": 44,
+        "controller": "astar",
+        "steps": 16
+      },
+      {
+        "index": 44,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 44,
+        "controller": "deterministic_mpc",
+        "steps": 16
+      },
+      {
+        "index": 44,
+        "controller": "risk_neutral_mpc",
+        "steps": 16
+      },
+      {
+        "index": 44,
+        "controller": "risk_aware_mpc",
+        "steps": 16
+      },
+      {
+        "index": 45,
+        "controller": "astar",
+        "steps": 10
+      },
+      {
+        "index": 45,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 45,
+        "controller": "deterministic_mpc",
+        "steps": 10
+      },
+      {
+        "index": 45,
+        "controller": "risk_neutral_mpc",
+        "steps": 12
+      },
+      {
+        "index": 45,
+        "controller": "risk_aware_mpc",
+        "steps": 12
+      },
+      {
+        "index": 46,
+        "controller": "astar",
+        "steps": 7
+      },
+      {
+        "index": 46,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 46,
+        "controller": "deterministic_mpc",
+        "steps": 7
+      },
+      {
+        "index": 46,
+        "controller": "risk_neutral_mpc",
+        "steps": 9
+      },
+      {
+        "index": 46,
+        "controller": "risk_aware_mpc",
+        "steps": 9
+      },
+      {
+        "index": 47,
+        "controller": "astar",
+        "steps": 13
+      },
+      {
+        "index": 47,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 47,
+        "controller": "deterministic_mpc",
+        "steps": 13
+      },
+      {
+        "index": 47,
+        "controller": "risk_neutral_mpc",
+        "steps": 13
+      },
+      {
+        "index": 47,
+        "controller": "risk_aware_mpc",
+        "steps": 15
+      },
+      {
+        "index": 48,
+        "controller": "astar",
+        "steps": 10
+      },
+      {
+        "index": 48,
+        "controller": "greedy",
+        "steps": 9
+      },
+      {
+        "index": 48,
+        "controller": "deterministic_mpc",
+        "steps": 12
+      },
+      {
+        "index": 48,
+        "controller": "risk_neutral_mpc",
+        "steps": 10
+      },
+      {
+        "index": 48,
+        "controller": "risk_aware_mpc",
+        "steps": 10
+      },
+      {
+        "index": 49,
+        "controller": "astar",
+        "steps": 5
+      },
+      {
+        "index": 49,
+        "controller": "greedy",
+        "steps": 5
+      },
+      {
+        "index": 49,
+        "controller": "deterministic_mpc",
+        "steps": 5
+      },
+      {
+        "index": 49,
+        "controller": "risk_neutral_mpc",
+        "steps": 5
+      },
+      {
+        "index": 49,
+        "controller": "risk_aware_mpc",
+        "steps": 5
+      },
+      {
+        "index": 50,
+        "controller": "astar",
+        "steps": 5
+      },
+      {
+        "index": 50,
+        "controller": "greedy",
+        "steps": 5
+      },
+      {
+        "index": 50,
+        "controller": "deterministic_mpc",
+        "steps": 5
+      },
+      {
+        "index": 50,
+        "controller": "risk_neutral_mpc",
+        "steps": 5
+      },
+      {
+        "index": 50,
+        "controller": "risk_aware_mpc",
+        "steps": 5
+      },
+      {
+        "index": 51,
+        "controller": "astar",
+        "steps": 21
+      },
+      {
+        "index": 51,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 51,
+        "controller": "deterministic_mpc",
+        "steps": 23
+      },
+      {
+        "index": 51,
+        "controller": "risk_neutral_mpc",
+        "steps": 21
+      },
+      {
+        "index": 51,
+        "controller": "risk_aware_mpc",
+        "steps": 21
+      },
+      {
+        "index": 52,
+        "controller": "astar",
+        "steps": 14
+      },
+      {
+        "index": 52,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 52,
+        "controller": "deterministic_mpc",
+        "steps": 16
+      },
+      {
+        "index": 52,
+        "controller": "risk_neutral_mpc",
+        "steps": 14
+      },
+      {
+        "index": 52,
+        "controller": "risk_aware_mpc",
+        "steps": 14
+      },
+      {
+        "index": 53,
+        "controller": "astar",
+        "steps": 5
+      },
+      {
+        "index": 53,
+        "controller": "greedy",
+        "steps": 5
+      },
+      {
+        "index": 53,
+        "controller": "deterministic_mpc",
+        "steps": 5
+      },
+      {
+        "index": 53,
+        "controller": "risk_neutral_mpc",
+        "steps": 5
+      },
+      {
+        "index": 53,
+        "controller": "risk_aware_mpc",
+        "steps": 5
+      },
+      {
+        "index": 54,
+        "controller": "astar",
+        "steps": 4
+      },
+      {
+        "index": 54,
+        "controller": "greedy",
+        "steps": 4
+      },
+      {
+        "index": 54,
+        "controller": "deterministic_mpc",
+        "steps": 4
+      },
+      {
+        "index": 54,
+        "controller": "risk_neutral_mpc",
+        "steps": 4
+      },
+      {
+        "index": 54,
+        "controller": "risk_aware_mpc",
+        "steps": 4
+      },
+      {
+        "index": 55,
+        "controller": "astar",
+        "steps": 8
+      },
+      {
+        "index": 55,
+        "controller": "greedy",
+        "steps": 8
+      },
+      {
+        "index": 55,
+        "controller": "deterministic_mpc",
+        "steps": 8
+      },
+      {
+        "index": 55,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 55,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 56,
+        "controller": "astar",
+        "steps": 15
+      },
+      {
+        "index": 56,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 56,
+        "controller": "deterministic_mpc",
+        "steps": 13
+      },
+      {
+        "index": 56,
+        "controller": "risk_neutral_mpc",
+        "steps": 13
+      },
+      {
+        "index": 56,
+        "controller": "risk_aware_mpc",
+        "steps": 13
+      },
+      {
+        "index": 57,
+        "controller": "astar",
+        "steps": 13
+      },
+      {
+        "index": 57,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 57,
+        "controller": "deterministic_mpc",
+        "steps": 15
+      },
+      {
+        "index": 57,
+        "controller": "risk_neutral_mpc",
+        "steps": 14
+      },
+      {
+        "index": 57,
+        "controller": "risk_aware_mpc",
+        "steps": 14
+      },
+      {
+        "index": 58,
+        "controller": "astar",
+        "steps": 16
+      },
+      {
+        "index": 58,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 58,
+        "controller": "deterministic_mpc",
+        "steps": 18
+      },
+      {
+        "index": 58,
+        "controller": "risk_neutral_mpc",
+        "steps": 20
+      },
+      {
+        "index": 58,
+        "controller": "risk_aware_mpc",
+        "steps": 20
+      },
+      {
+        "index": 59,
+        "controller": "astar",
+        "steps": 27
+      },
+      {
+        "index": 59,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 59,
+        "controller": "deterministic_mpc",
+        "steps": 25
+      },
+      {
+        "index": 59,
+        "controller": "risk_neutral_mpc",
+        "steps": 23
+      },
+      {
+        "index": 59,
+        "controller": "risk_aware_mpc",
+        "steps": 23
+      },
+      {
+        "index": 60,
+        "controller": "astar",
+        "steps": 2
+      },
+      {
+        "index": 60,
+        "controller": "greedy",
+        "steps": 2
+      },
+      {
+        "index": 60,
+        "controller": "deterministic_mpc",
+        "steps": 2
+      },
+      {
+        "index": 60,
+        "controller": "risk_neutral_mpc",
+        "steps": 2
+      },
+      {
+        "index": 60,
+        "controller": "risk_aware_mpc",
+        "steps": 2
+      },
+      {
+        "index": 61,
+        "controller": "astar",
+        "steps": 16
+      },
+      {
+        "index": 61,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 61,
+        "controller": "deterministic_mpc",
+        "steps": 16
+      },
+      {
+        "index": 61,
+        "controller": "risk_neutral_mpc",
+        "steps": 17
+      },
+      {
+        "index": 61,
+        "controller": "risk_aware_mpc",
+        "steps": 17
+      },
+      {
+        "index": 62,
+        "controller": "astar",
+        "steps": 8
+      },
+      {
+        "index": 62,
+        "controller": "greedy",
+        "steps": 8
+      },
+      {
+        "index": 62,
+        "controller": "deterministic_mpc",
+        "steps": 8
+      },
+      {
+        "index": 62,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 62,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 63,
+        "controller": "astar",
+        "steps": 8
+      },
+      {
+        "index": 63,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 63,
+        "controller": "deterministic_mpc",
+        "steps": 8
+      },
+      {
+        "index": 63,
+        "controller": "risk_neutral_mpc",
+        "steps": 8
+      },
+      {
+        "index": 63,
+        "controller": "risk_aware_mpc",
+        "steps": 8
+      },
+      {
+        "index": 64,
+        "controller": "astar",
+        "steps": 12
+      },
+      {
+        "index": 64,
+        "controller": "greedy",
+        "steps": 10
+      },
+      {
+        "index": 64,
+        "controller": "deterministic_mpc",
+        "steps": 9
+      },
+      {
+        "index": 64,
+        "controller": "risk_neutral_mpc",
+        "steps": 11
+      },
+      {
+        "index": 64,
+        "controller": "risk_aware_mpc",
+        "steps": 11
+      },
+      {
+        "index": 65,
+        "controller": "astar",
+        "steps": 17
+      },
+      {
+        "index": 65,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 65,
+        "controller": "deterministic_mpc",
+        "steps": 21
+      },
+      {
+        "index": 65,
+        "controller": "risk_neutral_mpc",
+        "steps": 15
+      },
+      {
+        "index": 65,
+        "controller": "risk_aware_mpc",
+        "steps": 15
+      },
+      {
+        "index": 66,
+        "controller": "astar",
+        "steps": 9
+      },
+      {
+        "index": 66,
+        "controller": "greedy",
+        "steps": 9
+      },
+      {
+        "index": 66,
+        "controller": "deterministic_mpc",
+        "steps": 9
+      },
+      {
+        "index": 66,
+        "controller": "risk_neutral_mpc",
+        "steps": 9
+      },
+      {
+        "index": 66,
+        "controller": "risk_aware_mpc",
+        "steps": 9
+      },
+      {
+        "index": 67,
+        "controller": "astar",
+        "steps": 7
+      },
+      {
+        "index": 67,
+        "controller": "greedy",
+        "steps": 7
+      },
+      {
+        "index": 67,
+        "controller": "deterministic_mpc",
+        "steps": 7
+      },
+      {
+        "index": 67,
+        "controller": "risk_neutral_mpc",
+        "steps": 7
+      },
+      {
+        "index": 67,
+        "controller": "risk_aware_mpc",
+        "steps": 7
+      },
+      {
+        "index": 68,
+        "controller": "astar",
+        "steps": 12
+      },
+      {
+        "index": 68,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 68,
+        "controller": "deterministic_mpc",
+        "steps": 12
+      },
+      {
+        "index": 68,
+        "controller": "risk_neutral_mpc",
+        "steps": 12
+      },
+      {
+        "index": 68,
+        "controller": "risk_aware_mpc",
+        "steps": 12
+      },
+      {
+        "index": 69,
+        "controller": "astar",
+        "steps": 15
+      },
+      {
+        "index": 69,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 69,
+        "controller": "deterministic_mpc",
+        "steps": 15
+      },
+      {
+        "index": 69,
+        "controller": "risk_neutral_mpc",
+        "steps": 16
+      },
+      {
+        "index": 69,
+        "controller": "risk_aware_mpc",
+        "steps": 16
+      },
+      {
+        "index": 70,
+        "controller": "astar",
+        "steps": 17
+      },
+      {
+        "index": 70,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 70,
+        "controller": "deterministic_mpc",
+        "steps": 17
+      },
+      {
+        "index": 70,
+        "controller": "risk_neutral_mpc",
+        "steps": 17
+      },
+      {
+        "index": 70,
+        "controller": "risk_aware_mpc",
+        "steps": 17
+      },
+      {
+        "index": 71,
+        "controller": "astar",
+        "steps": 28
+      },
+      {
+        "index": 71,
+        "controller": "greedy",
+        "steps": 60
+      },
+      {
+        "index": 71,
+        "controller": "deterministic_mpc",
+        "steps": 27
+      },
+      {
+        "index": 71,
+        "controller": "risk_neutral_mpc",
+        "steps": 25
+      },
+      {
+        "index": 71,
+        "controller": "risk_aware_mpc",
+        "steps": 25
+      },
+      {
+        "index": 72,
+        "controller": "astar",
+        "steps": 44
+      },
+      {
+        "index": 72,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 72,
+        "controller": "deterministic_mpc",
+        "steps": 44
+      },
+      {
+        "index": 72,
+        "controller": "risk_neutral_mpc",
+        "steps": 48
+      },
+      {
+        "index": 72,
+        "controller": "risk_aware_mpc",
+        "steps": 48
+      },
+      {
+        "index": 73,
+        "controller": "astar",
+        "steps": 70
+      },
+      {
+        "index": 73,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 73,
+        "controller": "deterministic_mpc",
+        "steps": 70
+      },
+      {
+        "index": 73,
+        "controller": "risk_neutral_mpc",
+        "steps": 76
+      },
+      {
+        "index": 73,
+        "controller": "risk_aware_mpc",
+        "steps": 76
+      },
+      {
+        "index": 74,
+        "controller": "astar",
+        "steps": 56
+      },
+      {
+        "index": 74,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 74,
+        "controller": "deterministic_mpc",
+        "steps": 52
+      },
+      {
+        "index": 74,
+        "controller": "risk_neutral_mpc",
+        "steps": 58
+      },
+      {
+        "index": 74,
+        "controller": "risk_aware_mpc",
+        "steps": 58
+      },
+      {
+        "index": 75,
+        "controller": "astar",
+        "steps": 48
+      },
+      {
+        "index": 75,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 75,
+        "controller": "deterministic_mpc",
+        "steps": 44
+      },
+      {
+        "index": 75,
+        "controller": "risk_neutral_mpc",
+        "steps": 46
+      },
+      {
+        "index": 75,
+        "controller": "risk_aware_mpc",
+        "steps": 46
+      },
+      {
+        "index": 76,
+        "controller": "astar",
+        "steps": 60
+      },
+      {
+        "index": 76,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 76,
+        "controller": "deterministic_mpc",
+        "steps": 60
+      },
+      {
+        "index": 76,
+        "controller": "risk_neutral_mpc",
+        "steps": 70
+      },
+      {
+        "index": 76,
+        "controller": "risk_aware_mpc",
+        "steps": 70
+      },
+      {
+        "index": 77,
+        "controller": "astar",
+        "steps": 64
+      },
+      {
+        "index": 77,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 77,
+        "controller": "deterministic_mpc",
+        "steps": 65
+      },
+      {
+        "index": 77,
+        "controller": "risk_neutral_mpc",
+        "steps": 65
+      },
+      {
+        "index": 77,
+        "controller": "risk_aware_mpc",
+        "steps": 65
+      },
+      {
+        "index": 78,
+        "controller": "astar",
+        "steps": 46
+      },
+      {
+        "index": 78,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 78,
+        "controller": "deterministic_mpc",
+        "steps": 46
+      },
+      {
+        "index": 78,
+        "controller": "risk_neutral_mpc",
+        "steps": 48
+      },
+      {
+        "index": 78,
+        "controller": "risk_aware_mpc",
+        "steps": 48
+      },
+      {
+        "index": 79,
+        "controller": "astar",
+        "steps": 52
+      },
+      {
+        "index": 79,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 79,
+        "controller": "deterministic_mpc",
+        "steps": 52
+      },
+      {
+        "index": 79,
+        "controller": "risk_neutral_mpc",
+        "steps": 62
+      },
+      {
+        "index": 79,
+        "controller": "risk_aware_mpc",
+        "steps": 62
+      },
+      {
+        "index": 80,
+        "controller": "astar",
+        "steps": 57
+      },
+      {
+        "index": 80,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 80,
+        "controller": "deterministic_mpc",
+        "steps": 59
+      },
+      {
+        "index": 80,
+        "controller": "risk_neutral_mpc",
+        "steps": 59
+      },
+      {
+        "index": 80,
+        "controller": "risk_aware_mpc",
+        "steps": 59
+      },
+      {
+        "index": 81,
+        "controller": "astar",
+        "steps": 48
+      },
+      {
+        "index": 81,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 81,
+        "controller": "deterministic_mpc",
+        "steps": 44
+      },
+      {
+        "index": 81,
+        "controller": "risk_neutral_mpc",
+        "steps": 54
+      },
+      {
+        "index": 81,
+        "controller": "risk_aware_mpc",
+        "steps": 54
+      },
+      {
+        "index": 82,
+        "controller": "astar",
+        "steps": 54
+      },
+      {
+        "index": 82,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 82,
+        "controller": "deterministic_mpc",
+        "steps": 52
+      },
+      {
+        "index": 82,
+        "controller": "risk_neutral_mpc",
+        "steps": 60
+      },
+      {
+        "index": 82,
+        "controller": "risk_aware_mpc",
+        "steps": 60
+      },
+      {
+        "index": 83,
+        "controller": "astar",
+        "steps": 56
+      },
+      {
+        "index": 83,
+        "controller": "greedy",
+        "steps": 80
+      },
+      {
+        "index": 83,
+        "controller": "deterministic_mpc",
+        "steps": 56
+      },
+      {
+        "index": 83,
+        "controller": "risk_neutral_mpc",
+        "steps": 58
+      },
+      {
+        "index": 83,
+        "controller": "risk_aware_mpc",
+        "steps": 66
+      }
+    ]
+  },
+  "recommendation": "Retain A* unless frozen decision-value criteria pass; no tuning or extra sweeps",
+  "no_training": true
+}

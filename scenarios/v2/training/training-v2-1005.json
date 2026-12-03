@@ -1,0 +1,135 @@
+{
+  "scenario_id": "training-v2-1005",
+  "grid_shape": [
+    10,
+    10
+  ],
+  "initial_robot": [
+    4,
+    3
+  ],
+  "static_obstacles": [
+    [
+      5,
+      9
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      9,
+      3
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-1",
+      "item": "item-1",
+      "pickup": [
+        9,
+        6
+      ],
+      "dropoff": [
+        7,
+        4
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-2",
+      "item": "item-2",
+      "pickup": [
+        5,
+        5
+      ],
+      "dropoff": [
+        1,
+        7
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "task_id": "task-3",
+      "item": "item-3",
+      "pickup": [
+        8,
+        4
+      ],
+      "dropoff": [
+        6,
+        0
+      ],
+      "priority": 2,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 200,
+  "seed": 1005,
+  "dynamic_events": [
+    {
+      "step": 56,
+      "cell": [
+        6,
+        3
+      ],
+      "lifetime": 3
+    }
+  ],
+  "observation_mode": "full",
+  "role": "training",
+  "mission_id": "training-1005",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}

@@ -1,0 +1,58 @@
+{
+  "scenario_id": "phase2-s3-debugging-3200010",
+  "grid_shape": [
+    6,
+    6
+  ],
+  "initial_robot": [
+    1,
+    1
+  ],
+  "static_obstacles": [
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "tasks": [
+    {
+      "task_id": "task-0",
+      "item": "item-0",
+      "pickup": [
+        0,
+        0
+      ],
+      "dropoff": [
+        1,
+        5
+      ],
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "max_steps": 60,
+  "seed": 3200010,
+  "dynamic_events": [],
+  "observation_mode": "full",
+  "role": "development",
+  "mission_id": "phase2-s3-debugging-3200010",
+  "event_semantics": "exogenous_schedule_v1",
+  "operating_mode": "benchmark",
+  "command": null
+}
