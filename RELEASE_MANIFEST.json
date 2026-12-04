@@ -19,9 +19,9 @@
     {
       "path": "README.md",
       "sha256": "39004ee2f2784e40e4c01ea0cf30a2c755bd981d0ef4b37293b8cae6352d327d",
-      "bytes": 8198,
-      "publication_sha256": "af38afd6785d724ef220052b4142391f72c0c19592fa425d80149966247bc757",
-      "adaptation": "Explicit sanitized release test-scope documentation"
+      "bytes": 9343,
+      "publication_sha256": "bbe3faabab956aadcbbe2e62c962b784781aaa599dc744f8e2fb5b0dffa9b6b5",
+      "adaptation": "Existing sanitized test-scope adaptation plus approved MIT licensing, owner-confirmed inherited checkpoint rights and release-note links; application/scientific content unchanged."
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -7007,6 +7007,18 @@
       "path": "pytest.ini",
       "publication_sha256": "9b0c760c059ccad11a33ff94ce16943c86d2656f41ea8b4a0af72166fc934081",
       "adaptation": "Self-contained release runtime suite; historical tests require intentionally excluded artifacts"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "1f3699f76b261212416f3ed1cbc0def3fdac16c4bfcf66500b942322591dd598",
+      "publication_sha256": "1f3699f76b261212416f3ed1cbc0def3fdac16c4bfcf66500b942322591dd598",
+      "bytes": 1069
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "sha256": "e0a5822381bb61da742f36d29cc6d8ab995464cab6f9a27260a55443287a079a",
+      "publication_sha256": "e0a5822381bb61da742f36d29cc6d8ab995464cab6f9a27260a55443287a079a",
+      "bytes": 3030
     }
   ],
   "frontend_direct_dependency_licenses": {
@@ -7049,11 +7061,11 @@
     "node_modules and built dist",
     "Virtual environments and browser caches",
     "Raw training/evaluation datasets",
-    "All model checkpoints: redistribution rights not confirmed",
+    "All model checkpoints from the release tree and newly introduced objects; the owner-authorized original PPO checkpoint remains only in inherited public ancestry. Additional raw checkpoints remain excluded.",
     "Unnecessary generated logs/reports and historical snapshot archives"
   ],
   "necessary_recording": "reports/phase5/demo.json is one canonical A* application recording, not a model or training dataset; it prevents additional demonstration executions.",
-  "license_status": "No project-wide license invented; third-party notices retained. Confirm source/artifact redistribution rights before publication.",
+  "license_status": "Original project source and inherited original PPO checkpoint authorized under MIT by owner confirmation on 2026-12-04; third-party terms and notices remain applicable.",
   "publication_authorized": false,
   "inherited_public_artifacts": [
     {
@@ -7062,8 +7074,7 @@
     }
   ],
   "publication_blockers": [
-    "Project-wide source/artifact redistribution rights require confirmation",
-    "Pre-existing public ancestry contains a legacy checkpoint. Candidate tree/new objects exclude weights, but full public history is not checkpoint-free; history was not rewritten."
+    "Explicit approval is still required before remote writes or GitHub settings changes."
   ],
   "validation": {
     "runtime_python": {
@@ -7079,5 +7090,48 @@
     "checkpoint_availability": "excluded, explicit unavailable state tested",
     "launcher_check": "PASS",
     "default_test_scope": "Self-contained runtime/contracts, not the full private scientific suite"
+  },
+  "release_version": "v1.0.0",
+  "ownership_confirmation": {
+    "date": "2026-12-04",
+    "basis": "Explicit owner confirmation in the publication-preparation conversation; not inferred from source code or prior public availability.",
+    "copyright_holder": "Aniket Munde",
+    "copyright_year": 2026,
+    "project_license": "MIT",
+    "original_source": "Owner confirms ownership and necessary rights to publish included original source under MIT.",
+    "inherited_checkpoint": {
+      "path": "models/ppo_manufacturing.zip",
+      "object": "592525d41d98537c28953f16e9157366f9f5eaa6",
+      "provenance": "Owner-generated PPO training in the custom manufacturing simulation environment using Stable-Baselines3; not downloaded from an external model repository.",
+      "redistribution_permission": "Owner confirms necessary redistribution rights and includes the original checkpoint in MIT authorization, subject to applicable third-party terms.",
+      "verification_scope": "Owner attestation; no independent training chain-of-custody claim. The training script alone is not proof of provenance.",
+      "publication_scope": "Existing public ancestry only; not restored to the release tree and no new checkpoint object introduced."
+    },
+    "third_party_components": "Retain respective licenses, copyright notices and attribution requirements; MIT authorization does not relicense third-party components."
+  },
+  "publication_plan": {
+    "repository": "AniketMunde/Agentic-RL-Manufacturing",
+    "release_branch": "release/phase5",
+    "default_branch": "main",
+    "version_tag": "v1.0.0",
+    "remote_baseline_checked_on": "2026-12-04",
+    "remote_baseline": {
+      "main": "7f1f5a70688f92edd3d16e6f23ffb205e5e02073",
+      "release/phase2": "c014dc235bb2d47b370391a565bf393d29a59531",
+      "rehabilitation/phase2": "d581142bfb04beaa2096152141f0782824d6642f",
+      "release/phase5": null,
+      "v1.0.0": null,
+      "default_branch": "release/phase2"
+    },
+    "method": "Publish only the sanitized release ref, review, then normally fast-forward remote main. Change default branch and publish the annotated version tag/release only after explicit approval. Preserve historical branches; no force push or history rewrite."
+  },
+  "publication_preparation_validation": {
+    "scope": "Licensing, release documentation and manifest only; application source, dependencies, tests, screenshots and scientific evidence unchanged.",
+    "manifest_payload_hashes_verified": 1169,
+    "license": "Standard MIT text with approved 2026 Aniket Munde copyright notice.",
+    "documentation_links": "PASS",
+    "scientific_and_regression_evidence": "Reused existing Phase5 evidence; no training, benchmark or full regression rerun.",
+    "remote_writes": 0,
+    "github_settings_changes": 0
   }
 }

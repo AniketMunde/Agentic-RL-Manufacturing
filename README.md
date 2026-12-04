@@ -73,7 +73,11 @@ Final evaluation is one-shot: `experiments/run_phase5.py prepare` freezes defini
 
 The local release candidate uses verified public-base ancestry and an allowlisted snapshot, excluding private historical objects, machine paths, credentials, node_modules, virtual environments, caches and unlicensed raw artifacts. No push or cloud deployment occurs. Inspect RELEASE_MANIFEST.json in the release candidate for exclusions and reproduction scope.
 
-The app has no authentication or production security claim and binds to loopback by default. Chrome browser acceptance does not certify every browser, native Windows scaling or hardware configuration. Third-party notices are retained, including frontend/THIRD_PARTY_NOTICES.md. No project-wide license is invented; confirm project and artifact redistribution rights before any public release. The verified public base also has a legacy PPO checkpoint in older public history: the new candidate tree and newly reachable objects exclude checkpoints, but the inherited public history is not checkpoint-free. No history was rewritten; this remains a publication blocker.
+The app has no authentication or production security claim and binds to loopback by default. Chrome browser acceptance does not certify every browser, native Windows scaling or hardware configuration. Third-party notices are retained, including frontend/THIRD_PARTY_NOTICES.md.
+
+Original project source is licensed under the [MIT License](LICENSE), copyright (c) 2026 Aniket Munde. Third-party components retain their respective licenses and attribution requirements; see THIRD_PARTY_NOTICES.md and frontend/THIRD_PARTY_NOTICES.md, including the disclosed MPL and CC-BY dependencies.
+
+On 2026-12-04 the project owner confirmed ownership and MIT publication rights for the original source and the inherited models/ppo_manufacturing.zip checkpoint, generated through the owner's PPO training in the custom manufacturing simulator using Stable-Baselines3, rather than downloaded externally. This is an owner attestation, not provenance inferred from the training script. The checkpoint remains only in pre-existing public history: the release tree and newly introduced objects exclude weights and private experimental datasets. No history was rewritten. See RELEASE_MANIFEST.json for the confirmation and exclusions, and [RELEASE_NOTES.md](RELEASE_NOTES.md) for v1.0.0 release notes.
 
 ### Sanitized candidate test scope
 
